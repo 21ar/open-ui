@@ -1,6 +1,6 @@
 [![Open UI · 500+ apps](design/cover.svg)](https://openui.ar9999.chatgpt.site/)
 
-**Explore 2,500+ UI interactions from 500+ apps.** Watch how real interfaces respond to a tap, swipe, or drag. Each recording comes with a `DESIGN.md` guide for designers and AI agents.
+**Open UI is a library of 2,500+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project.
 
 **[Open the gallery](https://openui.ar9999.chatgpt.site/)**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
 
