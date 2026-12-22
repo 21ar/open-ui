@@ -8,12 +8,7 @@
 
 
 ```text
-Use 21ar/open-ui on GitHub to design and build the interaction I'm working on.
-Read AI.md and use guides/index.json to find two relevant examples.
-Study their recordings and DESIGN.md files. Identify the trigger, what stays
-anchored, and how the transition settles. Adapt those patterns to my existing
-components and design tokens. Test touch, keyboard, and reduced motion.
-Show me what changed and link the examples you used.
+Use 21ar/open-ui on GitHub to design and build the interaction I'm working on. Read AI.md and use guides/index.json to find two relevant examples. Study their recordings and DESIGN.md files. Identify the trigger, what stays anchored, and how the transition settles. Adapt those patterns to my existing components and design tokens. Test touch, keyboard, and reduced motion. Show me what changed and link the examples you used.
 ```
 
 [![Browse Open UI recordings by app, interaction, or category](design/gallery.png)](https://open-ui.ar9999.chatgpt.site/)
