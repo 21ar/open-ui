@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Add To Cart Stepper Cart Pill Interaction**　 ·　 [Play video](../library/by-app/Blinkit/snippets/145-add-to-cart-stepper-cart-pill-interaction/video.mp4)　 ·　 1180 × 560　 ·　 8.8 s
 
-[Design guide](../guides/snippets/145/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/snippets/145/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Full flow on Refcat: Adding to cart](https://refcat.app/en/library/apps/blinkit-19j742/flows/adding-to-cart-zfr26i)
 
 [View Swift source](../library/by-app/Blinkit/snippets/145-add-to-cart-stepper-cart-pill-interaction/source.swift)
 
@@ -46,7 +46,7 @@ The video starts with an Add to cart button and a green view cart pill showing t
 
 **Post Tap Heart Pop Float Interaction**　 ·　 [Play video](../library/by-app/Instagram/snippets/144-post-tap-heart-pop-float-interaction/video.mp4)　 ·　 1180 × 2284　 ·　 5.0 s
 
-[Design guide](../guides/snippets/144/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/snippets/144/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 [View Swift source](../library/by-app/Instagram/snippets/144-post-tap-heart-pop-float-interaction/source.swift)
 
@@ -88,7 +88,7 @@ A turquoise card lifts out of a preview sheet as the sheet drops away. The card 
 
 **Review Button Widen To Pay On Scroll Interaction**　 ·　 [Play video](../library/by-app/Airbnb/snippets/142-review-button-widen-to-pay-on-scroll-interaction/video.mp4)　 ·　 1180 × 252　 ·　 7.5 s
 
-[Design guide](../guides/snippets/142/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/snippets/142/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 [View Swift source](../library/by-app/Airbnb/snippets/142-review-button-widen-to-pay-on-scroll-interaction/source.swift)
 
@@ -130,7 +130,7 @@ A blue gradient panel with a 2023 pill and a two line button is shown. Tapping t
 
 **Confirm Button Spinner To Status Card Interaction**　 ·　 [Play video](../library/by-app/Family/snippets/140-confirm-button-spinner-to-status-card-interaction/video.mp4)　 ·　 1180 × 1628　 ·　 10.0 s
 
-[Design guide](../guides/snippets/140/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/snippets/140/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 [View Swift source](../library/by-app/Family/snippets/140-confirm-button-spinner-to-status-card-interaction/source.swift)
 
@@ -214,7 +214,7 @@ A white figure made of small dots runs in place on a black card, with a thin red
 
 **Circular Drag To Finish Ring**　 ·　 [Play video](../library/by-app/Tiimo/snippets/136-circular-drag-to-finish-ring-interaction/video.mp4)　 ·　 994 × 950　 ·　 4.0 s
 
-[Design guide](../guides/snippets/136/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/snippets/136/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md) · [Tiimo flows on Refcat](https://refcat.app/en/library/apps/tiimo-434zup)
 
 [View Swift source](../library/by-app/Tiimo/snippets/136-circular-drag-to-finish-ring-interaction/source.swift)
 
@@ -235,7 +235,7 @@ A lilac disc sits inside a pale ring on a soft white screen, with a small white 
 
 **Update Button Shimmer Sweep**　 ·　 [Play video](../library/by-app/Queue/snippets/135-update-button-shimmer-sweep-animation/video.mp4)　 ·　 778 × 384　 ·　 9.4 s
 
-[Design guide](../guides/snippets/135/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/snippets/135/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Queue · Podcasts flows on Refcat](https://refcat.app/en/library/apps/queue-1vco9d)
 
 [View Swift source](../library/by-app/Queue/snippets/135-update-button-shimmer-sweep-animation/source.swift)
 
@@ -277,7 +277,7 @@ The video shows two vertical scales labeled Aperture and Shutter with white valu
 
 **Quality Readout Settings Menu**　 ·　 [Play video](../library/by-app/Edits/snippets/133-quality-readout-settings-menu-interaction/video.mp4)　 ·　 1180 × 1522　 ·　 12.0 s
 
-[Design guide](../guides/snippets/133/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/snippets/133/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Edits flows on Refcat](https://refcat.app/en/library/apps/edits-1t1q53)
 
 [View Swift source](../library/by-app/Edits/snippets/133-quality-readout-settings-menu-interaction/source.swift)
 
@@ -319,7 +319,7 @@ A large 12+ posts count sits above a ruler of tall and short marks, all pink but
 
 **Icon Tile Arc Carousel**　 ·　 [Play video](../library/by-app/Grok/snippets/131-icon-tile-arc-carousel-animation/video.mp4)　 ·　 1180 × 564　 ·　 12.4 s
 
-[Design guide](../guides/snippets/131/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/snippets/131/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 [View Swift source](../library/by-app/Grok/snippets/131-icon-tile-arc-carousel-animation/source.swift)
 
@@ -340,7 +340,7 @@ A blue shopping cart icon sits in the center with a green map icon to its left a
 
 **Reader Menu Rows Stagger Rise**　 ·　 [Play video](../library/by-app/Apple%20Books/snippets/130-reader-menu-rows-stagger-rise-interaction/video.mp4)　 ·　 974 × 876　 ·　 6.2 s
 
-[Design guide](../guides/snippets/130/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md)
+[Design guide](../guides/snippets/130/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md) · [Apple Books flows on Refcat](https://refcat.app/en/library/apps/apple-books-1w65v6)
 
 [View Swift source](../library/by-app/Apple%20Books/snippets/130-reader-menu-rows-stagger-rise-interaction/source.swift)
 
@@ -365,7 +365,7 @@ Speed, Accessibility
 
 **Button Flip Trophy Morph**　 ·　 [Play video](../library/by-app/Duolingo/snippets/129-button-flip-trophy-morph-animation/video.mp4)　 ·　 768 × 1066　 ·　 6.2 s
 
-[Design guide](../guides/snippets/129/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/snippets/129/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 [View Swift source](../library/by-app/Duolingo/snippets/129-button-flip-trophy-morph-animation/source.swift)
 
@@ -428,7 +428,7 @@ A row of round dark keys sits on a black screen, a small grid icon on the first 
 
 **Share Button Export Fill Animation**　 ·　 [Play video](../library/by-app/ChatGPT/snippets/126-share-button-export-fill-animation/video.mp4)　 ·　 1180 × 262　 ·　 5.6 s
 
-[Design guide](../guides/snippets/126/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/snippets/126/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 [View Swift source](../library/by-app/ChatGPT/snippets/126-share-button-export-fill-animation/source.swift)
 
@@ -449,7 +449,7 @@ A black pill shaped Share button sits on an off white screen. Tapping it gives a
 
 **Hold Stamp Check Burst Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Habits/snippets/125-hold-stamp-check-burst-interaction/video.mp4)　 ·　 1180 × 2048　 ·　 5.8 s
 
-[Design guide](../guides/snippets/125/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
+[Design guide](../guides/snippets/125/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md) · [Not Boring Habits flows on Refcat](https://refcat.app/en/library/apps/not-boring-habits-13veor)
 
 [View Swift source](../library/by-app/Not%20Boring%20Habits/snippets/125-hold-stamp-check-burst-interaction/source.swift)
 
@@ -474,7 +474,7 @@ Motivation, Retention, Sense of Progress, Memorable
 
 **Scratch Card Foil Reveal Interaction**　 ·　 [Play video](../library/by-app/Swiggy/snippets/124-scratch-card-foil-reveal-interaction/video.mp4)　 ·　 1180 × 1780　 ·　 15.2 s
 
-[Design guide](../guides/snippets/124/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/snippets/124/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 [View Swift source](../library/by-app/Swiggy/snippets/124-scratch-card-foil-reveal-interaction/source.swift)
 
@@ -495,7 +495,7 @@ An orange foil scratch card rests on a dark background. A finger drags across th
 
 **Ribbed Style Drum Swipe Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Camera/snippets/123-ribbed-style-drum-swipe-interaction/video.mp4)　 ·　 1180 × 1120　 ·　 6.2 s
 
-[Design guide](../guides/snippets/123/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md)
+[Design guide](../guides/snippets/123/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md) · [Not Boring Camera flows on Refcat](https://refcat.app/en/library/apps/not-boring-camera-jfr23z)
 
 [View Swift source](../library/by-app/Not%20Boring%20Camera/snippets/123-ribbed-style-drum-swipe-interaction/source.swift)
 
@@ -516,7 +516,7 @@ A violet drum with raised ribs sits under a dark viewfinder strip with faint gri
 
 **Circular Multiplier Dial Drag Interaction**　 ·　 [Play video](../library/by-app/Revolut/snippets/122-circular-multiplier-dial-drag-interaction/video.mp4)　 ·　 1180 × 1060　 ·　 3.3 s
 
-[Design guide](../guides/snippets/122/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/snippets/122/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 [View Swift source](../library/by-app/Revolut/snippets/122-circular-multiplier-dial-drag-interaction/source.swift)
 

@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Pinterest Splash**　 ·　 [Play video](../library/by-app/Pinterest/shots/0363-pinterest-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/0363/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/shots/0363/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md) · [Pinterest flows on Refcat](https://refcat.app/en/library/apps/pinterest-1eakxo)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon app launch, the Pinterest logo sits centered on a clean white background. I
 
 **Shop Orders Animated Empty Screen**　 ·　 [Play video](../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0364/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/shots/0364/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Full flow on Refcat: Orders](https://refcat.app/en/library/apps/shop-11qegk/flows/orders-s6cnq5)
 
 
 ```text
@@ -82,7 +82,7 @@ In Microsoft Outlook&#x27;s iOS app, scrolling through the calendar view trigger
 
 **Balance Creating Program Animation**　 ·　 [Play video](../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.6 s
 
-[Design guide](../guides/shots/0368/DESIGN.md) · [App design](../guides/apps/balance-90eef613/DESIGN.md)
+[Design guide](../guides/shots/0368/DESIGN.md) · [App design](../guides/apps/balance-90eef613/DESIGN.md) · [Balance flows on Refcat](https://refcat.app/en/library/apps/balance-lpqdh5)
 
 
 ```text
@@ -158,7 +158,7 @@ The interaction begins with a loading spinner in a bottom sheet indicating setup
 
 **Nike Training Club Achievement Badge Showcase**　 ·　 [Play video](../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0378/DESIGN.md) · [App design](../guides/apps/nike-training-club-ee036a0a/DESIGN.md)
+[Design guide](../guides/shots/0378/DESIGN.md) · [App design](../guides/apps/nike-training-club-ee036a0a/DESIGN.md) · [Full flow on Refcat: Achievements](https://refcat.app/en/library/apps/nike-training-club-vn6t3p/flows/achievements-du42cd)
 
 
 ```text
@@ -291,7 +291,7 @@ This onboarding loader visualizes the creation of a personalized workout plan. A
 
 **Endel Adjust Sound Pad Slider Interaction**　 ·　 [Play video](../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0389/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/shots/0389/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md) · [Full flow on Refcat: Tuning sound](https://refcat.app/en/library/apps/endel-1a91gk/flows/tuning-sound-1i98io)
 
 
 ```text
@@ -310,7 +310,7 @@ Tapping the &#x27;Tune Sound&#x27; option slides up a bottom sheet containing a 
 
 **Riveo Projects Empty State**　 ·　 [Play video](../library/by-app/Riveo/shots/0390-riveo-projects-empty-state/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0390/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/shots/0390/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md) · [Full flow on Refcat: Projects](https://refcat.app/en/library/apps/riveo-tyfkq8/flows/projects-1o9x2c)
 
 
 ```text
@@ -329,7 +329,7 @@ Upon tapping the Projects tab, the empty state screen loads with a beautifully s
 
 **Riveo What&#x27;s New Swipe**　 ·　 [Play video](../library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/video.mp4)　 ·　 2000 × 2000　 ·　 32.9 s
 
-[Design guide](../guides/shots/0392/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/shots/0392/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md) · [Full flow on Refcat: What’s new](https://refcat.app/en/library/apps/riveo-tyfkq8/flows/what-s-new-1eefhq)
 
 
 ```text
@@ -367,7 +367,7 @@ This interaction demonstrates Apple&#x27;s Find My precision finding. It begins 
 
 **Creme Scroll Recipe Steps Morph**　 ·　 [Play video](../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4)　 ·　 2000 × 2000　 ·　 17.0 s
 
-[Design guide](../guides/shots/0394/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md)
+[Design guide](../guides/shots/0394/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md) · [Full flow on Refcat: Cooking steps](https://refcat.app/en/library/apps/creme-ixqx2d/flows/cooking-steps-13i5sh)
 
 
 ```text
@@ -386,7 +386,7 @@ This interaction showcases a highly polished scroll-driven transition in a recip
 
 **Creme Recipe Preview Minimise**　 ·　 [Play video](../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0395/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md)
+[Design guide](../guides/shots/0395/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md) · [Full flow on Refcat: Recipe detail](https://refcat.app/en/library/apps/creme-ixqx2d/flows/recipe-detail-1yig98)
 
 
 ```text

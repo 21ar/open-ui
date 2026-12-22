@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/google-fit-e910aaae/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/google-fit-kwirsi) · [Android](https://refcat.app/en/library/apps/google-fit-1qzphl)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/google-fit-e910aaae/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

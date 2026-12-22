@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **The Outsiders Readiness Bar Beam Pulse Animation**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.9 s
 
-[Design guide](../guides/shots/1598/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1598/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [The Outsiders flows on Refcat](https://refcat.app/en/library/apps/the-outsiders-1pxfba)
 
 
 ```text
@@ -63,7 +63,7 @@ An onboarding setup screen featuring a skeuomorphic typewriter platen bar contro
 
 **Apple Customize Control Center How to Animation**　 ·　 [Play video](../library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.0 s
 
-[Design guide](../guides/shots/2101/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/2101/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -105,7 +105,7 @@ Attention, Memorable
 
 **Swiggy Instamart Curve Swipe Bottom Navigation Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.6 s
 
-[Design guide](../guides/shots/1909/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1909/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Instamart](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/instamart-1id0oc)
 
 
 ```text
@@ -162,7 +162,7 @@ This interaction showcases a delightful rating experience. Tapping or scrubbing 
 
 **Revolut Feature Intro Value Prop Swipe Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/video.mp4)　 ·　 2000 × 2000　 ·　 14.0 s
 
-[Design guide](../guides/shots/1606/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1606/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -219,7 +219,7 @@ This interaction showcases the iOS Measure app&#x27;s level tool. As the user ti
 
 **Pi Splash**　 ·　 [Play video](../library/by-app/Pi/shots/0039-pi-splash/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0039/DESIGN.md) · [App design](../guides/apps/pi-a1343885/DESIGN.md)
+[Design guide](../guides/shots/0039/DESIGN.md) · [App design](../guides/apps/pi-a1343885/DESIGN.md) · [Pi flows on Refcat](https://refcat.app/en/library/apps/pi-2i2mkk)
 
 
 ```text
@@ -238,7 +238,7 @@ The onboarding flow begins with a clean splash screen that transitions into the 
 
 **Shop 3D Snow Globe Spin Look Around Animation**　 ·　 [Play video](../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/2191/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/shots/2191/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Shop flows on Refcat](https://refcat.app/en/library/apps/shop-11qegk)
 
 
 ```text
@@ -257,7 +257,7 @@ A 3D glass snow globe endlessly rotates on a illuminated metallic pedestal, disp
 
 **Arc Search Farewell Logo Animation**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/2174-arc-search-farewell-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/2174/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/2174/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 
 ```text
@@ -276,7 +276,7 @@ On the Arc Search farewell announcement screen, the vibrant brand logo continuou
 
 **Bevel Intelligence Feature Cards Pop Animation**　 ·　 [Play video](../library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/2172/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/2172/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Bevel flows on Refcat](https://refcat.app/en/library/apps/bevel-1oygxh)
 
 
 ```text
@@ -295,7 +295,7 @@ In this onboarding feature showcase, dark floating feature chips and pill cards 
 
 **Opal Setup Complete Welcome Gem Animation**　 ·　 [Play video](../library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/2160/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/2160/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text
@@ -314,7 +314,7 @@ The flow opens with a monochrome seal spinning and pulsing on a black screen bef
 
 **Uber Year in Review 2026 Coin Reveal Animation**　 ·　 [Play video](../library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/video.mp4)　 ·　 720 × 720　 ·　 8.4 s
 
-[Design guide](../guides/shots/2153/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/2153/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Uber flows on Refcat](https://refcat.app/en/library/apps/uber-1katjn)
 
 
 ```text
@@ -333,7 +333,7 @@ A year-in-review story card flips into focus before revealing a floating 3D meta
 
 **Revolut Select Plan Tab Scroll Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 18.7 s
 
-[Design guide](../guides/shots/2119/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2119/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Full flow on Refcat: Selecting a plan](https://refcat.app/en/library/apps/revolut-1lfx68/flows/selecting-a-plan-17rpiv)
 
 
 ```text
@@ -352,7 +352,7 @@ Users navigate between subscription tiers (Plus, Premium, Metal) via top tab tap
 
 **Uber Search Border Highlight Animation**　 ·　 [Play video](../library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.5 s
 
-[Design guide](../guides/shots/2108/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/2108/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Uber flows on Refcat](https://refcat.app/en/library/apps/uber-1katjn)
 
 
 ```text
@@ -371,7 +371,7 @@ On the Uber home screen in dark mode, an ambient luminous border trace animates 
 
 **CRED Swipe to Pay Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.6 s
 
-[Design guide](../guides/shots/2098/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/2098/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -390,7 +390,7 @@ On the payment screen, the user completes checkout by dragging a horizontal slid
 
 **Airbnb Tactile Tab Button Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/2076/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/2076/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -447,7 +447,7 @@ An introductory onboarding sequence presents the app&#x27;s expanded AI travel a
 
 **Granola Intro Value Prop Slide Interaction**　 ·　 [Play video](../library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.6 s
 
-[Design guide](../guides/shots/2063/DESIGN.md) · [App design](../guides/apps/granola-a1e51dc8/DESIGN.md)
+[Design guide](../guides/shots/2063/DESIGN.md) · [App design](../guides/apps/granola-a1e51dc8/DESIGN.md) · [Granola flows on Refcat](https://refcat.app/en/library/apps/granola-b969fl)
 
 
 ```text
@@ -466,7 +466,7 @@ The Granola intro screen uses an auto-advancing carousel to present its core val
 
 **Wabi New Button Glass Gradient 3D Animation**　 ·　 [Play video](../library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/video.mp4)　 ·　 2160 × 2160　 ·　 27.1 s
 
-[Design guide](../guides/shots/2061/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/2061/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 
 ```text

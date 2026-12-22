@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Swiggy Dineout DineCash Toggle Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/1783/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1783/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Dineout](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/dineout-1lve04)
 
 
 ```text
@@ -44,7 +44,7 @@ When the user taps the &#x27;Use DineCash&#x27; toggle, the bill summary section
 
 **Duolingo Weekend Quest Sculpture Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.0 s
 
-[Design guide](../guides/shots/1779/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1779/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Quests](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/quests-1u1i6u)
 
 
 ```text
@@ -63,7 +63,7 @@ This interaction showcases a celebratory reveal of a quest sculpture. The animat
 
 **Spotify 2025 Wrapped Intro Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1739/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1739/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: 2025 Wrapped](https://refcat.app/en/library/apps/spotify-ab0nul/flows/2025-wrapped-f78ouz)
 
 
 ```text
@@ -120,7 +120,7 @@ This interaction features a series of circular artist avatars that orbit and flo
 
 **Mymind Splash Intro Animation**　 ·　 [Play video](../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.7 s
 
-[Design guide](../guides/shots/1718/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/shots/1718/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md) · [Mymind flows on Refcat](https://refcat.app/en/library/apps/mymind-cdv5qx)
 
 
 ```text
@@ -143,7 +143,7 @@ Focus, Clarity, Recognition, Trust, Delight.
 
 **Runbuds App Icon Lock Animation**　 ·　 [Play video](../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.0 s
 
-[Design guide](../guides/shots/1713/DESIGN.md) · [App design](../guides/apps/runbuds-45d89db4/DESIGN.md)
+[Design guide](../guides/shots/1713/DESIGN.md) · [App design](../guides/apps/runbuds-45d89db4/DESIGN.md) · [Runbuds flows on Refcat](https://refcat.app/en/library/apps/runbuds-k9rq8n)
 
 
 ```text
@@ -162,7 +162,7 @@ This interaction features a central app icon with a colorful gradient background
 
 **Hinge Intro Background Video**　 ·　 [Play video](../library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4)　 ·　 2160 × 2160　 ·　 16.2 s
 
-[Design guide](../guides/shots/1695/DESIGN.md) · [App design](../guides/apps/hinge-e58bb795/DESIGN.md)
+[Design guide](../guides/shots/1695/DESIGN.md) · [App design](../guides/apps/hinge-e58bb795/DESIGN.md) · [Hinge flows on Refcat](https://refcat.app/en/library/apps/hinge-7wapym)
 
 
 ```text
@@ -200,7 +200,7 @@ The onboarding screen for Endless Summer features a static header, description t
 
 **Waymo Intro Video**　 ·　 [Play video](../library/by-app/Waymo/shots/1505-waymo-intro-video/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/1505/DESIGN.md) · [App design](../guides/apps/waymo-ab3d54dd/DESIGN.md)
+[Design guide](../guides/shots/1505/DESIGN.md) · [App design](../guides/apps/waymo-ab3d54dd/DESIGN.md) · [Waymo flows on Refcat](https://refcat.app/en/library/apps/waymo-1egce4)
 
 
 ```text
@@ -219,7 +219,7 @@ An immersive onboarding splash screen featuring a continuous background video sh
 
 **Family Top Navigation Icon Morph Between Screens**　 ·　 [Play video](../library/by-app/Family/shots/1360-family-top-navigation-icon-morph-between-screens/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1360/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1360/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -238,7 +238,7 @@ During a multi-step wallet creation flow, tapping Continue advances from the &#x
 
 **Not Boring Camera Customize Camera Morph Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/1328/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md)
+[Design guide](../guides/shots/1328/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md) · [Full flow on Refcat: Customizing camera](https://refcat.app/en/library/apps/not-boring-camera-jfr23z/flows/customizing-camera-jl8ma1)
 
 
 ```text
@@ -314,7 +314,7 @@ During this onboarding sequence, a digital wallet pass remains centered on the s
 
 **Coinbase Wallet Onboarding Assets Animation**　 ·　 [Play video](../library/by-app/Coinbase%20Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/video.mp4)　 ·　 2000 × 2000　 ·　 19.9 s
 
-[Design guide](../guides/shots/1200/DESIGN.md) · [App design](../guides/apps/coinbase-wallet-d7b9b0e3/DESIGN.md)
+[Design guide](../guides/shots/1200/DESIGN.md) · [App design](../guides/apps/coinbase-wallet-d7b9b0e3/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/coinbase-wallet-sp9te1/flows/onboarding-kh1pwg)
 
 
 ```text
@@ -333,7 +333,7 @@ This onboarding sequence for Coinbase Wallet uses a series of beautifully timed,
 
 **Unfold Accept Payments Bio Sites Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/1144/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/shots/1144/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md) · [Full flow on Refcat: Site payments](https://refcat.app/en/library/apps/unfold-xuxpx3/flows/site-payments-1q2s51)
 
 
 ```text
@@ -352,7 +352,7 @@ This intro animation showcases the &#x27;Accept payments&#x27; feature of Bio Si
 
 **Unfold Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1135-unfold-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 13.1 s
 
-[Design guide](../guides/shots/1135/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/shots/1135/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md) · [Unfold flows on Refcat](https://refcat.app/en/library/apps/unfold-xuxpx3)
 
 
 ```text
@@ -371,7 +371,7 @@ The onboarding screen starts with a dark purple background featuring a metallic,
 
 **Waterllama Invite Friends Sheet**　 ·　 [Play video](../library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0172/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/shots/0172/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md) · [Full flow on Refcat: Sharing to friends](https://refcat.app/en/library/apps/waterllama-159npz/flows/sharing-to-friends-1nyi9o)
 
 
 ```text
@@ -428,7 +428,7 @@ The animation begins on a dark splash screen with a prominent red logo and a &#x
 
 **CRED Button Loading to Tick Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0823-cred-button-loading-to-tick-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0823/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0823/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -447,7 +447,7 @@ Upon tapping the primary &#x27;Continue&#x27; button, the text &#x27;Continue -&
 
 **CRED Button Loader Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0765-cred-button-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0765/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0765/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -466,7 +466,7 @@ An OTP verification screen features a black primary button containing a unique l
 
 **YouTube Premium Features Story**　 ·　 [Play video](../library/by-app/YouTube/shots/0736-youtube-premium-features-story/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0736/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
+[Design guide](../guides/shots/0736/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md) · [Full flow on Refcat: Premium benefits](https://refcat.app/en/library/apps/youtube-am73yj/flows/premium-benefits-i4q3et)
 
 
 ```text

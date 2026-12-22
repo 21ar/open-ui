@@ -44,7 +44,7 @@ This interaction showcases a caffeine limit picker during onboarding. Tapping pr
 
 **Duolingo Super Offer Fireworks Sheet Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/shots/1840/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1840/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Subscribing to Super Duolingo](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/subscribing-to-super-duolingo-qh5kzk)
 
 
 ```text
@@ -63,7 +63,7 @@ A promotional bottom sheet for Super Duolingo features subtle, looping firework-
 
 **Shazam Button Pulse Background Gradient Animation**　 ·　 [Play video](../library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/shots/1837/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
+[Design guide](../guides/shots/1837/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md) · [Shazam flows on Refcat](https://refcat.app/en/library/apps/shazam-1y7jgi)
 
 
 ```text
@@ -82,7 +82,7 @@ When the user taps to initiate Shazam, the dark background comes alive with a ri
 
 **ChatGPT Your Year Outro Cards Swipe Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.4 s
 
-[Design guide](../guides/shots/1836/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/1836/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 
 ```text
@@ -101,7 +101,7 @@ A horizontal carousel of cards at the bottom of a yearly recap screen is swiped 
 
 **Retro Year in Photos Bubble Drop Interaction**　 ·　 [Play video](../library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.9 s
 
-[Design guide](../guides/shots/1832/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/1832/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -177,7 +177,7 @@ Upon launching the app, the splash screen displays a bold red background with th
 
 **Duolingo Duo Pop from Mascot Head Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.4 s
 
-[Design guide](../guides/shots/1797/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1797/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction features a series of overlapping monochromatic cards arranged i
 
 **Duolingo Combo 5 Thunder Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1795-duolingo-combo-5-thunder-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1795/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1795/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -234,7 +234,7 @@ Upon completing a correct chess puzzle move, a multi-layered reward animation tr
 
 **Blinkit Secret Santa How to Play Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/video.mp4)　 ·　 2160 × 2160　 ·　 37.3 s
 
-[Design guide](../guides/shots/1791/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/1791/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -253,7 +253,7 @@ The interaction begins when the user taps the &#x27;How to play?&#x27; button on
 
 **Craft Swipe Left Right to Change Block Style Coachmark Interaction**　 ·　 [Play video](../library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/1785/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/shots/1785/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md) · [Craft flows on Refcat](https://refcat.app/en/library/apps/craft-1dgndz)
 
 
 ```text
@@ -272,7 +272,7 @@ This interaction guides users through block styling in Craft. Tapping the intera
 
 **Swiggy Saved in One Blck Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.8 s
 
-[Design guide](../guides/shots/1768/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1768/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Swiggy One membership](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/swiggy-one-membership-1amksu)
 
 
 ```text
@@ -367,7 +367,7 @@ When the user changes the hour count using either the plus/minus buttons or the 
 
 **Insight Timer Feeling Slider Interaction**　 ·　 [Play video](../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.8 s
 
-[Design guide](../guides/shots/1714/DESIGN.md) · [App design](../guides/apps/insight-timer-13093953/DESIGN.md)
+[Design guide](../guides/shots/1714/DESIGN.md) · [App design](../guides/apps/insight-timer-13093953/DESIGN.md) · [Insight Timer flows on Refcat](https://refcat.app/en/library/apps/insight-timer-1cflqf)
 
 
 ```text
@@ -386,7 +386,7 @@ In this meditation player interface, the user logs their post-session feeling us
 
 **Corner Splash Intro Animation**　 ·　 [Play video](../library/by-app/Corner/shots/1708-corner-splash-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 35.3 s
 
-[Design guide](../guides/shots/1708/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md)
+[Design guide](../guides/shots/1708/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md) · [Corner flows on Refcat](https://refcat.app/en/library/apps/corner-1l2mmr)
 
 
 ```text
@@ -424,7 +424,7 @@ In this hiking tracker app, dragging or scrolling horizontally across the screen
 
 **How We Feel Seasonal Snapshot Blobs Scale Color Animation**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.1 s
 
-[Design guide](../guides/shots/1684/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/shots/1684/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [How We Feel flows on Refcat](https://refcat.app/en/library/apps/how-we-feel-1vb2nc)
 
 
 ```text
@@ -443,7 +443,7 @@ A cluster of circular blobs continuously scales, pulses, and transitions through
 
 **Brilliant Koji Mascot Perfect Score Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.3 s
 
-[Design guide](../guides/shots/1674/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/1674/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Brilliant flows on Refcat](https://refcat.app/en/library/apps/brilliant-1apmv7)
 
 
 ```text
@@ -462,7 +462,7 @@ Upon completing a task, a 3D green mascot and a blue dumbbell bounce playfully o
 
 **Alma Nutrition Score Progress Animation**　 ·　 [Play video](../library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.9 s
 
-[Design guide](../guides/shots/1670/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/shots/1670/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Full flow on Refcat: Alma score](https://refcat.app/en/library/apps/alma-ypvvo/flows/alma-score-lgj6r0)
 
 
 ```text

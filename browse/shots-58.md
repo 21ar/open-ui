@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Reddit Username Confirm Confetti**　 ·　 [Play video](../library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0731/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/shots/0731/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md) · [Reddit flows on Refcat](https://refcat.app/en/library/apps/reddit-l6gl15)
 
 
 ```text
@@ -139,7 +139,7 @@ The interaction begins with a slide-to-start button at the bottom of the screen.
 
 **Reddit Gestures Popup**　 ·　 [Play video](../library/by-app/Reddit/shots/0740-reddit-gestures-popup/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0740/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/shots/0740/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md) · [Reddit flows on Refcat](https://refcat.app/en/library/apps/reddit-l6gl15)
 
 
 ```text
@@ -158,7 +158,7 @@ This onboarding flow introduces Reddit&#x27;s gesture controls using a modal pop
 
 **Swiggy Diwali Theme Pull to Refresh Loader**　 ·　 [Play video](../library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0741/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0741/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -177,7 +177,7 @@ When the user pulls down to refresh the feed, a custom Diwali Diya icon appears,
 
 **Swiggy IPO Story Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 30.5 s
 
-[Design guide](../guides/shots/0742/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0742/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction showcases a premium horizontal card scroll within the Air India
 
 **Any Distance 3D Map**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0744-any-distance-3d-map/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0744/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/shots/0744/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md) · [Any Distance flows on Refcat](https://refcat.app/en/library/apps/any-distance-1kvb80)
 
 
 ```text
@@ -272,7 +272,7 @@ This interaction showcases a highly skeuomorphic, hardware-inspired settings int
 
 **Duolingo Changelog Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0747-duolingo-changelog-animation/video.mp4)　 ·　 2000 × 2000　 ·　 30.1 s
 
-[Design guide](../guides/shots/0747/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0747/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -367,7 +367,7 @@ The interaction begins with a simulated CRT monitor displaying a horizontal, mul
 
 **Duolingo Welcome Back Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0756/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0756/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -386,7 +386,7 @@ This onboarding animation welcomes returning users with a dynamic sequence. It b
 
 **Duolingo Expanded Courses Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0757/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0757/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Courses](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/courses-tizcmm)
 
 
 ```text
@@ -424,7 +424,7 @@ The onboarding screen features a central collage of music-themed stickers, inclu
 
 **Google Gemini Logo Drop Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/0771/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/shots/0771/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md) · [Google Gemini flows on Refcat](https://refcat.app/en/library/apps/google-gemini-1rh7aq)
 
 
 ```text
@@ -443,7 +443,7 @@ Upon entering the Gemini Live state, the iconic four-pointed sparkle logo drops 
 
 **Google Gemini Voice Picker Interaction**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/0760-google-gemini-voice-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 40.4 s
 
-[Design guide](../guides/shots/0760/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/shots/0760/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md) · [Full flow on Refcat: Changing gemini voice](https://refcat.app/en/library/apps/google-gemini-1rh7aq/flows/changing-gemini-voice-yxpm0m)
 
 
 ```text

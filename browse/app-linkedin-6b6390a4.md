@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/linkedin-6b6390a4/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/linkedin-isnkzc) · [Android](https://refcat.app/en/library/apps/linkedin-18kyro) · [Web](https://refcat.app/en/library/apps/linkedin-c2ryde)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/linkedin-6b6390a4/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

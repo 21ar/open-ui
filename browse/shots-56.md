@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Reddit Gestures Tooltip**　 ·　 [Play video](../library/by-app/Reddit/shots/0669-reddit-gestures-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 15.5 s
 
-[Design guide](../guides/shots/0669/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/shots/0669/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md) · [Reddit flows on Refcat](https://refcat.app/en/library/apps/reddit-l6gl15)
 
 
 ```text
@@ -63,7 +63,7 @@ Upon opening the unlogged sets bottom sheet, an educational tooltip displays a l
 
 **Reddit Swipe to Tab Switch**　 ·　 [Play video](../library/by-app/Reddit/shots/0670-reddit-swipe-to-tab-switch/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0670/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/shots/0670/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md) · [Reddit flows on Refcat](https://refcat.app/en/library/apps/reddit-l6gl15)
 
 
 ```text
@@ -82,7 +82,7 @@ Swiping horizontally anywhere on the screen transitions between different conten
 
 **Apple Torch Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0671-apple-torch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.2 s
 
-[Design guide](../guides/shots/0671/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0671/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -101,7 +101,7 @@ This interaction showcases the iOS flashlight control within the Dynamic Island 
 
 **Bear Pull Down to Search Interaction**　 ·　 [Play video](../library/by-app/Bear/shots/0679-bear-pull-down-to-search-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0679/DESIGN.md) · [App design](../guides/apps/bear-7b9f56b4/DESIGN.md)
+[Design guide](../guides/shots/0679/DESIGN.md) · [App design](../guides/apps/bear-7b9f56b4/DESIGN.md) · [Full flow on Refcat: Searching Bear](https://refcat.app/en/library/apps/bear-1m7xf5/flows/searching-bear-vp8ng6)
 
 
 ```text
@@ -120,7 +120,7 @@ In the Bear app, pulling down on a note triggers a search interface. As the user
 
 **Duolingo Earned Gems Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0678-duolingo-earned-gems-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/0678/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0678/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -158,7 +158,7 @@ The illustration features a green upward-trending arrow, a bank building, and a 
 
 **Duolingo Daily Quest Complete Trail Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0673-duolingo-daily-quest-complete-trail-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0673/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0673/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Quests](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/quests-1u1i6u)
 
 
 ```text
@@ -177,7 +177,7 @@ Upon completing a daily quest, the chest icon on the progress card pops open, re
 
 **Duolingo Math and Music Splash**　 ·　 [Play video](../library/by-app/Duolingo/shots/0676-duolingo-math-and-music-splash/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/0676/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0676/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -196,7 +196,7 @@ This onboarding splash screen features continuous, looping animations that bring
 
 **Duolingo Leaderboard Move up Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0674-duolingo-leaderboard-move-up-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0674/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0674/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Leaderboard](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/leaderboard-1hkay4)
 
 
 ```text
@@ -215,7 +215,7 @@ Upon entering the leaderboard screen, the list automatically scrolls to animate 
 
 **Duolingo Family Plan Ad**　 ·　 [Play video](../library/by-app/Duolingo/shots/0675-duolingo-family-plan-ad/video.mp4)　 ·　 2000 × 2000　 ·　 29.6 s
 
-[Design guide](../guides/shots/0675/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0675/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -234,7 +234,7 @@ This promotional story sequence uses auto-advancing animated slides to introduce
 
 **YouTube Shots Like Animation**　 ·　 [Play video](../library/by-app/YouTube/shots/0680-youtube-shots-like-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0680/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
+[Design guide](../guides/shots/0680/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md) · [Full flow on Refcat: Liking a short](https://refcat.app/en/library/apps/youtube-am73yj/flows/liking-a-short-82x8fz)
 
 
 ```text
@@ -253,7 +253,7 @@ When the user taps the Like button on a YouTube Short, the thumbs-up icon underg
 
 **Duolingo Thermometer Slider**　 ·　 [Play video](../library/by-app/Duolingo/shots/0681-duolingo-thermometer-slider/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0681/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0681/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -272,7 +272,7 @@ This interaction showcases a custom thermometer-style slider used for numerical 
 
 **Duolingo Perfect Lesson Disco**　 ·　 [Play video](../library/by-app/Duolingo/shots/0682-duolingo-perfect-lesson-disco/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0682/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0682/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-1pkvnp)
 
 
 ```text
@@ -291,7 +291,7 @@ Upon completing a perfect lesson, the screen transitions to a celebratory DJ boo
 
 **Duolingo Practice Complete Dance**　 ·　 [Play video](../library/by-app/Duolingo/shots/0683-duolingo-practice-complete-dance/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/0683/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0683/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Practice](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/practice-zd8lag)
 
 
 ```text
@@ -310,7 +310,7 @@ On practice completion, animated characters dance while three stat cards slide u
 
 **CRED You Won Notes Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0684-cred-you-won-notes-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0684/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0684/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -329,7 +329,7 @@ Upon winning a reward, individual 3D purple currency notes flutter down from the
 
 **Duolingo Perfect Lesson**　 ·　 [Play video](../library/by-app/Duolingo/shots/0685-duolingo-perfect-lesson/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/0685/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0685/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-1pkvnp)
 
 
 ```text
@@ -348,7 +348,7 @@ Upon completing a perfect lesson, a celebratory sequence triggers. Characters ju
 
 **Duolingo 2 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0686-duolingo-2-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0686/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0686/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -371,7 +371,7 @@ Motivation, Retention, Sense of Progress
 
 **Duolingo Drag and Drop Cents Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0687-duolingo-drag-and-drop-cents-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0687/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0687/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -390,7 +390,7 @@ This interaction demonstrates a drag-and-drop mechanic in an educational context
 
 **Duolingo Practice Reminders Notification Nudge**　 ·　 [Play video](../library/by-app/Duolingo/shots/0688-duolingo-practice-reminders-notification-nudge/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0688/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0688/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -409,7 +409,7 @@ An onboarding or feature-introduction screen showcases a simulated push notifica
 
 **Duolingo Streak Card and Share Sheet**　 ·　 [Play video](../library/by-app/Duolingo/shots/0689-duolingo-streak-card-and-share-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0689/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0689/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -428,7 +428,7 @@ Upon tapping the share button, a bottom sheet slides up from the bottom of the s
 
 **Swiggy Tip Delivery Partners Diwali Theme Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/0703-swiggy-tip-delivery-partners-diwali-theme-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.7 s
 
-[Design guide](../guides/shots/0703/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0703/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Adding a tip](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/adding-a-tip-ugc1cz)
 
 
 ```text
@@ -447,7 +447,7 @@ On the checkout screen, the &#x27;Say thanks with a Tip!&#x27; card features a s
 
 **CRED Check Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0690-cred-check-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/0690/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0690/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -470,7 +470,7 @@ Speed, Trust, Memorable
 
 **Duolingo Mini Add Friend Nudge**　 ·　 [Play video](../library/by-app/Duolingo/shots/0691-duolingo-mini-add-friend-nudge/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0691/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0691/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Adding a friend](https://refcat.app/en/library/apps/duolingo-1t3oox/flows/adding-a-friend-12k3xs)
 
 
 ```text

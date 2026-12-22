@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/bevel-1oygxh) · [Web](https://refcat.app/en/library/apps/bevel-1r5x7m)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/bevel-a2a7fc6a/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

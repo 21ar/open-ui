@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/mimo-b03d802b/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/mimo-fb5s3) · [Android](https://refcat.app/en/library/apps/mimo-1ql0fq)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/mimo-b03d802b/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

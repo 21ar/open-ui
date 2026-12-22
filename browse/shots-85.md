@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Duolingo 126 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1650-duolingo-126-day-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1650/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1650/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -44,7 +44,7 @@ The animation begins with a greyed-out flame icon and the number 126. A vibrant,
 
 **Duolingo Sparkle Sculpt Pop Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/2124-duolingo-sparkle-sculpt-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/shots/2124/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2124/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -63,7 +63,7 @@ On a quest progress modal, a rough uncarved stone block rests atop a pedestal. A
 
 **CRED Ticket Pop on Slider Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/2122-cred-ticket-pop-on-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.5 s
 
-[Design guide](../guides/shots/2122/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/2122/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -101,7 +101,7 @@ The user finishes drawing a signature (&#x27;60&#x27;) on a landscape canvas. Ta
 
 **CRED Pay with Face ID Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1944-cred-pay-with-face-id-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.6 s
 
-[Design guide](../guides/shots/1944/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1944/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -120,7 +120,7 @@ This interaction features a looping preview animation inside an onboarding card 
 
 **Telegram Add Phone State**　 ·　 [Play video](../library/by-app/Telegram/shots/0075-telegram-add-phone-state/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0075/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0075/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Telegram flows on Refcat](https://refcat.app/en/library/apps/telegram-ukgqev)
 
 
 ```text
@@ -158,7 +158,7 @@ In a Sudoku onboarding bottom sheet modal, users select sound preferences using 
 
 **Nike Run Club Countdown**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0097-nike-run-club-countdown/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0097/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/shots/0097/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md) · [Full flow on Refcat: Setting run countdown](https://refcat.app/en/library/apps/nike-run-club-r1xmf4/flows/setting-run-countdown-11hsc5)
 
 
 ```text
@@ -177,7 +177,7 @@ Tapping the yellow &#x27;START&#x27; button triggers a full-screen black takeove
 
 **Timepage Color Picker Interaction**　 ·　 [Play video](../library/by-app/Timepage/shots/0092-timepage-color-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0092/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/shots/0092/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md) · [Timepage flows on Refcat](https://refcat.app/en/library/apps/timepage-1l6p9o)
 
 
 ```text
@@ -272,7 +272,7 @@ Tapping a user profile on the leaderboard triggers a bottom sheet to slide up fr
 
 **Headspace Splash**　 ·　 [Play video](../library/by-app/Headspace/shots/0030-headspace-splash/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/0030/DESIGN.md) · [App design](../guides/apps/headspace-96e62a2b/DESIGN.md)
+[Design guide](../guides/shots/0030/DESIGN.md) · [App design](../guides/apps/headspace-96e62a2b/DESIGN.md) · [Headspace flows on Refcat](https://refcat.app/en/library/apps/headspace-1g8eq0)
 
 
 ```text
@@ -329,7 +329,7 @@ Upon launching the app, a subtle loading indicator in the center of a clean whit
 
 **Duolingo Battery Fill Up Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/2114-duolingo-battery-fill-up-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.2 s
 
-[Design guide](../guides/shots/2114/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2114/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -348,7 +348,7 @@ Upon solving the puzzle by moving the chess pawn, a success banner slides up fro
 
 **Threads Splash Logo Animation**　 ·　 [Play video](../library/by-app/Threads/shots/2113-threads-splash-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.2 s
 
-[Design guide](../guides/shots/2113/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/2113/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -367,7 +367,7 @@ On cold launch, the Threads splash screen displays a stroke-drawing path animati
 
 **Aave Intro Value Prop 3D Coin Spin Animation**　 ·　 [Play video](../library/by-app/Aave/shots/2104-aave-intro-value-prop-3d-coin-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/shots/2104/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
+[Design guide](../guides/shots/2104/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md) · [Aave flows on Refcat](https://refcat.app/en/library/apps/aave-1qok33)
 
 
 ```text
@@ -386,7 +386,7 @@ On screen entrance, a stylized 3D purple Aave coin drops into view and tilts smo
 
 **X NFL Games Tab Switch Interaction**　 ·　 [Play video](../library/by-app/X/shots/2100-x-nfl-games-tab-switch-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.7 s
 
-[Design guide](../guides/shots/2100/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/2100/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text

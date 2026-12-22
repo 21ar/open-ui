@@ -44,7 +44,7 @@ The identity centers on a modular logo system where circles, diamonds, and recta
 
 **Copilot by Microsoft Design**　 ·　 [Play video](../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/video.mp4)　 ·　 1920 × 1920　 ·　 15.0 s
 
-[Design guide](../guides/motion/167/DESIGN.md) · [App design](../guides/apps/copilot-09888c65/DESIGN.md)
+[Design guide](../guides/motion/167/DESIGN.md) · [App design](../guides/apps/copilot-09888c65/DESIGN.md) · [Copilot flows on Refcat](https://refcat.app/en/library/apps/microsoft-copilot-1o5lba)
 
 
 ```text
@@ -310,7 +310,7 @@ The Meadowwell identity centers on a sophisticated serif typeface and an earthy,
 
 **Eclipse Space by Omoi**　 ·　 [Play video](../library/by-app/Eclipse%20Space/motion/156-eclipse-space-by-omoi/video.mp4)　 ·　 1920 × 1920　 ·　 12.0 s
 
-[Design guide](../guides/motion/156/DESIGN.md) · [App design](../guides/apps/eclipse-space-ee44df99/DESIGN.md)
+[Design guide](../guides/motion/156/DESIGN.md) · [App design](../guides/apps/eclipse-space-ee44df99/DESIGN.md) · [Eclipse Space flows on Refcat](https://refcat.app/en/library/apps/eclipse-space-1gorvf)
 
 
 ```text

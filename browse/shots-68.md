@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Revolut Feature Hero Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/1068/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1068/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -44,7 +44,7 @@ This hero animation features a glossy, transparent 3D sphere that continuously s
 
 **Revolut Card Reader Hero Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1069/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1069/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -63,7 +63,7 @@ A looping 3D hero animation showing a card tapping a reader to trigger a green &
 
 **Ultrahuman Consistent Sleeper Mascot Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/1070/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1070/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -82,7 +82,7 @@ A 3D meditating mascot floats and breathes in a continuous loop inside a dashboa
 
 **Ultrahuman Late Sleeper Mascot Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1071/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1071/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -101,7 +101,7 @@ A 3D mascot representing a late sleeper gently floats and breathes in a looping 
 
 **Ultrahuman Winding Down Timer Text Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1072/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1072/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -139,7 +139,7 @@ Upon launching the app, the splash screen displays a dark background with a prom
 
 **Zomato Intro Card Swipe Animation**　 ·　 [Play video](../library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/1075/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/1075/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -158,7 +158,7 @@ An onboarding screen designed to encourage users to enable contact permissions. 
 
 **Slack Swipe Cards to Read Unread Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.5 s
 
-[Design guide](../guides/shots/1091/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/shots/1091/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Slack flows on Refcat](https://refcat.app/en/library/apps/slack-1fdrcj)
 
 
 ```text
@@ -177,7 +177,7 @@ This interaction allows users to quickly clear their unread messages using a car
 
 **Ultrahuman Something&#x27;s Wrong Mascot Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/1076/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1076/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -196,7 +196,7 @@ A dark error screen features a 3D cat mascot holding a server block. The mascot 
 
 **Ultrahuman Sleep Analysis Pulse Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.0 s
 
-[Design guide](../guides/shots/1090/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1090/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Full flow on Refcat: Sleep](https://refcat.app/en/library/apps/ultrahuman-y91lo/flows/sleep-1wc4fr)
 
 
 ```text
@@ -219,7 +219,7 @@ Motivation, Retention, Sense of Progress
 
 **Revolut Trust Hero Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/1077/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1077/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -238,7 +238,7 @@ This idle animation features a series of translucent, glass-like cards arranged 
 
 **Ultrahuman Positive Recovery Text Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1078-ultrahuman-positive-recovery-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.3 s
 
-[Design guide](../guides/shots/1078/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1078/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Full flow on Refcat: Dynamic recovery](https://refcat.app/en/library/apps/ultrahuman-y91lo/flows/dynamic-recovery-aacule)
 
 
 ```text
@@ -257,7 +257,7 @@ The recovery score animates from 71 (red) to 78 (orange) as a &#x27;+7&#x27; ind
 
 **Ultrahuman Hardware Scan Connecting Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/1080/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1080/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -295,7 +295,7 @@ This feature-introduction bottom sheet uses a looping wiggle animation on a phon
 
 **Zomato Swipe Full Screen Tooltip**　 ·　 [Play video](../library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1089/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/1089/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -314,7 +314,7 @@ Upon tapping the &#x27;Got it!&#x27; button, the full-width onboarding tooltip c
 
 **Co-Star Loading Animation**　 ·　 [Play video](../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/1082/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md)
+[Design guide](../guides/shots/1082/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md) · [Co–Star flows on Refcat](https://refcat.app/en/library/apps/co-star-410aeu)
 
 
 ```text
@@ -333,7 +333,7 @@ This loading screen uses a minimalist aesthetic to engage users during wait time
 
 **Ultrahuman Room Score Ring Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1084/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1084/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -352,7 +352,7 @@ The circular progress ring and central score counter transition from green (91) 
 
 **Ultrahuman Nap Detected Pulse Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1086/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1086/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -409,7 +409,7 @@ This onboarding bottom sheet teaches users how to use text predictions in Outloo
 
 **Telegram Slide to Adjust Video Speed Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1094/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/1094/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Telegram flows on Refcat](https://refcat.app/en/library/apps/telegram-ukgqev)
 
 
 ```text
@@ -428,7 +428,7 @@ A fluid gesture-based interaction within Telegram&#x27;s video player that allow
 
 **One Year Launch Pop Animation**　 ·　 [Play video](../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/1109/DESIGN.md) · [App design](../guides/apps/one-year-f9241a88/DESIGN.md)
+[Design guide](../guides/shots/1109/DESIGN.md) · [App design](../guides/apps/one-year-f9241a88/DESIGN.md) · [One Year flows on Refcat](https://refcat.app/en/library/apps/one-year-xlv77y)
 
 
 ```text
@@ -447,7 +447,7 @@ Upon launching the app, a dense row of hand-drawn purple illustrations pops into
 
 **Queue Dropdown Wiggle Animation**　 ·　 [Play video](../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/1098/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/1098/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Queue · Podcasts flows on Refcat](https://refcat.app/en/library/apps/queue-1vco9d)
 
 
 ```text
@@ -466,7 +466,7 @@ When the user taps the profile icon button in the top right corner, a dropdown m
 
 **Queue Subscribed Logo Flip Animation**　 ·　 [Play video](../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/1099/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/1099/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Subscribing a podcast](https://refcat.app/en/library/apps/queue-1vco9d/flows/subscribing-a-podcast-105z3d)
 
 
 ```text

@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/flipboard-3b713b2b/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/flipboard-1k0nev) · [Android](https://refcat.app/en/library/apps/flipboard-1xdbw7)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/flipboard-3b713b2b/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

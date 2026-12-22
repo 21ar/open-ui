@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/ladder-0bf3d1de/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/ladder-126500)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/ladder-0bf3d1de/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

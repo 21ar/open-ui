@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Swiggy Santa Banner Celebration Text Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.0 s
 
-[Design guide](../guides/shots/1772/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1772/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -44,7 +44,7 @@ The interaction showcases an auto-playing promotional banner on the home screen 
 
 **LinkedIn Year in Review Joined Day Members Daytime Animation**　 ·　 [Play video](../library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/video.mp4)　 ·　 2160 × 2160　 ·　 16.4 s
 
-[Design guide](../guides/shots/1766/DESIGN.md) · [App design](../guides/apps/linkedin-6b6390a4/DESIGN.md)
+[Design guide](../guides/shots/1766/DESIGN.md) · [App design](../guides/apps/linkedin-6b6390a4/DESIGN.md) · [LinkedIn flows on Refcat](https://refcat.app/en/library/apps/linkedin-isnkzc)
 
 
 ```text
@@ -82,7 +82,7 @@ In this onboarding screen, dragging the slider thumb across the custom tick-mark
 
 **ChatGPT Your Year Chat Stats Flip Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.5 s
 
-[Design guide](../guides/shots/1753/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/1753/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 
 ```text
@@ -105,7 +105,7 @@ Curiosity, Personalization, Pride, Engagement, Memorability.
 
 **Spotify 2025 Wrapped Top Artists Transitions**　 ·　 [Play video](../library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/video.mp4)　 ·　 2160 × 2160　 ·　 34.8 s
 
-[Design guide](../guides/shots/1741/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1741/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: 2025 Wrapped](https://refcat.app/en/library/apps/spotify-ab0nul/flows/2025-wrapped-f78ouz)
 
 
 ```text
@@ -124,7 +124,7 @@ The interaction begins with a rhythmic reveal of the top five artists using conc
 
 **Spotify 2025 Wrapped Top Songs Transitions**　 ·　 [Play video](../library/by-app/Spotify/shots/1740-spotify-2025-wrapped-top-songs-transitions/video.mp4)　 ·　 2160 × 2160　 ·　 28.1 s
 
-[Design guide](../guides/shots/1740/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1740/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: Top songs 2025](https://refcat.app/en/library/apps/spotify-ab0nul/flows/top-songs-2025-gqvvbq)
 
 
 ```text
@@ -143,7 +143,7 @@ This interaction demonstrates the Spotify Wrapped experience, characterized by a
 
 **Spotify 2025 Wrapped Listened to Numbers Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.8 s
 
-[Design guide](../guides/shots/1738/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1738/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: 2025 Wrapped](https://refcat.app/en/library/apps/spotify-ab0nul/flows/2025-wrapped-f78ouz)
 
 
 ```text
@@ -162,7 +162,7 @@ This interaction showcases a series of &#x27;Wrapped&#x27; story cards. The firs
 
 **Spotify 2025 Wrapped Highlights Transition Text Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 38.0 s
 
-[Design guide](../guides/shots/1737/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1737/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: 2025 Wrapped](https://refcat.app/en/library/apps/spotify-ab0nul/flows/2025-wrapped-f78ouz)
 
 
 ```text
@@ -181,7 +181,7 @@ This interaction showcases the Spotify Wrapped experience, characterized by bold
 
 **Spotify 2025 Wrapped Top Album Podcast Transition**　 ·　 [Play video](../library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/video.mp4)　 ·　 2160 × 2160　 ·　 15.3 s
 
-[Design guide](../guides/shots/1736/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1736/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: 2025 Wrapped](https://refcat.app/en/library/apps/spotify-ab0nul/flows/2025-wrapped-f78ouz)
 
 
 ```text
@@ -200,7 +200,7 @@ This interaction demonstrates a rhythmic sequence within a year-in-review featur
 
 **Spotify 2025 Wrapped Artist Race Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/video.mp4)　 ·　 2160 × 2160　 ·　 18.3 s
 
-[Design guide](../guides/shots/1734/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1734/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: 2025 Wrapped](https://refcat.app/en/library/apps/spotify-ab0nul/flows/2025-wrapped-f78ouz)
 
 
 ```text
@@ -295,7 +295,7 @@ During Apple Music&#x27;s Replay year-in-review story format, graphics and album
 
 **Insight Timer Notification Permission Arrow Pulse Animation**　 ·　 [Play video](../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/1715/DESIGN.md) · [App design](../guides/apps/insight-timer-13093953/DESIGN.md)
+[Design guide](../guides/shots/1715/DESIGN.md) · [App design](../guides/apps/insight-timer-13093953/DESIGN.md) · [Full flow on Refcat: Notifications](https://refcat.app/en/library/apps/insight-timer-1cflqf/flows/notifications-1fzc20)
 
 
 ```text
@@ -333,7 +333,7 @@ The interaction begins with a dark splash screen featuring a soft, multi-colored
 
 **Toss 3D Face ID Morph Animation**　 ·　 [Play video](../library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/1692/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/shots/1692/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md) · [Toss flows on Refcat](https://refcat.app/en/library/apps/toss-1cn9n6)
 
 
 ```text
@@ -352,7 +352,7 @@ During the app splash or onboarding sequence, a glowing 3D logo rotates at the c
 
 **Suno Intro Background Video Animation**　 ·　 [Play video](../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.1 s
 
-[Design guide](../guides/shots/1688/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md)
+[Design guide](../guides/shots/1688/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md) · [Suno flows on Refcat](https://refcat.app/en/library/apps/suno-1xzvgo)
 
 
 ```text
@@ -390,7 +390,7 @@ On the pricing screen of the Joi app, tapping a subscription tier (Monthly, Annu
 
 **Waterllama Add Water Slider**　 ·　 [Play video](../library/by-app/Waterllama/shots/0171-waterllama-add-water-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/0171/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/shots/0171/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md) · [Full flow on Refcat: Logging water consumption](https://refcat.app/en/library/apps/waterllama-159npz/flows/logging-water-consumption-atjbk8)
 
 
 ```text
@@ -409,7 +409,7 @@ The interaction begins with a tap on the glass icon, which expands into a full-s
 
 **Alma Hold to Accept Goals Interaction**　 ·　 [Play video](../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.2 s
 
-[Design guide](../guides/shots/1632/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/shots/1632/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Full flow on Refcat: Creating a goal](https://refcat.app/en/library/apps/alma-ypvvo/flows/creating-a-goal-4a81tj)
 
 
 ```text
@@ -428,7 +428,7 @@ The interaction begins with a smooth scroll through a personalized health goals 
 
 **Alma Intro Value Prop Carousel Swipe Animation**　 ·　 [Play video](../library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1629/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/shots/1629/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Alma flows on Refcat](https://refcat.app/en/library/apps/alma-ypvvo)
 
 
 ```text
@@ -447,7 +447,7 @@ This onboarding flow showcases a value proposition carousel. Swiping horizontall
 
 **Cosmos Cluster Drag and Drop Interaction**　 ·　 [Play video](../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.5 s
 
-[Design guide](../guides/shots/1623/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/shots/1623/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md) · [Full flow on Refcat: Organizing a cluster](https://refcat.app/en/library/apps/cosmos-2mqoeg/flows/organizing-a-cluster-10s9ol)
 
 
 ```text
@@ -466,7 +466,7 @@ In the Cosmos app, long-pressing and dragging a cluster card activates a dynamic
 
 **Dot Pinch to Shrink Interaction**　 ·　 [Play video](../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1591/DESIGN.md) · [App design](../guides/apps/dot-46856bf7/DESIGN.md)
+[Design guide](../guides/shots/1591/DESIGN.md) · [App design](../guides/apps/dot-46856bf7/DESIGN.md) · [Dot flows on Refcat](https://refcat.app/en/library/apps/dot-1m6v27)
 
 
 ```text

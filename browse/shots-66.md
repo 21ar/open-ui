@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Not Boring Habits Long Press Mark Habit Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/1010/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
+[Design guide](../guides/shots/1010/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md) · [Not Boring Habits flows on Refcat](https://refcat.app/en/library/apps/not-boring-habits-13veor)
 
 
 ```text
@@ -48,7 +48,7 @@ Motivation, Retention, Sense of Progress, Memorable
 
 **Lake Greetings Card Unlock Animation**　 ·　 [Play video](../library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1011/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/1011/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text
@@ -67,7 +67,7 @@ When the user taps a locked daily card, the card briefly shrinks to acknowledge 
 
 **Not Boring Habits Reward Unlock Animation**　 ·　 [Play video](../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1012/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
+[Design guide](../guides/shots/1012/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md) · [Not Boring Habits flows on Refcat](https://refcat.app/en/library/apps/not-boring-habits-13veor)
 
 
 ```text
@@ -86,7 +86,7 @@ Upon tapping a completed calendar day, the bottom calendar row slides down and f
 
 **Headspace Getting Started Video Sequence**　 ·　 [Play video](../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 84.0 s
 
-[Design guide](../guides/shots/1013/DESIGN.md) · [App design](../guides/apps/headspace-96e62a2b/DESIGN.md)
+[Design guide](../guides/shots/1013/DESIGN.md) · [App design](../guides/apps/headspace-96e62a2b/DESIGN.md) · [Headspace flows on Refcat](https://refcat.app/en/library/apps/headspace-1g8eq0)
 
 
 ```text
@@ -124,7 +124,7 @@ The splash screen starts with a minimalist black background displaying the app n
 
 **Zomato 2025 Splash**　 ·　 [Play video](../library/by-app/Zomato/shots/1026-zomato-2025-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/1026/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/1026/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -143,7 +143,7 @@ Upon launching the app, the splash screen initiates a playful sequence. A cute t
 
 **X 2025 Celebration Balloon Slide Animation**　 ·　 [Play video](../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/1016/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/1016/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text
@@ -162,7 +162,7 @@ When swiping horizontally to navigate between profile tabs, a delightful celebra
 
 **Blinkit 2024 Badges Story Interaction**　 ·　 [Play video](../library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 20.2 s
 
-[Design guide](../guides/shots/1017/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/1017/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -181,7 +181,7 @@ This interaction showcases a yearly recap story interface where users cycle thro
 
 **Swiggy 2025 Countdown Dance Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/1019/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1019/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -200,7 +200,7 @@ This interaction showcases an active idle state on a delivery app&#x27;s home sc
 
 **Swiggy 2025 Countdown Pizza Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.9 s
 
-[Design guide](../guides/shots/1020/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1020/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -219,7 +219,7 @@ On the Swiggy home screen, two key elements dynamically cycle through content us
 
 **Swiggy 2025 Countdown Party Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1028-swiggy-2025-countdown-party-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/1028/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1028/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -238,7 +238,7 @@ On the home screen, the search bar placeholder text dynamically cycles through p
 
 **Swiggy Search Indent Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1022/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1022/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Searching Swiggy](https://refcat.app/en/library/apps/swiggy-z6gc9w/flows/searching-swiggy-1g7dxi)
 
 
 ```text
@@ -257,7 +257,7 @@ As the user types into the search bar, the suggestion list transitions from an e
 
 **Neuecast Bottom Tabs Swipe Interaction**　 ·　 [Play video](../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/1023/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md)
+[Design guide](../guides/shots/1023/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md) · [Neuecast flows on Refcat](https://refcat.app/en/library/apps/neuecast-14eln6)
 
 
 ```text
@@ -276,7 +276,7 @@ In this bottom navigation bar interaction, switching tabs triggers a fluid trans
 
 **Grok New Chat Suggestions Pop Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1025/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1025/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -295,7 +295,7 @@ In the Grok AI chat interface, suggestion pills located above the input field pe
 
 **Grok Chat Menu Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1015/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1015/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -314,7 +314,7 @@ When the user taps the plus icon next to the chat input, the keyboard smoothly s
 
 **Grok App Launch Fade Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/1021/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1021/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -337,7 +337,7 @@ Speed, Accessibility
 
 **Grok Sign In Text Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1029/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1029/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -356,7 +356,7 @@ Upon opening the app, the &#x27;Grok&#x27; logo smoothly fades in from black. Im
 
 **Apple Folder Expand Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/1027-apple-folder-expand-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1027/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/1027/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text

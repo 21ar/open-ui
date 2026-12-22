@@ -82,7 +82,7 @@ This interaction showcases the fluid transitions within the Apple Watch Vitals a
 
 **Duolingo Super Score Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0533-duolingo-super-score-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0533/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0533/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -101,7 +101,7 @@ Upon completing a lesson, the score celebration screen animates dynamically. A c
 
 **Duolingo Add Widget Animation**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0531/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/shots/0531/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Duolingo ABC flows on Refcat](https://refcat.app/en/library/apps/duolingo-abc-1ht9te)
 
 
 ```text
@@ -120,7 +120,7 @@ This onboarding screen promotes the Duolingo widget by displaying a mock iOS hom
 
 **Duolingo Music Note Drag Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0532/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0532/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson (music)](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-music-1obnkw)
 
 
 ```text
@@ -139,7 +139,7 @@ In Duolingo&#x27;s music curriculum, users learn note placement through a highly
 
 **Google Find Song Animation**　 ·　 [Play video](../library/by-app/Google/shots/0534-google-find-song-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/0534/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/shots/0534/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md) · [Full flow on Refcat: Searching a song](https://refcat.app/en/library/apps/google-s6vfpw/flows/searching-a-song-mwe293)
 
 
 ```text
@@ -158,7 +158,7 @@ When the user initiates a song search by playing, singing, or humming, a circula
 
 **Telegram Folders Animation**　 ·　 [Play video](../library/by-app/Telegram/shots/0535-telegram-folders-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0535/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0535/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Full flow on Refcat: Creating a chat folder](https://refcat.app/en/library/apps/telegram-ukgqev/flows/creating-a-chat-folder-yid6dh)
 
 
 ```text
@@ -177,7 +177,7 @@ In the Telegram folder settings screen, a prominent vector illustration of a man
 
 **Telegram Business 3D Rotate Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0536/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0536/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Full flow on Refcat: Telegram Business](https://refcat.app/en/library/apps/telegram-ukgqev/flows/telegram-business-m3020g)
 
 
 ```text
@@ -215,7 +215,7 @@ In this workout tracking app, users swipe horizontally to cycle through differen
 
 **Duolingo Splash to Super Transition**　 ·　 [Play video](../library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0539/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0539/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Super Duolingo](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/super-duolingo-1q2wti)
 
 
 ```text
@@ -253,7 +253,7 @@ The interaction begins by tapping the Add Effort button on a workout summary scr
 
 **Blinkit Add Remove Cart Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0542/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/0542/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Full flow on Refcat: Adding to cart](https://refcat.app/en/library/apps/blinkit-19j742/flows/adding-to-cart-zfr26i)
 
 
 ```text
@@ -272,7 +272,7 @@ When the user taps the minus button on the quantity selector, the button smoothl
 
 **Zomato Bottom Sticky Discount Confetti**　 ·　 [Play video](../library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0543/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/0543/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -291,7 +291,7 @@ When the cart is updated, a sticky bottom bar displays the item count and discou
 
 **Phantom Wallet Creation Successful Animation**　 ·　 [Play video](../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0546/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md)
+[Design guide](../guides/shots/0546/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md) · [Full flow on Refcat: Adding a new wallet](https://refcat.app/en/library/apps/phantom-z7i7v5/flows/adding-a-new-wallet-1o4ja3)
 
 
 ```text
@@ -310,7 +310,7 @@ Upon completing the wallet creation process, the success screen displays a centr
 
 **Pinterest Align Markers Interaction**　 ·　 [Play video](../library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0544/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/shots/0544/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md) · [Pinterest flows on Refcat](https://refcat.app/en/library/apps/pinterest-1eakxo)
 
 
 ```text
@@ -329,7 +329,7 @@ While dragging cards on a digital canvas, purple alignment guides dynamically ap
 
 **Family Backup Confetti Animation**　 ·　 [Play video](../library/by-app/Family/shots/0554-family-backup-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0554/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0554/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Backing up a wallet](https://refcat.app/en/library/apps/family-1wvope/flows/backing-up-a-wallet-1bmi7v)
 
 
 ```text
@@ -348,7 +348,7 @@ Upon completing the final step of the backup confirmation, a vibrant burst of mu
 
 **Family Stripe Connection Animation**　 ·　 [Play video](../library/by-app/Family/shots/0547-family-stripe-connection-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0547/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0547/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -367,7 +367,7 @@ The animation begins with the Family app logo centered on a white screen. The lo
 
 **Family Star Animation**　 ·　 [Play video](../library/by-app/Family/shots/0548-family-star-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0548/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0548/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -386,7 +386,7 @@ When tapped to favorite, the grey outline star icon scales up, rotates, and fill
 
 **Family Remove Wallet Interaction**　 ·　 [Play video](../library/by-app/Family/shots/0549-family-remove-wallet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/0549/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0549/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Removing a wallet](https://refcat.app/en/library/apps/family-1wvope/flows/removing-a-wallet-coiyg4)
 
 
 ```text
@@ -405,7 +405,7 @@ This interaction showcases a secure, multi-step wallet deletion flow. It begins 
 
 **Slack Pull Down Funny Quotes Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 18.9 s
 
-[Design guide](../guides/shots/0553/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/shots/0553/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Slack flows on Refcat](https://refcat.app/en/library/apps/slack-1fdrcj)
 
 
 ```text
@@ -443,7 +443,7 @@ The interaction begins with typing a URL to generate a QR code, after which a bo
 
 **Lake Splash**　 ·　 [Play video](../library/by-app/Lake/shots/0556-lake-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0556/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/0556/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text
@@ -462,7 +462,7 @@ This splash screen animation begins with a simple, rotating circular loading spi
 
 **Lake Upgrade Card Scribble Animation**　 ·　 [Play video](../library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0557/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/0557/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text

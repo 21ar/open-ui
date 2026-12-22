@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Cosmos 3D Pebbles Intro Spin Animation**　 ·　 [Play video](../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 16.5 s
 
-[Design guide](../guides/shots/1847/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/shots/1847/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md) · [Cosmos flows on Refcat](https://refcat.app/en/library/apps/cosmos-2mqoeg)
 
 
 ```text
@@ -44,7 +44,7 @@ An elegant onboarding splash screen featuring a central ring of six highly detai
 
 **Strava Save Activity Morph Path Animation**　 ·　 [Play video](../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.8 s
 
-[Design guide](../guides/shots/1843/DESIGN.md) · [App design](../guides/apps/strava-c13d939b/DESIGN.md)
+[Design guide](../guides/shots/1843/DESIGN.md) · [App design](../guides/apps/strava-c13d939b/DESIGN.md) · [Full flow on Refcat: Publishing an activity](https://refcat.app/en/library/apps/strava-l5k2hr/flows/publishing-an-activity-1w65tm)
 
 
 ```text
@@ -158,7 +158,7 @@ This showcase screen features a realistic Apple Watch mockup displaying an activ
 
 **YouTube 2025 Recap Intro Animation**　 ·　 [Play video](../library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.7 s
 
-[Design guide](../guides/shots/1803/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
+[Design guide](../guides/shots/1803/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md) · [YouTube flows on Refcat](https://refcat.app/en/library/apps/youtube-am73yj)
 
 
 ```text
@@ -253,7 +253,7 @@ This interaction features a custom slider used during onboarding to set a desire
 
 **ChatGPT Your Year Scribble Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1752/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/1752/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 
 ```text
@@ -272,7 +272,7 @@ An engaging, gamified interaction where the user rubs or scribbles across a mist
 
 **Swiggy Black Friday Deal Rush Header Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1747/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1747/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -329,7 +329,7 @@ This interaction showcases a playful word puzzle game where players drag letters
 
 **Blinkit Diwali Theme Change Lights Interaction**　 ·　 [Play video](../library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.8 s
 
-[Design guide](../guides/shots/1651/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/1651/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -348,7 +348,7 @@ The Blinkit app adopts a warm, festive Diwali theme with a rich maroon and gold 
 
 **WhatsApp Welcome Logo Illustration Morph Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.6 s
 
-[Design guide](../guides/shots/1646/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/shots/1646/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md) · [WhatsApp flows on Refcat](https://refcat.app/en/library/apps/whatsapp-gxzau)
 
 
 ```text
@@ -367,7 +367,7 @@ On the welcome screen, the central WhatsApp logo smoothly morphs into a rich, gr
 
 **Perplexity Conversation Word Sentence Audio Interaction**　 ·　 [Play video](../library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 26.1 s
 
-[Design guide](../guides/shots/1640/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/1640/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Perplexity flows on Refcat](https://refcat.app/en/library/apps/perplexity-uo5fap)
 
 
 ```text
@@ -405,7 +405,7 @@ This interaction showcases a card-stack deck-building mechanic. Swiping a card d
 
 **The Outsiders Training Load Ratio Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1637-the-outsiders-training-load-ratio-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 19.6 s
 
-[Design guide](../guides/shots/1637/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1637/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [Full flow on Refcat: Training load ratio](https://refcat.app/en/library/apps/the-outsiders-1pxfba/flows/training-load-ratio-1bar1m)
 
 
 ```text
@@ -424,7 +424,7 @@ This interaction demonstrates a highly polished fitness graph. Tapping the date 
 
 **Peloton Intro Carousel Animation**　 ·　 [Play video](../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4)　 ·　 2160 × 2160　 ·　 17.1 s
 
-[Design guide](../guides/shots/1633/DESIGN.md) · [App design](../guides/apps/peloton-c437dcb5/DESIGN.md)
+[Design guide](../guides/shots/1633/DESIGN.md) · [App design](../guides/apps/peloton-c437dcb5/DESIGN.md) · [Peloton flows on Refcat](https://refcat.app/en/library/apps/peloton-a7sz6n)
 
 
 ```text
@@ -462,7 +462,7 @@ The interaction begins with a peaceful, sunlit background and a centered welcome
 
 **Saily Auto Topup Animation**　 ·　 [Play video](../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.4 s
 
-[Design guide](../guides/shots/1621/DESIGN.md) · [App design](../guides/apps/saily-f1b8bf42/DESIGN.md)
+[Design guide](../guides/shots/1621/DESIGN.md) · [App design](../guides/apps/saily-f1b8bf42/DESIGN.md) · [Full flow on Refcat: Enabling auto top-up](https://refcat.app/en/library/apps/saily-s4uq2f/flows/enabling-auto-top-up-gfugnp)
 
 
 ```text

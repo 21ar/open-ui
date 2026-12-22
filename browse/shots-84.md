@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Swiggy One Blck Expiration Calendar Tear Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1805/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1805/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Swiggy One membership](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/swiggy-one-membership-1amksu)
 
 
 ```text
@@ -44,7 +44,7 @@ Within a promotional banner, a calendar widget displays a countdown of remaining
 
 **Revolut Card Ready Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/2138-revolut-card-ready-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.2 s
 
-[Design guide](../guides/shots/2138/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2138/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -63,7 +63,7 @@ On screen entrance, a large vibrant magenta gradient surface at the top condense
 
 **Opal Border Glow Feature Highlight Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.4 s
 
-[Design guide](../guides/shots/2090/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/2090/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text
@@ -158,7 +158,7 @@ The interaction begins with an ambient dark loading screen displaying &#x27;Impo
 
 **Whatnot Splash Animation**　 ·　 [Play video](../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.8 s
 
-[Design guide](../guides/shots/2132/DESIGN.md) · [App design](../guides/apps/whatnot-4a427e2f/DESIGN.md)
+[Design guide](../guides/shots/2132/DESIGN.md) · [App design](../guides/apps/whatnot-4a427e2f/DESIGN.md) · [Whatnot flows on Refcat](https://refcat.app/en/library/apps/whatnot-12ybzc)
 
 
 ```text
@@ -196,7 +196,7 @@ On the splash screen of Circle, a cluster of circular user avatar bubbles and ac
 
 **Brick Intro Value Prop Text Flip Interaction**　 ·　 [Play video](../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.2 s
 
-[Design guide](../guides/shots/2130/DESIGN.md) · [App design](../guides/apps/brick-26abf7a4/DESIGN.md)
+[Design guide](../guides/shots/2130/DESIGN.md) · [App design](../guides/apps/brick-26abf7a4/DESIGN.md) · [Brick flows on Refcat](https://refcat.app/en/library/apps/brick-mcpq62)
 
 
 ```text
@@ -234,7 +234,7 @@ In the Runmo onboarding flow, an intro value proposition carousel cycles through
 
 **Uber Loading Animation**　 ·　 [Play video](../library/by-app/Uber/shots/2103-uber-loading-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.7 s
 
-[Design guide](../guides/shots/2103/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/2103/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Uber flows on Refcat](https://refcat.app/en/library/apps/uber-1katjn)
 
 
 ```text
@@ -291,7 +291,7 @@ An onboarding sequence for an aviation app demonstrates how air traffic control 
 
 **Bump Splash Animation**　 ·　 [Play video](../library/by-app/Bump/shots/1994-bump-splash-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.3 s
 
-[Design guide](../guides/shots/1994/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/shots/1994/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md) · [Bump flows on Refcat](https://refcat.app/en/library/apps/bump-p3cuhw)
 
 
 ```text
@@ -310,7 +310,7 @@ The interaction begins with a minimalist 3D geometric shape on a blue background
 
 **Duolingo Send Gift Gem Drop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/1974/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1974/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -367,7 +367,7 @@ This onboarding flow introduces Hostelworld&#x27;s social features. It transitio
 
 **Duolingo Friends Streak Celebration Emoji Scale Sheet Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.0 s
 
-[Design guide](../guides/shots/1789/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1789/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Friend streaks](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/friend-streaks-1fmerk)
 
 
 ```text

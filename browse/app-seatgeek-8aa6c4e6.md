@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/seatgeek-6dpntm) · [Android](https://refcat.app/en/library/apps/seatgeek-qc9xlm) · [Web](https://refcat.app/en/library/apps/seatgeek-1mszhy)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/seatgeek-8aa6c4e6/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

@@ -367,7 +367,7 @@ Caserne&#x27;s visual refresh centers around botanical serif details, rich veget
 
 **Gusto by Smith &amp; Diction**　 ·　 [Play video](../library/by-app/Gusto/motion/083-gusto-by-smith-diction/video.mp4)　 ·　 1920 × 1920　 ·　 5.0 s
 
-[Design guide](../guides/motion/083/DESIGN.md) · [App design](../guides/apps/gusto-175d2430/DESIGN.md)
+[Design guide](../guides/motion/083/DESIGN.md) · [App design](../guides/apps/gusto-175d2430/DESIGN.md) · [Gusto flows on Refcat](https://refcat.app/en/library/apps/gusto-2n6ya)
 
 
 ```text
@@ -424,7 +424,7 @@ MachineX pairs a heavy geometric wordmark and tactile mechanical counter display
 
 **Tinder by Porto Rocha**　 ·　 [Play video](../library/by-app/Tinder/motion/080-tinder-by-porto-rocha/video.mp4)　 ·　 1920 × 1920　 ·　 5.0 s
 
-[Design guide](../guides/motion/080/DESIGN.md) · [App design](../guides/apps/tinder-2998223d/DESIGN.md)
+[Design guide](../guides/motion/080/DESIGN.md) · [App design](../guides/apps/tinder-2998223d/DESIGN.md) · [Tinder flows on Refcat](https://refcat.app/en/library/apps/tinder-15fwbs)
 
 
 ```text
@@ -443,7 +443,7 @@ Porto Rocha&#x27;s identity for Tinder blends editorial serif headlines and raw 
 
 **Wise by Ragged Edge**　 ·　 [Play video](../library/by-app/Wise/motion/079-wise-by-ragged-edge/video.mp4)　 ·　 1920 × 1920　 ·　 36.0 s
 
-[Design guide](../guides/motion/079/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/motion/079/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md) · [Wise flows on Refcat](https://refcat.app/en/library/apps/wise-tqoflc)
 
 
 ```text
@@ -462,7 +462,7 @@ Ragged Edge&#x27;s rebrand for Wise centers on &#x27;Wise Sans&#x27;, a universa
 
 **Lyft by Koto**　 ·　 [Play video](../library/by-app/Lyft/motion/078-lyft-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 6.4 s
 
-[Design guide](../guides/motion/078/DESIGN.md) · [App design](../guides/apps/lyft-de773d7e/DESIGN.md)
+[Design guide](../guides/motion/078/DESIGN.md) · [App design](../guides/apps/lyft-de773d7e/DESIGN.md) · [Lyft flows on Refcat](https://refcat.app/en/library/apps/lyft-65zb7g)
 
 
 ```text

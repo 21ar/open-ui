@@ -44,7 +44,7 @@ On a physical-style artist&#x27;s metal mixing tray, an integrated circular wate
 
 **CRED Induslnd Credit Card Intro Video**　 ·　 [Play video](../library/by-app/CRED/shots/1915-cred-induslnd-credit-card-intro-video/video.mp4)　 ·　 2160 × 2160　 ·　 10.8 s
 
-[Design guide](../guides/shots/1915/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1915/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Credit cards](https://refcat.app/en/library/apps/cred-14f7c5/flows/credit-cards-qetpub)
 
 
 ```text
@@ -63,7 +63,7 @@ The product showcase features an auto-playing background video positioned behind
 
 **Zomato Holi Splash Animation**　 ·　 [Play video](../library/by-app/Zomato/shots/1904-zomato-holi-splash-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.1 s
 
-[Design guide](../guides/shots/1904/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/1904/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -158,7 +158,7 @@ In the Plasma fintech app, a dark credit card displays masked numbers and a user
 
 **Opal Splash Logo Reveal Animation**　 ·　 [Play video](../library/by-app/Opal/shots/2161-opal-splash-logo-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.3 s
 
-[Design guide](../guides/shots/2161/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/2161/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text
@@ -177,7 +177,7 @@ Upon opening the app, a centered glowing ring logo morphs seamlessly into the ty
 
 **Atlas Intro 3D Animation**　 ·　 [Play video](../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/video.mp4)　 ·　 2160 × 2160　 ·　 25.0 s
 
-[Design guide](../guides/shots/2184/DESIGN.md) · [App design](../guides/apps/atlas-8bd28d90/DESIGN.md)
+[Design guide](../guides/shots/2184/DESIGN.md) · [App design](../guides/apps/atlas-8bd28d90/DESIGN.md) · [Atlas flows on Refcat](https://refcat.app/en/library/apps/atlas-card-1c06qt)
 
 
 ```text
@@ -196,7 +196,7 @@ The onboarding splash sequence features dynamic 3D camera motion flying through 
 
 **Google Photos Feature Intro Swipe Interaction**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/2183-google-photos-feature-intro-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.9 s
 
-[Design guide](../guides/shots/2183/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/shots/2183/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md) · [Google Photos flows on Refcat](https://refcat.app/en/library/apps/google-photos-1yfrtq)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction demonstrates a feature intro card in Google Photos highlighting
 
 **Bump Friend Bump Intro Animation**　 ·　 [Play video](../library/by-app/Bump/shots/2178-bump-friend-bump-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/2178/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/shots/2178/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md) · [Bump flows on Refcat](https://refcat.app/en/library/apps/bump-p3cuhw)
 
 
 ```text
@@ -234,7 +234,7 @@ An auto-playing intro animation demonstrating the core gesture of the Bump app. 
 
 **Wabi Connect Gmail Icon Stack Animation**　 ·　 [Play video](../library/by-app/Wabi/shots/2176-wabi-connect-gmail-icon-stack-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.1 s
 
-[Design guide](../guides/shots/2176/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/2176/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 
 ```text
@@ -253,7 +253,7 @@ Inside a bottom sheet modal prompting users to connect Gmail, the Gmail app icon
 
 **Wabi Enable Face ID Icon Tilt Animation**　 ·　 [Play video](../library/by-app/Wabi/shots/2175-wabi-enable-face-id-icon-tilt-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.7 s
 
-[Design guide](../guides/shots/2175/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/2175/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 
 ```text
@@ -272,7 +272,7 @@ On the Face ID permission screen, a dark metallic 3D squircle card containing th
 
 **Threads Custom Reactions Preview Animation**　 ·　 [Play video](../library/by-app/Threads/shots/2189-threads-custom-reactions-preview-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/shots/2189/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/2189/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -291,7 +291,7 @@ Tapping the heart icon triggers a custom reaction animation where decorative flo
 
 **X Boost Post Feature Intro in Sheet Animation**　 ·　 [Play video](../library/by-app/X/shots/1989-x-boost-post-feature-intro-in-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.6 s
 
-[Design guide](../guides/shots/1989/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/1989/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text
@@ -310,7 +310,7 @@ The interaction begins with a scrollable pricing tier picker inside a bottom she
 
 **Claude Code Empty State Mascot Illustration Animation**　 ·　 [Play video](../library/by-app/Claude/shots/1972-claude-code-empty-state-mascot-illustration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.6 s
 
-[Design guide](../guides/shots/1972/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md)
+[Design guide](../guides/shots/1972/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md) · [Claude flows on Refcat](https://refcat.app/en/library/apps/claude-135czv)
 
 
 ```text
@@ -329,7 +329,7 @@ An empty state screen features a retro pixel-art mascot that performs a subtle, 
 
 **Urban Company Campaign Banner Text Animation**　 ·　 [Play video](../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.8 s
 
-[Design guide](../guides/shots/1929/DESIGN.md) · [App design](../guides/apps/urban-company-d48bc040/DESIGN.md)
+[Design guide](../guides/shots/1929/DESIGN.md) · [App design](../guides/apps/urban-company-d48bc040/DESIGN.md) · [Urban Company flows on Refcat](https://refcat.app/en/library/apps/urban-company-10vgqh)
 
 
 ```text
@@ -348,7 +348,7 @@ This idle animation for a campaign banner uses a sequence of state changes to cy
 
 **Duolingo Streak Freeze Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1931-duolingo-streak-freeze-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.3 s
 
-[Design guide](../guides/shots/1931/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1931/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -367,7 +367,7 @@ The interaction starts with a frozen blue flame that shatters into shards, revea
 
 **CRED Induslnd Credit Card Swipe 3D Snap Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1916-cred-induslnd-credit-card-swipe-3d-snap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.9 s
 
-[Design guide](../guides/shots/1916/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1916/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Credit cards](https://refcat.app/en/library/apps/cred-14f7c5/flows/credit-cards-qetpub)
 
 
 ```text
@@ -405,7 +405,7 @@ This auto-playing header animation introduces a new &#x27;Play&#x27; feature thr
 
 **GO Club Share Cards Swipe Interaction**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1706-go-club-share-cards-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1706/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/shots/1706/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [Full flow on Refcat: Share statistics](https://refcat.app/en/library/apps/go-club-1lh6yx/flows/share-statistics-a8yfsh)
 
 
 ```text

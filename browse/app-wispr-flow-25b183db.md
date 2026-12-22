@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/wispr-flow-25b183db/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/wispr-flow-5cto6f) · [Web](https://refcat.app/en/library/apps/wispr-flow-1273yt)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/wispr-flow-25b183db/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

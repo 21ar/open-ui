@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Unsplash Intro Animated Carousel**　 ·　 [Play video](../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0799/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
+[Design guide](../guides/shots/0799/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md) · [Unsplash flows on Refcat](https://refcat.app/en/library/apps/unsplash-egouzy)
 
 
 ```text
@@ -44,7 +44,7 @@ An introductory screen featuring a three-column masonry photo grid that automati
 
 **CRED Pop Challenge Intro Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0801-cred-pop-challenge-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0801/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0801/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -63,7 +63,7 @@ An energetic intro screen for a gamified challenge. The animation features a 3D 
 
 **Apple Books Page Flip Interaction**　 ·　 [Play video](../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0804/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md)
+[Design guide](../guides/shots/0804/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md) · [Apple Books flows on Refcat](https://refcat.app/en/library/apps/apple-books-1w65v6)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction showcases the classic skeuomorphic page turn in Apple Books. As
 
 **Unsplash Long Press Actions Interaction**　 ·　 [Play video](../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0805/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
+[Design guide](../guides/shots/0805/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md) · [Unsplash flows on Refcat](https://refcat.app/en/library/apps/unsplash-egouzy)
 
 
 ```text
@@ -101,7 +101,7 @@ When a user performs a long-press (hold) gesture on an image card within the Uns
 
 **CRED Pop Challenge Object Pop Tooltip**　 ·　 [Play video](../library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0806/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0806/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -120,7 +120,7 @@ In this onboarding sequence for a mini-game, a hand pointer guides the user to t
 
 **Apple Books Menu Pop Interaction**　 ·　 [Play video](../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0807/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md)
+[Design guide](../guides/shots/0807/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md) · [Apple Books flows on Refcat](https://refcat.app/en/library/apps/apple-books-1w65v6)
 
 
 ```text
@@ -219,7 +219,7 @@ Upon completing a lesson, the screen celebrates the user&#x27;s progress with a 
 
 **CRED Money Notification Pill Text Flip Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0815/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0815/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -238,7 +238,7 @@ This interaction showcases a persistent floating notification pill at the bottom
 
 **Apple Messages Text Effects Animation Grid**　 ·　 [Play video](../library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0816/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0816/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending a message (text effect)](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-a-message-text-effect-rg0qmn)
 
 
 ```text
@@ -276,7 +276,7 @@ The interaction showcases the Net Worth Gallery in Monopoly Go. Users scroll ver
 
 **Apple Delete Wallpaper Dismiss Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0824/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0824/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -295,7 +295,7 @@ When the user taps &#x27;Cancel&#x27; on the delete confirmation dialog, the bot
 
 **Apple Wallpapers Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0825/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0825/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -314,7 +314,7 @@ This interaction showcases the iOS lock screen customization carousel. Swiping h
 
 **CRED Pop Challenge Intro Card Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0826/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0826/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text

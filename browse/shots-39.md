@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Arc Search AI Generation Loader**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0067-arc-search-ai-generation-loader/video.mp4)　 ·　 2000 × 2000　 ·　 14.2 s
 
-[Design guide](../guides/shots/0067/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0067/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon triggering an AI search query, the keyboard dismisses and the interface tra
 
 **Apple Watch Face Style Picker**　 ·　 [Play video](../library/by-app/Apple/shots/0068-apple-watch-face-style-picker/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0068/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0068/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -63,7 +63,7 @@ When a user selects a different style option in the Apple Watch face customizati
 
 **Apple TV Video Preview Interaction**　 ·　 [Play video](../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0073/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md)
+[Design guide](../guides/shots/0073/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md) · [Apple TV flows on Refcat](https://refcat.app/en/library/apps/apple-tv-1dk89k)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction showcases a featured content carousel on the Apple TV mobile ap
 
 **Gentler Streak Daily Mood Slider**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0077/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0077/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Gentler Streak flows on Refcat](https://refcat.app/en/library/apps/gentler-streak-16ugx4)
 
 
 ```text
@@ -101,7 +101,7 @@ This interaction features a custom mood slider within the Gentler Streak app. As
 
 **Gentler Streak Wellbeing Header**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0078-gentler-streak-wellbeing-header/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0078/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0078/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Wellbeing journey](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/wellbeing-journey-1e6mc1)
 
 
 ```text
@@ -120,7 +120,7 @@ Upon loading or state update, the header background transitions from a clean whi
 
 **Gentler Streak Activity Detail**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0080-gentler-streak-activity-detail/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0080/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0080/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-detail-1g5mvk)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction showcases the expanding accordion menus in the Gentler Streak w
 
 **Gentler Streak Health Metrics Graph**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0081-gentler-streak-health-metrics-graph/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0081/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0081/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Gentler Streak flows on Refcat](https://refcat.app/en/library/apps/gentler-streak-16ugx4)
 
 
 ```text
@@ -158,7 +158,7 @@ When interacting with the Sleeping Heart Rate line graph, tapping or scrubbing a
 
 **Gentler Streak Perceived Exertion Slider**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0082-gentler-streak-perceived-exertion-slider/video.mp4)　 ·　 2000 × 2000　 ·　 14.8 s
 
-[Design guide](../guides/shots/0082/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0082/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Adding a perceived exertion](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/adding-a-perceived-exertion-1b6uxv)
 
 
 ```text
@@ -177,7 +177,7 @@ Users drag a slider to log workout intensity. The heart mascot morphs its expres
 
 **Gentler Streak Monthly Recap Detail**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0083-gentler-streak-monthly-recap-detail/video.mp4)　 ·　 2000 × 2000　 ·　 12.5 s
 
-[Design guide](../guides/shots/0083/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0083/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -196,7 +196,7 @@ Upon tapping the monthly recap card, a smooth transition opens the detail view. 
 
 **Gentler Streak Pricing**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0084-gentler-streak-pricing/video.mp4)　 ·　 2000 × 2000　 ·　 10.5 s
 
-[Design guide](../guides/shots/0084/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0084/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Gentler Streak flows on Refcat](https://refcat.app/en/library/apps/gentler-streak-16ugx4)
 
 
 ```text
@@ -310,7 +310,7 @@ The onboarding flow begins with scattered letters flying in and assembling to fo
 
 **Creme Splash**　 ·　 [Play video](../library/by-app/Creme/shots/0118-creme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0118/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md)
+[Design guide](../guides/shots/0118/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md) · [Creme flows on Refcat](https://refcat.app/en/library/apps/creme-ixqx2d)
 
 
 ```text
@@ -329,7 +329,7 @@ Upon launching the app, a black splash screen displays an abstract, organic whit
 
 **Any Distance Badge Showcase**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0119-any-distance-badge-showcase/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0119/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/shots/0119/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md) · [Any Distance flows on Refcat](https://refcat.app/en/library/apps/any-distance-1kvb80)
 
 
 ```text
@@ -371,7 +371,7 @@ Motivation, Elevates Perceived Value, Emotional Connection
 
 **Instagram Video Editor Tooltip**　 ·　 [Play video](../library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0121/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0121/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text
@@ -390,7 +390,7 @@ In the Instagram video editor, an onboarding tooltip card guides users on how to
 
 **Sunlitt Gyroscope Sun Position Onboarding**　 ·　 [Play video](../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0122/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
+[Design guide](../guides/shots/0122/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/sunlitt-15fj43/flows/onboarding-16dhyv)
 
 
 ```text

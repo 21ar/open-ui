@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Lumy Pick Mode Sheet Interaction**　 ·　 [Play video](../library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/1578/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md)
+[Design guide](../guides/shots/1578/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md) · [Lumy flows on Refcat](https://refcat.app/en/library/apps/lumy-e387fh)
 
 
 ```text
@@ -44,7 +44,7 @@ Tapping the Modes icon in the floating bottom toolbar smoothly triggers an anima
 
 **Lumy Select Location Sheet Interaction**　 ·　 [Play video](../library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.7 s
 
-[Design guide](../guides/shots/1577/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md)
+[Design guide](../guides/shots/1577/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md) · [Lumy flows on Refcat](https://refcat.app/en/library/apps/lumy-e387fh)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction uses a horizontal swipe gesture to navigate between Formula 1 r
 
 **CRED Invite Members Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1571-cred-invite-members-animation/video.mp4)　 ·　 2160 × 2160　 ·　 15.4 s
 
-[Design guide](../guides/shots/1571/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1571/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -101,7 +101,7 @@ The interaction starts with a grid-patterned intro where a 3D skeuomorphic rewar
 
 **FocusFlight Get Started Map Zoom In Animation**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/1569/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/shots/1569/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md) · [FocusFlight flows on Refcat](https://refcat.app/en/library/apps/focusflight-1lz4u7)
 
 
 ```text
@@ -120,7 +120,7 @@ During the onboarding sequence, the initial blurred view clears to reveal a dark
 
 **Co-Star App Launch Loading Animation**　 ·　 [Play video](../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.9 s
 
-[Design guide](../guides/shots/1568/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md)
+[Design guide](../guides/shots/1568/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md) · [Co–Star flows on Refcat](https://refcat.app/en/library/apps/co-star-410aeu)
 
 
 ```text
@@ -158,7 +158,7 @@ In this AI movie search assistant, tapping a prompt suggestion or entering text 
 
 **GO Club AI Plan Creation Dots Animation**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1563-go-club-ai-plan-creation-dots-animation/video.mp4)　 ·　 2000 × 2000　 ·　 17.6 s
 
-[Design guide](../guides/shots/1563/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/shots/1563/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [Full flow on Refcat: Plan](https://refcat.app/en/library/apps/go-club-1lh6yx/flows/plan-51x3ik)
 
 
 ```text
@@ -215,7 +215,7 @@ In the Whistle paywall, the user scrolls through plan features, pricing cards, a
 
 **AllTrails Plan Selection Interaction**　 ·　 [Play video](../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.9 s
 
-[Design guide](../guides/shots/1559/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
+[Design guide](../guides/shots/1559/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md) · [AllTrails flows on Refcat](https://refcat.app/en/library/apps/alltrails-veknma)
 
 
 ```text
@@ -234,7 +234,7 @@ This interaction features a subscription selection screen for AllTrails. Users c
 
 **AllTrails Tab Icon Animation**　 ·　 [Play video](../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 36.3 s
 
-[Design guide](../guides/shots/1558/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
+[Design guide](../guides/shots/1558/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md) · [AllTrails flows on Refcat](https://refcat.app/en/library/apps/alltrails-veknma)
 
 
 ```text
@@ -291,7 +291,7 @@ During an onboarding goal-setting screen, a continuous auto-scrolling vertical l
 
 **FocusFlight Onboarding Sequence Scale Back Interaction**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 20.5 s
 
-[Design guide](../guides/shots/1555/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/shots/1555/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/focusflight-1lz4u7/flows/onboarding-19zr8v)
 
 
 ```text
@@ -329,7 +329,7 @@ The interaction features a looped 3D isometric illustration at the top of a metr
 
 **Opal Streak 1 Day to 0 Day Text Animation**　 ·　 [Play video](../library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/1553/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/1553/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text
@@ -348,7 +348,7 @@ This interaction demonstrates a negative state change in a gamification streak. 
 
 **Arc Search Gradient Transition on Button Tap Interaction**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/shots/1550/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/1550/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 
 ```text
@@ -367,7 +367,7 @@ In this onboarding flow, tapping the primary action button triggers a seamless t
 
 **Retro Premium Value Prop Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 39.7 s
 
-[Design guide](../guides/shots/1549/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/1549/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -386,7 +386,7 @@ This interaction demonstrates a premium value proposition screen where features 
 
 **Perplexity Enterprise Max Chat Golden Stroke Animation**　 ·　 [Play video](../library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/1548/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/1548/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Perplexity flows on Refcat](https://refcat.app/en/library/apps/perplexity-uo5fap)
 
 
 ```text
@@ -405,7 +405,7 @@ Upon tapping the input field to begin a search or query, a premium golden border
 
 **Retro Profile Member Since Circular Text Animation**　 ·　 [Play video](../library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/1546/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/1546/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -424,7 +424,7 @@ Upon tapping the &quot;Claim&quot; button in the settings menu, a bottom sheet s
 
 **Revolut Donate Heart Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1544/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1544/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Full flow on Refcat: Donate to charity](https://refcat.app/en/library/apps/revolut-1nidw2/flows/donate-to-charity-1gam4k)
 
 
 ```text
@@ -443,7 +443,7 @@ On the Revolut donation intro screen, a central heart graphic made of glossy, re
 
 **MD Vinyl Grid to 3D Album List Transition**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1419/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/shots/1419/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md) · [MD Vinyl flows on Refcat](https://refcat.app/en/library/apps/md-vinyl-1qx308)
 
 
 ```text
@@ -462,7 +462,7 @@ Tapping the top-right view toggle button morphs music album covers between a fla
 
 **MD Vinyl Tab Switch Queue List Transition**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/video.mp4)　 ·　 2000 × 2000　 ·　 16.0 s
 
-[Design guide](../guides/shots/1418/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/shots/1418/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md) · [Full flow on Refcat: Queue](https://refcat.app/en/library/apps/md-vinyl-1qx308/flows/queue-5d7bmq)
 
 
 ```text

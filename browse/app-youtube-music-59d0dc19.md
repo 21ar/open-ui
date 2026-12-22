@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/youtube-music-59d0dc19/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/youtube-music-1b61bt) · [Android](https://refcat.app/en/library/apps/youtube-music-5au3t1) · [Web](https://refcat.app/en/library/apps/youtube-music-zwlr8s)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/youtube-music-59d0dc19/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

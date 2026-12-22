@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/macrofactor-1a41d039/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/macrofactor-bu8tzm) · [Android](https://refcat.app/en/library/apps/macrofactor-1uu500)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/macrofactor-1a41d039/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

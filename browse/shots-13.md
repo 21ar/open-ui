@@ -120,7 +120,7 @@ On tapping the &#x27;Get Started&#x27; button, the onboarding screen transitions
 
 **Edits Resolution Menu Tab Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1247/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/shots/1247/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Edits flows on Refcat](https://refcat.app/en/library/apps/edits-1t1q53)
 
 
 ```text
@@ -139,7 +139,7 @@ In this camera interface, tapping options within the resolution, frame rate, and
 
 **CapWords Streak Confetti Animation**　 ·　 [Play video](../library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.1 s
 
-[Design guide](../guides/shots/1227/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/shots/1227/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md) · [Full flow on Refcat: Daily review streak](https://refcat.app/en/library/apps/capwords-q1qp7g/flows/daily-review-streak-1cu9ss)
 
 
 ```text
@@ -158,7 +158,7 @@ The interaction begins with a voice input completion that triggers a spinning ci
 
 **CRED Verifying Documents Loader Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1208/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1208/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -177,7 +177,7 @@ This screen displays a document verification loading state with CRED&#x27;s sign
 
 **Toss Accept Terms Check Interaction**　 ·　 [Play video](../library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1167/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/shots/1167/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md) · [Toss flows on Refcat](https://refcat.app/en/library/apps/toss-1cn9n6)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction showcases a highly tactile calendar navigation system where dra
 
 **Numo Toast Slide Interaction**　 ·　 [Play video](../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/1127/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md)
+[Design guide](../guides/shots/1127/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md) · [Numo flows on Refcat](https://refcat.app/en/library/apps/numo-1ixbyf)
 
 
 ```text
@@ -234,7 +234,7 @@ In this onboarding flow, a pill-shaped reward toast slides down from the top scr
 
 **Google Maps Vehicle Customization Interaction**　 ·　 [Play video](../library/by-app/Google%20Maps/shots/1126-google-maps-vehicle-customization-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.0 s
 
-[Design guide](../guides/shots/1126/DESIGN.md) · [App design](../guides/apps/google-maps-40cd7fa7/DESIGN.md)
+[Design guide](../guides/shots/1126/DESIGN.md) · [App design](../guides/apps/google-maps-40cd7fa7/DESIGN.md) · [Full flow on Refcat: Choosing vehicle icon](https://refcat.app/en/library/apps/google-maps-1k8e5p/flows/choosing-vehicle-icon-o5s9s4)
 
 
 ```text
@@ -253,7 +253,7 @@ This interaction showcases the vehicle icon customization flow in Google Maps. T
 
 **Bevel Onboarding Continue Page Transition**　 ·　 [Play video](../library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1100/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/1100/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/bevel-1oygxh/flows/onboarding-x2cbi1)
 
 
 ```text
@@ -272,7 +272,7 @@ When the user taps the &#x27;Continue&#x27; button, the onboarding flow transiti
 
 **CRED Claw Rewards Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/1085/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1085/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -348,7 +348,7 @@ This interaction showcases a highly polished transition in a currency converter 
 
 **YouTube Channel Tabs Interaction**　 ·　 [Play video](../library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.9 s
 
-[Design guide](../guides/shots/0130/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
+[Design guide](../guides/shots/0130/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md) · [Full flow on Refcat: Youtube channel](https://refcat.app/en/library/apps/youtube-am73yj/flows/youtube-channel-1c9ett)
 
 
 ```text
@@ -367,7 +367,7 @@ This interaction demonstrates navigating through a creator&#x27;s channel tabs (
 
 **Gentler Streak Activity Recap Active Days**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/1002-gentler-streak-activity-recap-active-days/video.mp4)　 ·　 2000 × 2000　 ·　 28.2 s
 
-[Design guide](../guides/shots/1002/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/1002/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -424,7 +424,7 @@ Upon launching the app, a full-screen video background of Earth plays immediatel
 
 **Swiggy Category Tabs Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0797/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0797/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -443,7 +443,7 @@ When a user taps a category tab, the entire header background smoothly transitio
 
 **Bump Notification Bell Swing Animation**　 ·　 [Play video](../library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0764/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/shots/0764/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md) · [Full flow on Refcat: Notifications](https://refcat.app/en/library/apps/bump-p3cuhw/flows/notifications-1suwpi)
 
 
 ```text

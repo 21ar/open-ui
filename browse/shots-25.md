@@ -139,7 +139,7 @@ The interaction features a sequence of large feature icons (History, Alerts, Sea
 
 **Reddit Pull to Refresh Mascot Run Animation**　 ·　 [Play video](../library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1486/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/shots/1486/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md) · [Reddit flows on Refcat](https://refcat.app/en/library/apps/reddit-l6gl15)
 
 
 ```text
@@ -181,7 +181,7 @@ Attention, Memorable
 
 **CRED Rewards Feature Icon Spin Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1482/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1482/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -219,7 +219,7 @@ Scrolling vertically down the game creation view reveals a full catalog grid of 
 
 **Google AI Mode Search Morph Interaction**　 ·　 [Play video](../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1476/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/shots/1476/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md) · [Google flows on Refcat](https://refcat.app/en/library/apps/google-s6vfpw)
 
 
 ```text
@@ -238,7 +238,7 @@ Tapping the AI search button on the home screen smoothly expands the search bar,
 
 **Duolingo Pearl League Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/1475/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1475/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -257,7 +257,7 @@ Upon achieving a league promotion, the screen transitions focus by shifting the 
 
 **Slack Pinch to Summarize Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 25.1 s
 
-[Design guide](../guides/shots/1473/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/shots/1473/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Slack flows on Refcat](https://refcat.app/en/library/apps/slack-1fdrcj)
 
 
 ```text
@@ -276,7 +276,7 @@ In Slack&#x27;s mobile Catch Up view, performing a two-finger pinch gesture on a
 
 **ElevenLabs Model Values Slider Interaction**　 ·　 [Play video](../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1470/DESIGN.md) · [App design](../guides/apps/elevenlabs-fc64b48c/DESIGN.md)
+[Design guide](../guides/shots/1470/DESIGN.md) · [App design](../guides/apps/elevenlabs-fc64b48c/DESIGN.md) · [ElevenLabs flows on Refcat](https://refcat.app/en/library/apps/elevenlabs-ee9rsh)
 
 
 ```text
@@ -295,7 +295,7 @@ In the ElevenLabs model settings view, the user drags the Similarity parameter s
 
 **Slack Summarize Pill Pop Avatar Unread Count Morph Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/shots/1469/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/shots/1469/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Slack flows on Refcat](https://refcat.app/en/library/apps/slack-1fdrcj)
 
 
 ```text
@@ -390,7 +390,7 @@ When closing the order status bottom sheet, the sheet slides downward and fades 
 
 **Nike Jordan Logo Scale Splash**　 ·　 [Play video](../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/1464/DESIGN.md) · [App design](../guides/apps/nike-a392cf15/DESIGN.md)
+[Design guide](../guides/shots/1464/DESIGN.md) · [App design](../guides/apps/nike-a392cf15/DESIGN.md) · [Full flow on Refcat: Shop Jordan](https://refcat.app/en/library/apps/nike-dil616/flows/shop-jordan-1ihnch)
 
 
 ```text
@@ -413,7 +413,7 @@ Brand Recognition, Attention, Memorable
 
 **Swiggy Juspay Auto Submit Button Progress Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/1462/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1462/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -432,7 +432,7 @@ During OTP verification in a payment checkout flow, entering the full passcode a
 
 **X New Messaging Experience Text Fade Transition**　 ·　 [Play video](../library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/1459/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/1459/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [Full flow on Refcat: Messages](https://refcat.app/en/library/apps/x-136jg9/flows/messages-b9xnmz)
 
 
 ```text
@@ -470,7 +470,7 @@ The user drags a hexagonal jewel token down into a target receptacle zone. Upon 
 
 **Duolingo League Promotion Zone Move Up Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1457/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1457/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text

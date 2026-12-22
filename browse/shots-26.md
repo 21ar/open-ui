@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Uber Ride Verified Tick in Sheet Animation**　 ·　 [Play video](../library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/1455/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/1455/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Full flow on Refcat: Booking a ride](https://refcat.app/en/library/apps/uber-1katjn/flows/booking-a-ride-1owluw)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon PIN verification confirmation triggered by a system event, the 3x3 dot matr
 
 **Substack Enable Notification Video in Sheet**　 ·　 [Play video](../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 15.9 s
 
-[Design guide](../guides/shots/1454/DESIGN.md) · [App design](../guides/apps/substack-00f8a2c2/DESIGN.md)
+[Design guide](../guides/shots/1454/DESIGN.md) · [App design](../guides/apps/substack-00f8a2c2/DESIGN.md) · [Full flow on Refcat: Notifications](https://refcat.app/en/library/apps/substack-csma0l/flows/notifications-88iarh)
 
 
 ```text
@@ -63,7 +63,7 @@ A bottom sheet modal presents a notification request titled Don&#x27;t miss anyt
 
 **Revolut Coin Roll Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/1453/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1453/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -82,7 +82,7 @@ Upon viewing the promotion card, an automated 3D animation plays within the hero
 
 **Perplexity Plan Tab Switcher Interaction**　 ·　 [Play video](../library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/1452/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/1452/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Perplexity flows on Refcat](https://refcat.app/en/library/apps/perplexity-uo5fap)
 
 
 ```text
@@ -101,7 +101,7 @@ Tapping between the tier options in the plan selection sheet smoothly animates a
 
 **VEED Splash**　 ·　 [Play video](../library/by-app/VEED/shots/1451-veed-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1451/DESIGN.md) · [App design](../guides/apps/veed-6d726ca0/DESIGN.md)
+[Design guide](../guides/shots/1451/DESIGN.md) · [App design](../guides/apps/veed-6d726ca0/DESIGN.md) · [VEED flows on Refcat](https://refcat.app/en/library/apps/veed-7y1mj7)
 
 
 ```text
@@ -120,7 +120,7 @@ On app launch, a centered white &#x27;V&#x27; monogram sits against a vibrant pu
 
 **Airbnb Services Empty State Tab Transistion**　 ·　 [Play video](../library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/video.mp4)　 ·　 2000 × 2000　 ·　 13.6 s
 
-[Design guide](../guides/shots/1450/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1450/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -139,7 +139,7 @@ When switching between service categories in the horizontal carousel, each zero-
 
 **Google Maps Live View AR Gyroscope Directions Interaction**　 ·　 [Play video](../library/by-app/Google%20Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 25.3 s
 
-[Design guide](../guides/shots/1449/DESIGN.md) · [App design](../guides/apps/google-maps-40cd7fa7/DESIGN.md)
+[Design guide](../guides/shots/1449/DESIGN.md) · [App design](../guides/apps/google-maps-40cd7fa7/DESIGN.md) · [Full flow on Refcat: Get directions](https://refcat.app/en/library/apps/google-maps-1k8e5p/flows/get-directions-1xpzqa)
 
 
 ```text
@@ -181,7 +181,7 @@ Motivation, Retention, Sense of progress
 
 **Ahead Analyzing Profile**　 ·　 [Play video](../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0145/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
+[Design guide](../guides/shots/0145/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md) · [Ahead flows on Refcat](https://refcat.app/en/library/apps/ahead-93zuzm)
 
 
 ```text
@@ -200,7 +200,7 @@ The interaction begins with a loading screen where three progress bars (&#x27;Pr
 
 **Play Editor Welcome Gesture Animation**　 ·　 [Play video](../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4)　 ·　 2000 × 2000　 ·　 14.0 s
 
-[Design guide](../guides/shots/1446/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
+[Design guide](../guides/shots/1446/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md) · [Play flows on Refcat](https://refcat.app/en/library/apps/play-1f30mt)
 
 
 ```text
@@ -219,7 +219,7 @@ This onboarding sequence uses an animated illustration to teach users how to nav
 
 **CRED Join Group Level Slider Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/1445/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1445/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -257,7 +257,7 @@ An onboarding walk-through feature that introduces key app value propositions us
 
 **Wise Number Input Interaction**　 ·　 [Play video](../library/by-app/Wise/shots/1442-wise-number-input-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 25.8 s
 
-[Design guide](../guides/shots/1442/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/shots/1442/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md) · [Wise flows on Refcat](https://refcat.app/en/library/apps/wise-tqoflc)
 
 
 ```text
@@ -276,7 +276,7 @@ As digits are typed into the transfer amount field via the numeric keypad, the n
 
 **Duolingo Set New Streak Goal Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/1440/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1440/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -295,7 +295,7 @@ A streak goal update screen in Duolingo. After completing a streak goal, a gem a
 
 **CRED Jackpot Spin Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.4 s
 
-[Design guide](../guides/shots/1439/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1439/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -314,7 +314,7 @@ Tapping the Spin button triggers a 3D skeuomorphic slot machine reel animation. 
 
 **Google Photos Infinite Wiggly Circular Progress**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/1438/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/shots/1438/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md) · [Google Photos flows on Refcat](https://refcat.app/en/library/apps/google-photos-1yfrtq)
 
 
 ```text
@@ -333,7 +333,7 @@ A circular loading indicator that combines continuous rotation with a fluid, org
 
 **CRED All in Jackpot Spin Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1436-cred-all-in-jackpot-spin-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1436/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1436/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -352,7 +352,7 @@ Tapping the main button initiates a 3D slot machine reel spin animation inside a
 
 **Duolingo Move up the Leaderboard to Sliver Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1435/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1435/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Leaderboard](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/leaderboard-1hkay4)
 
 
 ```text
@@ -371,7 +371,7 @@ Upon viewing rank progression, the user&#x27;s profile item smoothly animates fr
 
 **Duolingo 8 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1434-duolingo-8-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1434/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1434/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -390,7 +390,7 @@ The interaction begins with a dormant streak icon that ignites through a spinnin
 
 **Duolingo Quest Points and Gems Trail Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/1433/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1433/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Quests](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/quests-1u1i6u)
 
 
 ```text
@@ -409,7 +409,7 @@ This interaction celebrates quest completion through a multi-layered motion sequ
 
 **Duolingo Lose Access Cry Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1432-duolingo-lose-access-cry-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1432/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1432/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -428,7 +428,7 @@ In the Duolingo account management screen, a top subscription warning card featu
 
 **Duolingo Welcome to Super Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1431-duolingo-welcome-to-super-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.8 s
 
-[Design guide](../guides/shots/1431/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1431/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Subscribing to Super Duolingo](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/subscribing-to-super-duolingo-qh5kzk)
 
 
 ```text
@@ -447,7 +447,7 @@ The animation begins with the standard green Duo mascot centered in a white blob
 
 **Duolingo How to Add Widget Gesture Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/video.mp4)　 ·　 2000 × 2000　 ·　 25.6 s
 
-[Design guide](../guides/shots/1430/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1430/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Add a widget](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/add-a-widget-2oy53j)
 
 
 ```text
@@ -466,7 +466,7 @@ An onboarding tutorial sequence that visually demonstrates how to add a widget t
 
 **Duolingo Super Splash Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1429-duolingo-super-splash-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/1429/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1429/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Super Duolingo](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/super-duolingo-1q2wti)
 
 
 ```text

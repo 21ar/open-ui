@@ -44,7 +44,7 @@ Upon launching or completing a loading state, the centered robot brand icon seam
 
 **Fuse Intro Value Prop Cycle Animation**　 ·　 [Play video](../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1474/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md)
+[Design guide](../guides/shots/1474/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md) · [Fuse flows on Refcat](https://refcat.app/en/library/apps/fuse-tidgjn)
 
 
 ```text
@@ -105,7 +105,7 @@ The user initiates a downward drag on the Sudoku game board to dismiss the curre
 
 **Duolingo 4 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 17.2 s
 
-[Design guide](../guides/shots/1428/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1428/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -124,7 +124,7 @@ The interaction begins with a celebratory streak ignition where a grayed-out fla
 
 **Duolingo Chess Section Complete Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/1404/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1404/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson (chess)](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-chess-5nmb6a)
 
 
 ```text
@@ -143,7 +143,7 @@ Upon completing the final lesson of a section in Duolingo Chess, the inline prog
 
 **Duolingo Friends Congratulated Sheet Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1400/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1400/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -181,7 +181,7 @@ On launch, the app displays its camera lens app icon and &#x27;OpenCam&#x27; tit
 
 **Family Stealth Mode Shimmer Effect Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/1385/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1385/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Switching to stealth mode](https://refcat.app/en/library/apps/family-1wvope/flows/switching-to-stealth-mode-1ijucd)
 
 
 ```text
@@ -200,7 +200,7 @@ This interaction demonstrates a stealth mode for a financial application. When t
 
 **Family Collectibles Portraits Scale Down to Screen Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1384/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1384/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: View collectibles](https://refcat.app/en/library/apps/family-1wvope/flows/view-collectibles-y7sufd)
 
 
 ```text
@@ -219,7 +219,7 @@ When the user taps the &#x27;Continue&#x27; button, the entire &#x27;Send&#x27; 
 
 **Family Action on Sheet to Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1378-family-action-on-sheet-to-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/1378/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1378/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -238,7 +238,7 @@ The interaction begins with a transaction detail bottom sheet. Upon tapping Lear
 
 **Family Fluid Price Charts Animation**　 ·　 [Play video](../library/by-app/Family/shots/1377-family-fluid-price-charts-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/1377/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1377/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -257,7 +257,7 @@ This interaction showcases a highly fluid transition between financial data view
 
 **Family Dynamic Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1375-family-dynamic-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1375/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1375/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -276,7 +276,7 @@ This interaction demonstrates a fluid container morph within a bottom sheet. Upo
 
 **Family Logo Spin in Sheet Animation**　 ·　 [Play video](../library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/1366/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1366/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -295,7 +295,7 @@ Upon triggering an informational popup, a bottom sheet slides up from the bottom
 
 **Family Button to Sheet Button Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1365-family-button-to-sheet-button-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/1365/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1365/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -314,7 +314,7 @@ When the user taps the &#x27;Continue&#x27; button, the button&#x27;s shape expa
 
 **Family Sheet to Screen Transition**　 ·　 [Play video](../library/by-app/Family/shots/1364-family-sheet-to-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1364/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1364/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -333,7 +333,7 @@ Tapping an item within the partial bottom sheet modal triggers a seamless fluid 
 
 **Duolingo Gems Chest Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1339/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1339/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -371,7 +371,7 @@ When the user taps &#x27;Delete Account&#x27;, the active settings screen scales
 
 **Edits Stickies Fab Morph Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/1248/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/shots/1248/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Full flow on Refcat: Stickies](https://refcat.app/en/library/apps/edits-1t1q53/flows/stickies-1ceerc)
 
 
 ```text
@@ -390,7 +390,7 @@ Tapping the bottom-right floating action button triggers a morphing transition t
 
 **Family Password Strength Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1238-family-password-strength-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/1238/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1238/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -409,7 +409,7 @@ As the user types their password, the password strength indicator dynamically up
 
 **GitHub Badges Showcase Interaction**　 ·　 [Play video](../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/1151/DESIGN.md) · [App design](../guides/apps/github-5442e2b6/DESIGN.md)
+[Design guide](../guides/shots/1151/DESIGN.md) · [App design](../guides/apps/github-5442e2b6/DESIGN.md) · [GitHub flows on Refcat](https://refcat.app/en/library/apps/github-1b94n4)
 
 
 ```text
@@ -428,7 +428,7 @@ This interaction showcases GitHub profile badges in a modal carousel. Swiping ho
 
 **CRED Compass Target Score Slider Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/1145/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1145/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Credit score](https://refcat.app/en/library/apps/cred-14f7c5/flows/credit-score-1ocikf)
 
 
 ```text
@@ -447,7 +447,7 @@ This interaction showcases a premium arc slider used to set a target credit scor
 
 **Queue Subscribe Button Animation**　 ·　 [Play video](../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1107/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/1107/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Subscribing a podcast](https://refcat.app/en/library/apps/queue-1vco9d/flows/subscribing-a-podcast-105z3d)
 
 
 ```text
@@ -466,7 +466,7 @@ When tapped, the button shrinks slightly to acknowledge the press, then springs 
 
 **Netflix Rate Interaction**　 ·　 [Play video](../library/by-app/Netflix/shots/0104-netflix-rate-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0104/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/shots/0104/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md) · [Full flow on Refcat: Rating a show](https://refcat.app/en/library/apps/netflix-11cucm/flows/rating-a-show-1b2ag5)
 
 
 ```text

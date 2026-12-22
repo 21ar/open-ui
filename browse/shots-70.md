@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Happn Splash**　 ·　 [Play video](../library/by-app/Happn/shots/1141-happn-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/1141/DESIGN.md) · [App design](../guides/apps/happn-07c7f4bd/DESIGN.md)
+[Design guide](../guides/shots/1141/DESIGN.md) · [App design](../guides/apps/happn-07c7f4bd/DESIGN.md) · [Happn flows on Refcat](https://refcat.app/en/library/apps/happn-1la8qh)
 
 
 ```text
@@ -63,7 +63,7 @@ The interaction begins with a circular menu of program options that fades out, l
 
 **Unfold Grow Audience Bio Sites Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1143-unfold-grow-audience-bio-sites-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/1143/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/shots/1143/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md) · [Full flow on Refcat: Grow (bio site)](https://refcat.app/en/library/apps/unfold-xuxpx3/flows/grow-bio-site-191kn9)
 
 
 ```text
@@ -82,7 +82,7 @@ The animation begins with a central mobile mockup of a bio site. Gray skeleton p
 
 **Happn Daily Feature Intro Animation**　 ·　 [Play video](../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 14.4 s
 
-[Design guide](../guides/shots/1152/DESIGN.md) · [App design](../guides/apps/happn-07c7f4bd/DESIGN.md)
+[Design guide](../guides/shots/1152/DESIGN.md) · [App design](../guides/apps/happn-07c7f4bd/DESIGN.md) · [Happn flows on Refcat](https://refcat.app/en/library/apps/happn-1la8qh)
 
 
 ```text
@@ -101,7 +101,7 @@ An automated intro sequence transitions a hot air balloon into a bold &#x27;Dail
 
 **CRED Card List 3D Scroll Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1146-cred-card-list-3d-scroll-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1146/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1146/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -120,7 +120,7 @@ This interaction demonstrates a premium 3D transition between two distinct sets 
 
 **CRED Foresight Score Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1147-cred-foresight-score-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1147/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1147/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Credit score](https://refcat.app/en/library/apps/cred-14f7c5/flows/credit-score-1ocikf)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction features a horizontal carousel of 3D-illustrated cards represen
 
 **CRED Foresight Predict Score Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1148-cred-foresight-predict-score-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1148/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1148/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Credit score](https://refcat.app/en/library/apps/cred-14f7c5/flows/credit-score-1ocikf)
 
 
 ```text
@@ -158,7 +158,7 @@ The animation begins with a monochromatic credit score screen. A vibrant multi-c
 
 **CRED Retrieving Credit Score Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/1149/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1149/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Credit score](https://refcat.app/en/library/apps/cred-14f7c5/flows/credit-score-1ocikf)
 
 
 ```text
@@ -177,7 +177,7 @@ The animation begins with a loading state where credit score numbers rapidly cyc
 
 **CRED Loan Amount Slider Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1140/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1140/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -196,7 +196,7 @@ This interaction showcases a highly tactile horizontal ruler slider used to sele
 
 **Swiggy Scratch Card Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/1153/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1153/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -215,7 +215,7 @@ The interaction begins with a red scratch card overlay in the center of the scre
 
 **CRED Loan Type 3D Picker Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/1132/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1132/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -253,7 +253,7 @@ The sequence begins with a large phone mockup showcasing the app&#x27;s calendar
 
 **Grok Voice Gradient Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1157/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1157/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -272,7 +272,7 @@ When the voice assistant is in a listening state, a vibrant teal-to-blue gradien
 
 **CRED Swipe Left Tooltip**　 ·　 [Play video](../library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 1.7 s
 
-[Design guide](../guides/shots/1158/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1158/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -291,7 +291,7 @@ This interaction guides users to discover a hidden detailed view by using an ani
 
 **CRED Vehicle Policy Card Unstack Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1160-cred-vehicle-policy-card-unstack-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/1160/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1160/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -310,7 +310,7 @@ When a user taps on a policy card in the list, the selected card smoothly expand
 
 **CRED Recharge Fastag Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1161/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1161/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Fastag](https://refcat.app/en/library/apps/cred-14f7c5/flows/fastag-1nibnt)
 
 
 ```text
@@ -329,7 +329,7 @@ An auto-playing, looping line-art illustration inside a promotional card for Fas
 
 **Neuecast Snap Scroll Convert to Mini Player Interaction**　 ·　 [Play video](../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/1162/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md)
+[Design guide](../guides/shots/1162/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md) · [Neuecast flows on Refcat](https://refcat.app/en/library/apps/neuecast-14eln6)
 
 
 ```text
@@ -348,7 +348,7 @@ When the user scrolls down on the podcast episode notes, the full-screen player 
 
 **Spotify Swipe Up Tip Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1169/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1169/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Spotify flows on Refcat](https://refcat.app/en/library/apps/spotify-ab0nul)
 
 
 ```text
@@ -405,7 +405,7 @@ Upon loading, a list of prayer times slides up from the bottom of the screen whi
 
 **Duolingo Came Back Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/1165/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1165/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -424,7 +424,7 @@ Upon opening the screen, the sleeping mascot Duo is shown resting on the floor. 
 
 **Perplexity Number Flip Animation**　 ·　 [Play video](../library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1164/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/1164/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Perplexity flows on Refcat](https://refcat.app/en/library/apps/perplexity-uo5fap)
 
 
 ```text
@@ -443,7 +443,7 @@ This interaction showcases two distinct motion designs within Perplexity. First,
 
 **Toss Verification Code Shimmer Animation**　 ·　 [Play video](../library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1163/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/shots/1163/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md) · [Toss flows on Refcat](https://refcat.app/en/library/apps/toss-1cn9n6)
 
 
 ```text
@@ -462,7 +462,7 @@ On the verification code entry screen, the six empty input boxes feature a conti
 
 **Moonlitt Intro Scale In Animation**　 ·　 [Play video](../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1170/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md)
+[Design guide](../guides/shots/1170/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md) · [Moonlitt flows on Refcat](https://refcat.app/en/library/apps/moonlitt-12t1jg)
 
 
 ```text

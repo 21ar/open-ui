@@ -63,7 +63,7 @@ Upon launching, the app displays a full-screen grid of blue checkboxes, checkmar
 
 **Swiggy Slide to Pay Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0790/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0790/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Pay Bill](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/pay-bill-7xqfye)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction features a slide-to-pay confirmation button at the bottom of a 
 
 **Family QR Pupils Slider**　 ·　 [Play video](../library/by-app/Family/shots/0772-family-qr-pupils-slider/video.mp4)　 ·　 1280 × 1280　 ·　 4.0 s
 
-[Design guide](../guides/shots/0772/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0772/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Customizing a QR code](https://refcat.app/en/library/apps/family-1wvope/flows/customizing-a-qr-code-zsvb35)
 
 
 ```text
@@ -101,7 +101,7 @@ In this QR code customization interface, dragging the horizontal slider dynamica
 
 **Queue Splash**　 ·　 [Play video](../library/by-app/Queue/shots/0730-queue-splash/video.mp4)　 ·　 2000 × 2000　 ·　 31.0 s
 
-[Design guide](../guides/shots/0730/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/0730/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Queue · Podcasts flows on Refcat](https://refcat.app/en/library/apps/queue-1vco9d)
 
 
 ```text
@@ -120,7 +120,7 @@ The onboarding sequence begins with a dynamic stream of blurred podcast artwork 
 
 **World App Intro Logo Pluse Animation**　 ·　 [Play video](../library/by-app/World%20App/shots/0723-world-app-intro-logo-pluse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0723/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
+[Design guide](../guides/shots/0723/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md) · [World App flows on Refcat](https://refcat.app/en/library/apps/world-app-1oa9iw)
 
 
 ```text
@@ -177,7 +177,7 @@ This interaction demonstrates a notification permission prompt that visually pre
 
 **Google Home Plug Device Animation**　 ·　 [Play video](../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0654/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
+[Design guide](../guides/shots/0654/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md) · [Full flow on Refcat: Adding a device](https://refcat.app/en/library/apps/google-home-lzs86k/flows/adding-a-device-1peqr7)
 
 
 ```text
@@ -200,7 +200,7 @@ Visual Storytelling
 
 **Canopi Welcome Moments Carousel Animation**　 ·　 [Play video](../library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.7 s
 
-[Design guide](../guides/shots/0650/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
+[Design guide](../guides/shots/0650/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md) · [Canopi flows on Refcat](https://refcat.app/en/library/apps/canopi-achal9)
 
 
 ```text
@@ -219,7 +219,7 @@ On the welcome screen of the Canopi app, a horizontal carousel of styled feature
 
 **Apple iCloud Subscriber Badge Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.2 s
 
-[Design guide](../guides/shots/0642/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0642/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -238,7 +238,7 @@ In the Apple Account iCloud+ settings screen, a circular subscriber badge featur
 
 **Duolingo League Advanced Badge Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0639/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0639/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -314,7 +314,7 @@ The onboarding tooltip card features a playful, looping instructional animation 
 
 **Breathwrk Player Slider Interaction**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.8 s
 
-[Design guide](../guides/shots/0620/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/shots/0620/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md) · [Breathwrk flows on Refcat](https://refcat.app/en/library/apps/breathwrk-g7n1x)
 
 
 ```text
@@ -333,7 +333,7 @@ In the Breathwrk player, dragging the progress slider lifts the current time ind
 
 **CRED Promo Badge Shimmer Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0607-cred-promo-badge-shimmer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0607/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0607/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -352,7 +352,7 @@ The interaction showcases a promotional badge with a continuous, looping shimmer
 
 **Spotify Clips Touchpoint Nudge Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/0605/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/0605/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: Clips](https://refcat.app/en/library/apps/spotify-ab0nul/flows/clips-z2s4tt)
 
 
 ```text
@@ -371,7 +371,7 @@ Upon landing on the podcast episode page, a circular creator avatar at the botto
 
 **Zomato Pull to Refresh Mascot**　 ·　 [Play video](../library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/video.mp4)　 ·　 2000 × 2000　 ·　 1.8 s
 
-[Design guide](../guides/shots/0586/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/0586/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -390,7 +390,7 @@ When the user pulls down on the home feed, a cute tomato mascot is revealed in t
 
 **Family Key Pulse Animation**　 ·　 [Play video](../library/by-app/Family/shots/0581-family-key-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0581/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0581/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -466,7 +466,7 @@ This interaction demonstrates a multi-select feature inside an onboarding bottom
 
 **[untitled] Phone Number Sign in Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0517-untitled-phone-number-sign-in-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0517/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0517/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 
 ```text

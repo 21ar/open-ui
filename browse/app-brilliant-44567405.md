@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/brilliant-44567405/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/brilliant-1apmv7) · [Android](https://refcat.app/en/library/apps/brilliant-r0cr6l) · [Web](https://refcat.app/en/library/apps/brilliant-xq211i)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/brilliant-44567405/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Mintlify Hero Background Pattern Animation**　 ·　 [Play video](../library/by-app/Mintlify/appsites/078-mintlify-hero-background-pattern-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.1 s
 
-[Design guide](../guides/appsites/078/DESIGN.md) · [App design](../guides/apps/mintlify-4b46859b/DESIGN.md)
+[Design guide](../guides/appsites/078/DESIGN.md) · [App design](../guides/apps/mintlify-4b46859b/DESIGN.md) · [Mintlify flows on Refcat](https://refcat.app/en/library/apps/mintlify-1qfn44)
 
 
 ```text
@@ -44,7 +44,7 @@ In the Mintlify mobile hero section, a vertical stream of illuminated server-rac
 
 **Taste Labs Intro 3D List Animation**　 ·　 [Play video](../library/by-app/Taste%20Labs/appsites/077-taste-labs-intro-3d-list-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.2 s
 
-[Design guide](../guides/appsites/077/DESIGN.md) · [App design](../guides/apps/taste-labs-37f004e0/DESIGN.md)
+[Design guide](../guides/appsites/077/DESIGN.md) · [App design](../guides/apps/taste-labs-37f004e0/DESIGN.md) · [Taste Labs flows on Refcat](https://refcat.app/en/library/apps/taste-labs-11ntes)
 
 
 ```text
@@ -120,7 +120,7 @@ Upon page load, a dark canvas lights up with a shimmering gold pixelated particl
 
 **[untitled] CD Spin Animation**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/appsites/073-untitled/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/appsites/073/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/appsites/073/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-1vz8e6)
 
 
 ```text
@@ -405,7 +405,7 @@ On page load within the hero section of the Fundable mobile web experience, a ti
 
 **Cosmos Landing Section Scroll Interaction**　 ·　 [Play video](../library/by-app/Cosmos/appsites/058-cosmos-landing-section-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 19.1 s
 
-[Design guide](../guides/appsites/058/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/appsites/058/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md) · [Full flow on Refcat: Landing page](https://refcat.app/en/library/apps/cosmos-1rd731/flows/landing-page-kuez0h)
 
 
 ```text
@@ -424,7 +424,7 @@ A scrollytelling mobile landing page that presents a manifesto sequence. As the 
 
 **Notion Header Illustration Animation**　 ·　 [Play video](../library/by-app/Notion/appsites/057-notion-header-illustration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.1 s
 
-[Design guide](../guides/appsites/057/DESIGN.md) · [App design](../guides/apps/notion-486af5da/DESIGN.md)
+[Design guide](../guides/appsites/057/DESIGN.md) · [App design](../guides/apps/notion-486af5da/DESIGN.md) · [Notion flows on Refcat](https://refcat.app/en/library/apps/notion-1cicef)
 
 
 ```text
@@ -443,7 +443,7 @@ On Notion&#x27;s mobile website landing page, the central character illustration
 
 **Shop 3D Illustration Timed Carousel Interaction**　 ·　 [Play video](../library/by-app/Shop/appsites/056-shop-3d-illustration-timed-carousel-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 34.6 s
 
-[Design guide](../guides/appsites/056/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/appsites/056/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Shop flows on Refcat](https://refcat.app/en/library/apps/shop-1h1bhl)
 
 
 ```text
@@ -462,7 +462,7 @@ On the Shop landing page, 3D product visual collages automatically cycle through
 
 **Dropbox Dash Scroll Animation**　 ·　 [Play video](../library/by-app/Dropbox%20Dash/appsites/055-dropbox-dash-scroll-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.4 s
 
-[Design guide](../guides/appsites/055/DESIGN.md) · [App design](../guides/apps/dropbox-dash-738165f7/DESIGN.md)
+[Design guide](../guides/appsites/055/DESIGN.md) · [App design](../guides/apps/dropbox-dash-738165f7/DESIGN.md) · [Dropbox Dash flows on Refcat](https://refcat.app/en/library/apps/dropbox-dash-1oq5er)
 
 
 ```text

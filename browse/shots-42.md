@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Not Boring Vibes Sleep Zoom**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0194/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/shots/0194/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md) · [Full flow on Refcat: Switching to sleep focus](https://refcat.app/en/library/apps/not-boring-vibes-ud32jv/flows/switching-to-sleep-focus-17t08x)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon triggering the sleep mode, the central textured orb rapidly scales up and e
 
 **Threads New Thread Sheet**　 ·　 [Play video](../library/by-app/Threads/shots/0195-threads-new-thread-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 10.9 s
 
-[Design guide](../guides/shots/0195/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/0195/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -63,7 +63,7 @@ When the user taps the compose button, the &#x27;New thread&#x27; sheet slides u
 
 **Waze Hazard Sheet**　 ·　 [Play video](../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 10.3 s
 
-[Design guide](../guides/shots/0197/DESIGN.md) · [App design](../guides/apps/waze-e8fdcb08/DESIGN.md)
+[Design guide](../guides/shots/0197/DESIGN.md) · [App design](../guides/apps/waze-e8fdcb08/DESIGN.md) · [Waze flows on Refcat](https://refcat.app/en/library/apps/waze-1nd709)
 
 
 ```text
@@ -120,7 +120,7 @@ Tapping a feed card triggers a seamless morph transition into a full-screen audi
 
 **Posts Swipe Tabs**　 ·　 [Play video](../library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0202/DESIGN.md) · [App design](../guides/apps/posts-a0ca0c31/DESIGN.md)
+[Design guide](../guides/shots/0202/DESIGN.md) · [App design](../guides/apps/posts-a0ca0c31/DESIGN.md) · [Posts flows on Refcat](https://refcat.app/en/library/apps/posts-1kcqhm)
 
 
 ```text
@@ -139,7 +139,7 @@ A horizontal swipe gesture navigates between three feed tabs: Highlights, Follow
 
 **Play Page Settings Slider**　 ·　 [Play video](../library/by-app/Play/shots/0203-play-page-settings-slider/video.mp4)　 ·　 2000 × 2000　 ·　 20.7 s
 
-[Design guide](../guides/shots/0203/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
+[Design guide](../guides/shots/0203/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md) · [Full flow on Refcat: Page settings](https://refcat.app/en/library/apps/play-1f30mt/flows/page-settings-1o0e5a)
 
 
 ```text
@@ -158,7 +158,7 @@ When the page settings panel is opened, it slides up from the bottom as a bottom
 
 **Threads Logo Pull Down to Refresh**　 ·　 [Play video](../library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0204/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/0204/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -177,7 +177,7 @@ This interaction reimagines the standard pull-to-refresh spinner by using the br
 
 **Crouton Pick Meal Type Menu**　 ·　 [Play video](../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0205/DESIGN.md) · [App design](../guides/apps/crouton-2964bdf3/DESIGN.md)
+[Design guide](../guides/shots/0205/DESIGN.md) · [App design](../guides/apps/crouton-2964bdf3/DESIGN.md) · [Full flow on Refcat: Meal Plan](https://refcat.app/en/library/apps/crouton-1y1own/flows/meal-plan-di9z35)
 
 
 ```text
@@ -196,7 +196,7 @@ When the user taps the plus button on a meal plan day, a custom context menu app
 
 **Instagram Account Setup Step Complete**　 ·　 [Play video](../library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0206/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0206/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Completing account setup](https://refcat.app/en/library/apps/instagram-ze848y/flows/completing-account-setup-u65edy)
 
 
 ```text
@@ -215,7 +215,7 @@ Upon completing a task, the user returns to the setup checklist. The progress te
 
 **Zero Break Your Fast Timer**　 ·　 [Play video](../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0207/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
+[Design guide](../guides/shots/0207/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md) · [Full flow on Refcat: Ending a fast](https://refcat.app/en/library/apps/zero-1fm6pv/flows/ending-a-fast-1n3aqa)
 
 
 ```text
@@ -291,7 +291,7 @@ Upon tapping an achievement card from the grid, it scales up dynamically into a 
 
 **Swiggy Splash**　 ·　 [Play video](../library/by-app/Swiggy/shots/0214-swiggy-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0214/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0214/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -310,7 +310,7 @@ The interaction begins with a full-screen map centering on a pulsing location pi
 
 **CRED No Internet Snake Game**　 ·　 [Play video](../library/by-app/CRED/shots/0215-cred-no-internet-snake-game/video.mp4)　 ·　 2000 × 2000　 ·　 12.3 s
 
-[Design guide](../guides/shots/0215/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0215/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -329,7 +329,7 @@ When the app detects no internet connection, it displays a retro offline screen 
 
 **CRED Rewards Spin**　 ·　 [Play video](../library/by-app/CRED/shots/0216-cred-rewards-spin/video.mp4)　 ·　 2000 × 2000　 ·　 32.1 s
 
-[Design guide](../guides/shots/0216/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0216/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -348,7 +348,7 @@ The interaction begins with a tactile tap on a golden &#x27;Spin&#x27; button th
 
 **CRED Rewards Wheel**　 ·　 [Play video](../library/by-app/CRED/shots/0217-cred-rewards-wheel/video.mp4)　 ·　 2000 × 2000　 ·　 22.1 s
 
-[Design guide](../guides/shots/0217/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0217/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -386,7 +386,7 @@ When the user taps the microphone icon in Apple Music Sing, the button smoothly 
 
 **Wise Splash Value Prop**　 ·　 [Play video](../library/by-app/Wise/shots/0220-wise-splash-value-prop/video.mp4)　 ·　 2000 × 2000　 ·　 28.4 s
 
-[Design guide](../guides/shots/0220/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/shots/0220/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md) · [Wise flows on Refcat](https://refcat.app/en/library/apps/wise-tqoflc)
 
 
 ```text
@@ -409,7 +409,7 @@ Brand Recognition, Attention, Memorable
 
 **Craft Insert Sheet**　 ·　 [Play video](../library/by-app/Craft/shots/0221-craft-insert-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0221/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/shots/0221/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md) · [Craft flows on Refcat](https://refcat.app/en/library/apps/craft-1dgndz)
 
 
 ```text
@@ -428,7 +428,7 @@ Tapping the insert button triggers a bottom sheet that slides up from the bottom
 
 **Craft Floating Menu**　 ·　 [Play video](../library/by-app/Craft/shots/0222-craft-floating-menu/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0222/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/shots/0222/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md) · [Craft flows on Refcat](https://refcat.app/en/library/apps/craft-1dgndz)
 
 
 ```text
@@ -447,7 +447,7 @@ Tapping the central action button opens a bottom-aligned floating menu with a ba
 
 **Brilliant Onboarding**　 ·　 [Play video](../library/by-app/Brilliant/shots/0224-brilliant-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 29.3 s
 
-[Design guide](../guides/shots/0224/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/0224/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/brilliant-1apmv7/flows/onboarding-e270f5)
 
 
 ```text
@@ -466,7 +466,7 @@ The flow starts with a splash screen where green fragments morph into the Brilli
 
 **Arc Search Intro Splash Wink**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0225-arc-search-intro-splash-wink/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0225/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0225/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 
 ```text

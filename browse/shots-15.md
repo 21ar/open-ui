@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **H&amp;M Header Swipe Interaction**　 ·　 [Play video](../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.0 s
 
-[Design guide](../guides/shots/1863/DESIGN.md) · [App design](../guides/apps/h-m-61e49403/DESIGN.md)
+[Design guide](../guides/shots/1863/DESIGN.md) · [App design](../guides/apps/h-m-61e49403/DESIGN.md) · [H&amp;M flows on Refcat](https://refcat.app/en/library/apps/h-m-vsbelg)
 
 
 ```text
@@ -44,7 +44,7 @@ The interaction uses a vertical swipe gesture to page through a series of full-b
 
 **Orbit Header Icons Spin Animation**　 ·　 [Play video](../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.6 s
 
-[Design guide](../guides/shots/1834/DESIGN.md) · [App design](../guides/apps/orbit-b6c22d03/DESIGN.md)
+[Design guide](../guides/shots/1834/DESIGN.md) · [App design](../guides/apps/orbit-b6c22d03/DESIGN.md) · [Orbit flows on Refcat](https://refcat.app/en/library/apps/orbit-yk064w)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction demonstrates a seamless transition between a focused daily dash
 
 **Duolingo Earn XP Weekend Quest Sculpture Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1792-duolingo-earn-xp-weekend-quest-sculpture-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.9 s
 
-[Design guide](../guides/shots/1792/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1792/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Quests](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/quests-1u1i6u)
 
 
 ```text
@@ -158,7 +158,7 @@ Upon tapping to log a drink, the cat-shaped container dynamically fills with a w
 
 **Play Swipe to Add and View Layers**　 ·　 [Play video](../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/0200/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
+[Design guide](../guides/shots/0200/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md) · [Full flow on Refcat: Adding a stack (layers)](https://refcat.app/en/library/apps/play-1f30mt/flows/adding-a-stack-layers-2zajyv)
 
 
 ```text
@@ -177,7 +177,7 @@ In this mobile design editor, swiping from the right edge of the screen scales d
 
 **Luma Splash**　 ·　 [Play video](../library/by-app/Luma/shots/0020-luma-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/0020/DESIGN.md) · [App design](../guides/apps/luma-c202f0fb/DESIGN.md)
+[Design guide](../guides/shots/0020/DESIGN.md) · [App design](../guides/apps/luma-c202f0fb/DESIGN.md) · [Luma flows on Refcat](https://refcat.app/en/library/apps/luma-5ocijh)
 
 
 ```text
@@ -215,7 +215,7 @@ Upon entering the analysis screen, a circular network of health icons animates i
 
 **Things 3 Drag to Create To-Do Interaction**　 ·　 [Play video](../library/by-app/Things%203/shots/1645-things-3-drag-to-create-to-do-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.6 s
 
-[Design guide](../guides/shots/1645/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md)
+[Design guide](../guides/shots/1645/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md) · [Full flow on Refcat: Creating a new to-do](https://refcat.app/en/library/apps/things-3-1yn810/flows/creating-a-new-to-do-1mudou)
 
 
 ```text
@@ -272,7 +272,7 @@ In the Must app, scrolling through the &#x27;New and trending&#x27; feed feature
 
 **Instagram Reels on Maps Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/shots/1580/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/1580/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text
@@ -310,7 +310,7 @@ The interaction centers on a theater-inspired wheel at the bottom of the screen.
 
 **Grok Pull Down to Go Back Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/1541/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1541/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -329,7 +329,7 @@ The interaction starts with a tap on a gallery card, which triggers a shared-ele
 
 **Apple Photographic Styles Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.4 s
 
-[Design guide](../guides/shots/1533/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/1533/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -348,7 +348,7 @@ This interaction demonstrates a setup flow within iOS camera settings. Tapping a
 
 **Timepage Rain Alert Umbrella Animation**　 ·　 [Play video](../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1530/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/shots/1530/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md) · [Full flow on Refcat: Setting rain alerts](https://refcat.app/en/library/apps/timepage-1l6p9o/flows/setting-rain-alerts-pa05ne)
 
 
 ```text
@@ -386,7 +386,7 @@ Upon launching the app, the 3D brand symbol settles at the center of a dark grad
 
 **Duolingo Moved Down a League Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1524/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1524/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -405,7 +405,7 @@ When navigating to the league results screen, the central intact stone trophy sh
 
 **Google Lens Border Gradient Pulse Animation**　 ·　 [Play video](../library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/1485/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/shots/1485/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md) · [Full flow on Refcat: Searching Google (Google Lens)](https://refcat.app/en/library/apps/google-s6vfpw/flows/searching-google-google-lens-1gvyum)
 
 
 ```text
@@ -462,7 +462,7 @@ The interaction features a full-screen vertical feed of mini-games. Users naviga
 
 **CRED Tab Icons Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1480-cred-tab-icons-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.6 s
 
-[Design guide](../guides/shots/1480/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1480/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text

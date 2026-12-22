@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/inkwell-4cb86936/DESIGN.md)
 
+Full flows on Refcat: [Web](https://refcat.app/en/library/apps/inkwell-nch3bc)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/inkwell-4cb86936/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

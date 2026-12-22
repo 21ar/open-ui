@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Shop Cart Sheet**　 ·　 [Play video](../library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0353/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/shots/0353/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Full flow on Refcat: Cart](https://refcat.app/en/library/apps/shop-1w1bwd/flows/cart-nqw24m)
 
 
 ```text
@@ -63,7 +63,7 @@ This interaction showcases two key motion design patterns: a staggered grid entr
 
 **Apple App Store Featured Card Morph**　 ·　 [Play video](../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0331/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
+[Design guide](../guides/shots/0331/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md) · [App Store flows on Refcat](https://refcat.app/en/library/apps/app-store-198gj9)
 
 
 ```text
@@ -86,7 +86,7 @@ Focus
 
 **Duolingo ABC Draw Letters**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/video.mp4)　 ·　 2000 × 2000　 ·　 18.7 s
 
-[Design guide](../guides/shots/0330/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/shots/0330/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Duolingo ABC flows on Refcat](https://refcat.app/en/library/apps/duolingo-abc-1ht9te)
 
 
 ```text
@@ -105,7 +105,7 @@ This interaction guides children through tracing letters (&#x27;J&#x27; and &#x2
 
 **Amie Actions Morph**　 ·　 [Play video](../library/by-app/Amie/shots/0320-amie-actions-morph/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0320/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0320/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Amie flows on Refcat](https://refcat.app/en/library/apps/amie-1j0kr5)
 
 
 ```text
@@ -124,7 +124,7 @@ Upon tapping the plus icon in the bottom dock, the compact pill-shaped container
 
 **Bump Scratch Map Intro**　 ·　 [Play video](../library/by-app/Bump/shots/0251-bump-scratch-map-intro/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0251/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/shots/0251/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md) · [Full flow on Refcat: Scratch map](https://refcat.app/en/library/apps/bump-p3cuhw/flows/scratch-map-zafukb)
 
 
 ```text
@@ -143,7 +143,7 @@ The intro sequence begins with an ultra-detailed, colorful street-level map view
 
 **ChatGPT Dot 3D Mascot Light Onboarding Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.6 s
 
-[Design guide](../guides/shots/2193/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/2193/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/chatgpt-150fkl/flows/onboarding-1mrk30)
 
 
 ```text
@@ -162,7 +162,7 @@ The onboarding flow initiates with a background color shift and the entrance of 
 
 **ChatGPT Dot 3D Mascot Dark Onboarding Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.9 s
 
-[Design guide](../guides/shots/2192/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/2192/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/chatgpt-150fkl/flows/onboarding-1mrk30)
 
 
 ```text
@@ -238,7 +238,7 @@ A financial deposit flow presented in an iOS bottom sheet where the header displ
 
 **Uber Year in Review Savings Story Counter Animation**　 ·　 [Play video](../library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.9 s
 
-[Design guide](../guides/shots/2152/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/2152/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Uber flows on Refcat](https://refcat.app/en/library/apps/uber-1katjn)
 
 
 ```text
@@ -314,7 +314,7 @@ Tapping an offer card on the dashboard triggers a fluid transition where the car
 
 **Revolut Create Close Pocket Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/2120/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2120/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Full flow on Refcat: Creating a pocket](https://refcat.app/en/library/apps/revolut-1nidw2/flows/creating-a-pocket-1vulx7)
 
 
 ```text
@@ -333,7 +333,7 @@ The user completes creating a pocket, triggering a seamless scale-and-fade trans
 
 **Revolut Number of Transactions Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.2 s
 
-[Design guide](../guides/shots/2097/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2097/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Full flow on Refcat: Transactions](https://refcat.app/en/library/apps/revolut-1nidw2/flows/transactions-1nik1q)
 
 
 ```text
@@ -428,7 +428,7 @@ Tapping a screenshot in a three-column gallery springs it smoothly into a full-s
 
 **X Create New Folder Sheet Interaction**　 ·　 [Play video](../library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.6 s
 
-[Design guide](../guides/shots/2056/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/2056/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [Full flow on Refcat: Creating a folder](https://refcat.app/en/library/apps/x-136jg9/flows/creating-a-folder-12uzg3)
 
 
 ```text
@@ -466,7 +466,7 @@ Upon navigating to the Activity screen, the streak counter is highlighted by a c
 
 **Babbel Find Level Quiz**　 ·　 [Play video](../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4)　 ·　 2000 × 2000　 ·　 26.9 s
 
-[Design guide](../guides/shots/0234/DESIGN.md) · [App design](../guides/apps/babbel-a2a4d008/DESIGN.md)
+[Design guide](../guides/shots/0234/DESIGN.md) · [App design](../guides/apps/babbel-a2a4d008/DESIGN.md) · [Babbel flows on Refcat](https://refcat.app/en/library/apps/babbel-716v3h)
 
 
 ```text

@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Threads Add Interests Button Sparkle Animation**　 ·　 [Play video](../library/by-app/Threads/shots/1171-threads-add-interests-button-sparkle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.9 s
 
-[Design guide](../guides/shots/1171/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/1171/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -44,7 +44,7 @@ An ambient, looping idle animation on the Threads profile screen designed to hig
 
 **Moonlitt Time Scroll Interaction**　 ·　 [Play video](../library/by-app/Moonlitt/shots/1173-moonlitt-time-scroll-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.8 s
 
-[Design guide](../guides/shots/1173/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md)
+[Design guide](../guides/shots/1173/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md) · [Full flow on Refcat: Changing time](https://refcat.app/en/library/apps/moonlitt-12t1jg/flows/changing-time-wfldy6)
 
 
 ```text
@@ -63,7 +63,7 @@ In the Moonlitt app, dragging to scrub through time triggers a highly responsive
 
 **Apple Playground Scroll Blur Scale Down Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/1174-apple-playground-scroll-blur-scale-down-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.8 s
 
-[Design guide](../guides/shots/1174/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/1174/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -82,7 +82,7 @@ In Apple&#x27;s Image Playground, swiping horizontally switches between categori
 
 **Uber Ride Picker Card Morph Interaction**　 ·　 [Play video](../library/by-app/Uber/shots/1179-uber-ride-picker-card-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1179/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/1179/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Full flow on Refcat: Booking a ride](https://refcat.app/en/library/apps/uber-1katjn/flows/booking-a-ride-1owluw)
 
 
 ```text
@@ -101,7 +101,7 @@ When a user taps a ride option in the Uber list, the selected card smoothly expa
 
 **Moonlitt Swipe to Reveal Bottom Actions Interaction**　 ·　 [Play video](../library/by-app/Moonlitt/shots/1176-moonlitt-swipe-to-reveal-bottom-actions-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/1176/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md)
+[Design guide](../guides/shots/1176/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md) · [Moonlitt flows on Refcat](https://refcat.app/en/library/apps/moonlitt-12t1jg)
 
 
 ```text
@@ -120,7 +120,7 @@ The interaction showcases a highly tactile floating bottom bar. Swiping horizont
 
 **Moonlitt Gestures Tooltip**　 ·　 [Play video](../library/by-app/Moonlitt/shots/1178-moonlitt-gestures-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 17.9 s
 
-[Design guide](../guides/shots/1178/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md)
+[Design guide](../guides/shots/1178/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md) · [Moonlitt flows on Refcat](https://refcat.app/en/library/apps/moonlitt-12t1jg)
 
 
 ```text
@@ -196,7 +196,7 @@ This interaction showcases a toggle button for a light painting feature in the P
 
 **Perplexity Voice Ask Anything Dot Pattern Interaction**　 ·　 [Play video](../library/by-app/Perplexity/shots/1210-perplexity-voice-ask-anything-dot-pattern-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.7 s
 
-[Design guide](../guides/shots/1210/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/1210/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Full flow on Refcat: Asking Perplexity (voice assistant)](https://refcat.app/en/library/apps/perplexity-uo5fap/flows/asking-perplexity-voice-assistant-4xroy4)
 
 
 ```text
@@ -215,7 +215,7 @@ The interaction begins with a small, dense ring of black particles that expands 
 
 **Telegram Devices Header Illustration Animation**　 ·　 [Play video](../library/by-app/Telegram/shots/1172-telegram-devices-header-illustration-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/1172/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/1172/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Full flow on Refcat: Devices](https://refcat.app/en/library/apps/telegram-ukgqev/flows/devices-5zrbjj)
 
 
 ```text
@@ -234,7 +234,7 @@ This micro-animation serves as a header illustration for the Telegram Devices se
 
 **Swiggy Restaurant Voted Check Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1181-swiggy-restaurant-voted-check-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/1181/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1181/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -348,7 +348,7 @@ This onboarding sequence guides users through key features using sequential tool
 
 **Superlist Onboarding Invite Member Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1193-superlist-onboarding-invite-member-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/1193/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/shots/1193/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md) · [Full flow on Refcat: Inviting a member](https://refcat.app/en/library/apps/superlist-a5dbe2/flows/inviting-a-member-1484xh)
 
 
 ```text
@@ -367,7 +367,7 @@ In this onboarding flow, a simulated cursor taps the &#x27;Invite members&#x27; 
 
 **Superlist Onboarding Typing Notes Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1196-superlist-onboarding-typing-notes-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1196/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/shots/1196/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/superlist-a5dbe2/flows/onboarding-1mv535)
 
 
 ```text
@@ -386,7 +386,7 @@ During the onboarding flow, a central white card simulates real-time typing of a
 
 **Superlist Onboarding Create Task Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1197-superlist-onboarding-create-task-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/1197/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/shots/1197/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/superlist-a5dbe2/flows/onboarding-1mv535)
 
 
 ```text
@@ -405,7 +405,7 @@ This onboarding animation showcases Superlist&#x27;s rapid task creation. It sim
 
 **Superlist Get Started Actions Revel Interaction**　 ·　 [Play video](../library/by-app/Superlist/shots/1209-superlist-get-started-actions-revel-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/1209/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/shots/1209/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md) · [Superlist flows on Refcat](https://refcat.app/en/library/apps/superlist-a5dbe2)
 
 
 ```text
@@ -462,7 +462,7 @@ Upon app launch, a minimalist black screen displays a thin red outline of a tilt
 
 **CRED Collected Badges Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1202-cred-collected-badges-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/1202/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1202/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text

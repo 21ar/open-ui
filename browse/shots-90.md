@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Duolingo Anime Lesson Complete Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1620-duolingo-anime-lesson-complete-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.3 s
 
-[Design guide](../guides/shots/1620/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1620/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-1pkvnp)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon lesson completion, the background stripes fade as the anime mascot shrinks 
 
 **The Outsiders Sleep Respiratory Rate Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.9 s
 
-[Design guide](../guides/shots/1615/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1615/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [Full flow on Refcat: Sleep](https://refcat.app/en/library/apps/the-outsiders-1pxfba/flows/sleep-1hafrg)
 
 
 ```text
@@ -63,7 +63,7 @@ The interaction begins with a tap on the segmented tabs to switch from Sleep Sta
 
 **Revolut RevPoints Circular Slider Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.0 s
 
-[Design guide](../guides/shots/1607/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1607/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction features a circular slider used to select a spare change multip
 
 **The Outsiders Progress Graph Color Change Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/1579/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1579/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [Full flow on Refcat: Progress](https://refcat.app/en/library/apps/the-outsiders-1pxfba/flows/progress-pmgxaa)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction demonstrates a seamless transition between a dashboard card and
 
 **Duolingo Happy Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1790-duolingo-happy-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1790/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1790/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -177,7 +177,7 @@ This interaction showcases a premium movie detail screen where the movie poster 
 
 **Threads Play Audio Vinyl Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.7 s
 
-[Design guide](../guides/shots/1964/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/1964/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -196,7 +196,7 @@ When the user taps the play button on a music thread card, the play icon transit
 
 **Retro Rewind Feature Intro Sheet Animation**　 ·　 [Play video](../library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.1 s
 
-[Design guide](../guides/shots/1751/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/1751/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -215,7 +215,7 @@ An onboarding bottom sheet introduces the &#x27;Rewind&#x27; feature with a nest
 
 **Instagram Reels Long Press Quick Actions**　 ·　 [Play video](../library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0010/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0010/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Reels](https://refcat.app/en/library/apps/instagram-ze848y/flows/reels-1oyn36)
 
 
 ```text
@@ -253,7 +253,7 @@ The interaction begins with a minimalist splash screen displaying the red &#x27;
 
 **Comet Splash Logo Animation**　 ·　 [Play video](../library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.5 s
 
-[Design guide](../guides/shots/1927/DESIGN.md) · [App design](../guides/apps/comet-524a6de9/DESIGN.md)
+[Design guide](../guides/shots/1927/DESIGN.md) · [App design](../guides/apps/comet-524a6de9/DESIGN.md) · [Comet flows on Refcat](https://refcat.app/en/library/apps/comet-o2e5ex)
 
 
 ```text
@@ -291,7 +291,7 @@ The interaction begins with a full-screen denim texture featuring a central zipp
 
 **The Outsiders Get Started Text Animation**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1594-the-outsiders-get-started-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1594/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1594/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [The Outsiders flows on Refcat](https://refcat.app/en/library/apps/the-outsiders-1pxfba)
 
 
 ```text
@@ -310,7 +310,7 @@ An elegant onboarding intro sequence that reveals content sequentially. First, t
 
 **Xbox Splash**　 ·　 [Play video](../library/by-app/Xbox/shots/0107-xbox-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0107/DESIGN.md) · [App design](../guides/apps/xbox-288e674a/DESIGN.md)
+[Design guide](../guides/shots/0107/DESIGN.md) · [App design](../guides/apps/xbox-288e674a/DESIGN.md) · [Xbox flows on Refcat](https://refcat.app/en/library/apps/xbox-1nsrfn)
 
 
 ```text
@@ -348,7 +348,7 @@ This onboarding sequence uses scroll-driven (scrubbed) 3D animations to tell a p
 
 **Wabi Animated App Icons in Featured Cards**　 ·　 [Play video](../library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/video.mp4)　 ·　 2160 × 2160　 ·　 12.1 s
 
-[Design guide](../guides/shots/1712/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/1712/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 
 ```text
@@ -367,7 +367,7 @@ A horizontal carousel of featured cards showcases 3D glass-morphic icons. As the
 
 **CRED Voucher Icon Pop Translate Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1902/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1902/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Vouchers](https://refcat.app/en/library/apps/cred-14f7c5/flows/vouchers-cph98p)
 
 
 ```text
@@ -386,7 +386,7 @@ Upon claiming a reward, the green voucher icon floating above the 3D mystery box
 
 **Google Gemini Loader Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/1876-google-gemini-loader-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.2 s
 
-[Design guide](../guides/shots/1876/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/shots/1876/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md) · [Google Gemini flows on Refcat](https://refcat.app/en/library/apps/google-gemini-1rh7aq)
 
 
 ```text
@@ -405,7 +405,7 @@ Upon launching the app, a single geometric icon undergoes a continuous morphing 
 
 **Duolingo Offer Timer Fab Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1841/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1841/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -424,7 +424,7 @@ A promotional timer widget anchored to the bottom-left of the screen features a 
 
 **Corner Map Getting Ready Animation**　 ·　 [Play video](../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.8 s
 
-[Design guide](../guides/shots/1825/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md)
+[Design guide](../guides/shots/1825/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md) · [Corner flows on Refcat](https://refcat.app/en/library/apps/corner-1l2mmr)
 
 
 ```text
@@ -462,7 +462,7 @@ This interaction guides users through a box-breathing exercise using synchronize
 
 **Shazam Listening to Music Interaction**　 ·　 [Play video](../library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/0069/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
+[Design guide](../guides/shots/0069/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md) · [Full flow on Refcat: Listening to a song](https://refcat.app/en/library/apps/shazam-1y7jgi/flows/listening-to-a-song-1jk1cc)
 
 
 ```text

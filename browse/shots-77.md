@@ -48,7 +48,7 @@ Curiosity, Recognition, Trust, Engagement, Delight.
 
 **Cosmos Theme Switcher Interaction**　 ·　 [Play video](../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1917/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/shots/1917/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md) · [Cosmos flows on Refcat](https://refcat.app/en/library/apps/cosmos-2mqoeg)
 
 
 ```text
@@ -67,7 +67,7 @@ This interaction showcases a theme switcher during onboarding. Tapping between &
 
 **CRED Deal Unlocked Card Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1914/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1914/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -109,7 +109,7 @@ This interaction showcases a top featured carousel on a media streaming app. Swi
 
 **CRED Gold 3D Illustration Carousel Scroll Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.3 s
 
-[Design guide](../guides/shots/1907/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1907/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -147,7 +147,7 @@ This interaction showcases a highly playful camera interface where users can cus
 
 **CRED Order Purchased Cashback Unlocked Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1887/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1887/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Cashback](https://refcat.app/en/library/apps/cred-14f7c5/flows/cashback-1oyv92)
 
 
 ```text
@@ -166,7 +166,7 @@ This high-energy reward sequence begins with a central cashback badge that trigg
 
 **CRED Order Purchased Offer Card Expand Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.5 s
 
-[Design guide](../guides/shots/1886/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1886/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -223,7 +223,7 @@ When the user stops the focus timer, the interface transitions from a cozy indoo
 
 **Superlist Loading Line Path Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1855-superlist-line-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.8 s
 
-[Design guide](../guides/shots/1855/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/shots/1855/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md) · [Superlist flows on Refcat](https://refcat.app/en/library/apps/superlist-a5dbe2)
 
 
 ```text
@@ -265,7 +265,7 @@ Clarity, Progress, Confidence, Recognition, Reassurance.
 
 **Duolingo Chess Play with Player Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.5 s
 
-[Design guide](../guides/shots/1829/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1829/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Playing chess with a person](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/playing-chess-with-a-person-4hajjw)
 
 
 ```text
@@ -322,7 +322,7 @@ During the onboarding flow, a bottom sheet prompts the user to personalize their
 
 **FocusFlight Boarding Pass Check in Scroll Interaction**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.7 s
 
-[Design guide](../guides/shots/1799/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/shots/1799/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md) · [FocusFlight flows on Refcat](https://refcat.app/en/library/apps/focusflight-1lz4u7)
 
 
 ```text
@@ -383,7 +383,7 @@ Upon selecting a travel date option, the application transitions to a personaliz
 
 **Wabi Chat Suggestion Swipe Cards Carousel Interaction**　 ·　 [Play video](../library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.6 s
 
-[Design guide](../guides/shots/1710/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/1710/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Full flow on Refcat: Chat](https://refcat.app/en/library/apps/wabi-rgafye/flows/chat-1i42l2)
 
 
 ```text
@@ -402,7 +402,7 @@ The interaction begins with a horizontal card carousel displaying AI prompt sugg
 
 **FocusFlight Animated Text and Video Background Onboarding**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4)　 ·　 2160 × 2160　 ·　 21.8 s
 
-[Design guide](../guides/shots/1689/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/shots/1689/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/focusflight-1lz4u7/flows/onboarding-19zr8v)
 
 
 ```text
@@ -440,7 +440,7 @@ During an onboarding setup phase, status checklist items are revealed sequential
 
 **The Outsiders Sleep Consistency Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/1614/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1614/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [Full flow on Refcat: Sleep](https://refcat.app/en/library/apps/the-outsiders-1pxfba/flows/sleep-1hafrg)
 
 
 ```text
@@ -478,7 +478,7 @@ This onboarding flow transitions smoothly between slides using a swipe gesture. 
 
 **GO Club Onboarding Interaction**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1602-go-club-onboarding-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.6 s
 
-[Design guide](../guides/shots/1602/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/shots/1602/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/go-club-1lh6yx/flows/onboarding-1geqvf)
 
 
 ```text

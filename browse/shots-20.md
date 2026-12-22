@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Apple Messages Plus Menu**　 ·　 [Play video](../library/by-app/Messages/shots/0316-apple-messages-plus-menu/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0316/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0316/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Messages flows on Refcat](https://refcat.app/en/library/apps/messages-1lyce1)
 
 
 ```text
@@ -63,7 +63,7 @@ The interaction begins with a horizontal card carousel. Swiping left dismisses t
 
 **Apple App Store Arcade Previews**　 ·　 [Play video](../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/0296/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
+[Design guide](../guides/shots/0296/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md) · [Full flow on Refcat: Arcade](https://refcat.app/en/library/apps/app-store-198gj9/flows/arcade-fvlkm8)
 
 
 ```text
@@ -101,7 +101,7 @@ This interaction features a primary call-to-action button that utilizes a &#x27;
 
 **Arc Search Sign Up On Computer Smiley Animation**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.9 s
 
-[Design guide](../guides/shots/2173/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/2173/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 
 ```text
@@ -120,7 +120,7 @@ A minimalist onboarding screen displaying a blue smiley face logo above the main
 
 **Aave Notification Permission Bell Ring Animation**　 ·　 [Play video](../library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.3 s
 
-[Design guide](../guides/shots/2162/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
+[Design guide](../guides/shots/2162/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md) · [Aave flows on Refcat](https://refcat.app/en/library/apps/aave-1qok33)
 
 
 ```text
@@ -139,7 +139,7 @@ In this notification permission modal for the Aave app, a prominent 3D purple be
 
 **Duolingo Splash**　 ·　 [Play video](../library/by-app/Duolingo/shots/0267-duolingo-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0267/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0267/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -158,7 +158,7 @@ Upon launching the app, the vibrant green splash screen displays the Duolingo lo
 
 **Any Distance Create Shoes Sheet**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0262-any-distance-create-shoes-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 38.6 s
 
-[Design guide](../guides/shots/0262/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/shots/0262/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md) · [Full flow on Refcat: Creating shoes](https://refcat.app/en/library/apps/any-distance-1kvb80/flows/creating-shoes-1bfde7)
 
 
 ```text
@@ -215,7 +215,7 @@ This auto-playing splash sequence begins with blue geometric bars morphing into 
 
 **Whoop Splash**　 ·　 [Play video](../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0223/DESIGN.md) · [App design](../guides/apps/whoop-b5725eab/DESIGN.md)
+[Design guide](../guides/shots/0223/DESIGN.md) · [App design](../guides/apps/whoop-b5725eab/DESIGN.md) · [Whoop flows on Refcat](https://refcat.app/en/library/apps/whoop-qwi3k2)
 
 
 ```text
@@ -272,7 +272,7 @@ An automated hero graphic animation where heart-shaped flag icons continuously t
 
 **Zomato No Internet Offline Game Interaction**　 ·　 [Play video](../library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.0 s
 
-[Design guide](../guides/shots/2095/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/2095/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -291,7 +291,7 @@ An offline fallback mini-game titled &#x27;Breaking Bread&#x27; within the Zomat
 
 **Opal Tap to Reveal Gem Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.4 s
 
-[Design guide](../guides/shots/2073/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/2073/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Full flow on Refcat: Unlocking gem](https://refcat.app/en/library/apps/opal-gdnpw5/flows/unlocking-gem-ymcvp2)
 
 
 ```text
@@ -329,7 +329,7 @@ A horizontal timeline slider allows users to scrub back and forth through a comp
 
 **ChatGPT Plus Get Started Value Prop Story Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/shots/2064/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/2064/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [Full flow on Refcat: ChatGPT Plus](https://refcat.app/en/library/apps/chatgpt-150fkl/flows/chatgpt-plus-1xku0g)
 
 
 ```text
@@ -424,7 +424,7 @@ An AI assistant interface begins with a greeting message and a bottom status pil
 
 **Opal Hold to Commit Button Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/shots/2036/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/2036/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text
@@ -443,7 +443,7 @@ In the Opal app screen, holding the bottom action button initiates a continuous 
 
 **WhatsApp Usernames Features Intro Illustration Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.4 s
 
-[Design guide](../guides/shots/2035/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/shots/2035/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md) · [WhatsApp flows on Refcat](https://refcat.app/en/library/apps/whatsapp-gxzau)
 
 
 ```text
@@ -462,7 +462,7 @@ On a feature announcement screen introducing username reservations, the header v
 
 **Opal Hold to Leave Button Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.9 s
 
-[Design guide](../guides/shots/2034/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/2034/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text

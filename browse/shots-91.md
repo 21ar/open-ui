@@ -23,7 +23,7 @@ Select an image for the video or a title for its prompt.
 
 **Airbnb New Card Thumbnails Scale Pop Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.0 s
 
-[Design guide](../guides/shots/1905/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1905/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -42,7 +42,7 @@ When the menu card loads, its placeholder state transitions to active content. T
 
 **Duolingo 2026 Offer Fireworks Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1842-duolingo-2026-offer-fireworks-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.9 s
 
-[Design guide](../guides/shots/1842/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1842/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -61,7 +61,7 @@ A promotional screen features a central mascot surrounded by stylized neon firew
 
 **Duolingo Like Feed Heart Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1826/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1826/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -99,7 +99,7 @@ The onboarding sequence begins with a series of smooth text crossfades that intr
 
 **Duolingo Combo Thunder Mascot Fall Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.1 s
 
-[Design guide](../guides/shots/1770/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1770/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -118,7 +118,7 @@ Upon successfully completing a chess puzzle, the mascot drops down from his spee
 
 **Retro Add Widget Animation**　 ·　 [Play video](../library/by-app/Retro/shots/1707-retro-add-widget-animation/video.mp4)　 ·　 2160 × 2160　 ·　 16.6 s
 
-[Design guide](../guides/shots/1707/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/1707/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -156,7 +156,7 @@ The onboarding screen of the Walk app features an interactive physics simulation
 
 **Alma Personalized Taste Pills Scale Interaction**　 ·　 [Play video](../library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.3 s
 
-[Design guide](../guides/shots/1671/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/shots/1671/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Alma flows on Refcat](https://refcat.app/en/library/apps/alma-ypvvo)
 
 
 ```text
@@ -175,7 +175,7 @@ Upon entering the personalization screen, a cluster of colorful, rounded dietary
 
 **Apple Podcasts Playback Speed Slider Interaction**　 ·　 [Play video](../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.7 s
 
-[Design guide](../guides/shots/1652/DESIGN.md) · [App design](../guides/apps/apple-podcasts-46101b7e/DESIGN.md)
+[Design guide](../guides/shots/1652/DESIGN.md) · [App design](../guides/apps/apple-podcasts-46101b7e/DESIGN.md) · [Full flow on Refcat: Adjusting playback speed](https://refcat.app/en/library/apps/apple-podcasts-j3f323/flows/adjusting-playback-speed-e839wb)
 
 
 ```text
@@ -194,7 +194,7 @@ In Apple Podcasts, dragging the speed selector morphs a row of discrete speed bu
 
 **Threads Media Drag to Arrange Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/1642/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/1642/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -251,7 +251,7 @@ When the user taps the &#x27;Start Workout&#x27; button inside the &#x27;Legs&#x
 
 **The Outsiders Sleep Stages Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.3 s
 
-[Design guide](../guides/shots/1613/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1613/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [Full flow on Refcat: Sleep](https://refcat.app/en/library/apps/the-outsiders-1pxfba/flows/sleep-1hafrg)
 
 
 ```text
@@ -270,7 +270,7 @@ This interaction demonstrates a highly responsive horizontal scrubbing gesture o
 
 **The Outsiders Sleep Duration Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1611-the-outsiders-sleep-duration-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.9 s
 
-[Design guide](../guides/shots/1611/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1611/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [Full flow on Refcat: Sleep duration](https://refcat.app/en/library/apps/the-outsiders-1pxfba/flows/sleep-duration-1esdxj)
 
 
 ```text
@@ -289,7 +289,7 @@ This interaction showcases a sleep duration bar graph where scrubbing horizontal
 
 **Duolingo Match Complete Duo Skate Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1587-duolingo-match-complete-duo-skate-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.6 s
 
-[Design guide](../guides/shots/1587/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1587/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -308,7 +308,7 @@ Upon completing a lesson, the screen transitions to a results page where Duo the
 
 **Luma Create Event Random Theme**　 ·　 [Play video](../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0117/DESIGN.md) · [App design](../guides/apps/luma-c202f0fb/DESIGN.md)
+[Design guide](../guides/shots/0117/DESIGN.md) · [App design](../guides/apps/luma-c202f0fb/DESIGN.md) · [Full flow on Refcat: Creating an event](https://refcat.app/en/library/apps/luma-5ocijh/flows/creating-an-event-16wj1s)
 
 
 ```text
@@ -327,7 +327,7 @@ In the event creation screen, tapping the shuffle icon on the bottom-right corne
 
 **Netflix Gyroscope Card Interaction**　 ·　 [Play video](../library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0105/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/shots/0105/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md) · [Netflix flows on Refcat](https://refcat.app/en/library/apps/netflix-11cucm)
 
 
 ```text

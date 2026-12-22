@@ -44,7 +44,7 @@ Starting from an introductory screen with a flask icon and category badges, tapp
 
 **Duolingo 64 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1519-duolingo-64-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/1519/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1519/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -101,7 +101,7 @@ When selecting different pricing tier cards on the paywall screen, the sticky pr
 
 **MD Vinyl Splash**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/1516-md-vinyl-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/1516/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/shots/1516/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md) · [MD Vinyl flows on Refcat](https://refcat.app/en/library/apps/md-vinyl-1qx308)
 
 
 ```text
@@ -120,7 +120,7 @@ Upon opening the app, a dark splash screen displays a minimal white vector logo 
 
 **Duolingo 53 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1515-duolingo-53-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/1515/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1515/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -139,7 +139,7 @@ Upon completing a daily activity, the app presents a vibrant full-screen streak 
 
 **Duolingo 50 Day Streak Goal Checkpoint Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1514-duolingo-50-day-streak-goal-checkpoint-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/1514/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1514/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -177,7 +177,7 @@ During the onboarding intro, a minimal line-art illustration of a hand holding a
 
 **Duolingo 50 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.7 s
 
-[Design guide](../guides/shots/1512/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1512/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -272,7 +272,7 @@ When transitioning out of the single journal entry view, the open 3D book card s
 
 **Timepage Pinch to Resize Calendar Interaction**　 ·　 [Play video](../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/1507/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/shots/1507/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md) · [Full flow on Refcat: Calendar overview](https://refcat.app/en/library/apps/timepage-1l6p9o/flows/calendar-overview-1w26sk)
 
 
 ```text
@@ -291,7 +291,7 @@ In Timepage, a two-finger pinch gesture on the main view dynamically adjusts the
 
 **Timepage Intro Bonobo App Icons Morph Animation**　 ·　 [Play video](../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.9 s
 
-[Design guide](../guides/shots/1506/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/shots/1506/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md) · [Full flow on Refcat: Changing app icon](https://refcat.app/en/library/apps/timepage-1l6p9o/flows/changing-app-icon-ngb423)
 
 
 ```text
@@ -329,7 +329,7 @@ In this onboarding step for Foodllama, users adjust their weekly weight goal usi
 
 **Waymo Pulse Animation**　 ·　 [Play video](../library/by-app/Waymo/shots/1503-waymo-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/1503/DESIGN.md) · [App design](../guides/apps/waymo-ab3d54dd/DESIGN.md)
+[Design guide](../guides/shots/1503/DESIGN.md) · [App design](../guides/apps/waymo-ab3d54dd/DESIGN.md) · [Waymo flows on Refcat](https://refcat.app/en/library/apps/waymo-1egce4)
 
 
 ```text
@@ -348,7 +348,7 @@ This idle animation features a 3D Waymo vehicle positioned on a dark, hexagonal 
 
 **CRED Travel 3D Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/1502/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1502/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Travel](https://refcat.app/en/library/apps/cred-14f7c5/flows/travel-4yxefv)
 
 
 ```text
@@ -386,7 +386,7 @@ The animation begins with a driver mascot on a map background. A speech bubble a
 
 **AllTrails Achievements Badges Swipe Interaction**　 ·　 [Play video](../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1500/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
+[Design guide](../guides/shots/1500/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md) · [AllTrails flows on Refcat](https://refcat.app/en/library/apps/alltrails-veknma)
 
 
 ```text
@@ -424,7 +424,7 @@ The interaction starts with a loading state where a 3D metro train illustration 
 
 **Google Todo Check Interaction**　 ·　 [Play video](../library/by-app/Google/shots/1496-google-todo-check-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.1 s
 
-[Design guide](../guides/shots/1496/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/shots/1496/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md) · [Google flows on Refcat](https://refcat.app/en/library/apps/google-s6vfpw)
 
 
 ```text
@@ -443,7 +443,7 @@ This interaction demonstrates a setup flow within the Google app. It features a 
 
 **Google Add Widget Animation**　 ·　 [Play video](../library/by-app/Google/shots/1494-google-add-widget-animation/video.mp4)　 ·　 2000 × 2000　 ·　 35.1 s
 
-[Design guide](../guides/shots/1494/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/shots/1494/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md) · [Google flows on Refcat](https://refcat.app/en/library/apps/google-s6vfpw)
 
 
 ```text
@@ -462,7 +462,7 @@ This onboarding animation guides users through two methods of adding a Google wi
 
 **Wise Numbers Scale Up Down Interaction**　 ·　 [Play video](../library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.7 s
 
-[Design guide](../guides/shots/1493/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/shots/1493/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md) · [Wise flows on Refcat](https://refcat.app/en/library/apps/wise-tqoflc)
 
 
 ```text

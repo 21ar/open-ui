@@ -158,7 +158,7 @@ Upon winning a match, the screen transitions to a dark backdrop where a stylized
 
 **Placify Intro Sequence**　 ·　 [Play video](../library/by-app/Placify/shots/1063-placify-intro-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 30.8 s
 
-[Design guide](../guides/shots/1063/DESIGN.md) · [App design](../guides/apps/placify-27ebefe2/DESIGN.md)
+[Design guide](../guides/shots/1063/DESIGN.md) · [App design](../guides/apps/placify-27ebefe2/DESIGN.md) · [Placify flows on Refcat](https://refcat.app/en/library/apps/placify-1bxlxi)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction showcases a gamified reward screen where users can repeatedly t
 
 **Tinder Splash**　 ·　 [Play video](../library/by-app/Tinder/shots/1053-tinder-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/1053/DESIGN.md) · [App design](../guides/apps/tinder-2998223d/DESIGN.md)
+[Design guide](../guides/shots/1053/DESIGN.md) · [App design](../guides/apps/tinder-2998223d/DESIGN.md) · [Tinder flows on Refcat](https://refcat.app/en/library/apps/tinder-15fwbs)
 
 
 ```text
@@ -234,7 +234,7 @@ Upon launching the app, a centered Tinder flame logo is displayed on a white bac
 
 **Airbnb Gift Cards Intro Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1054-airbnb-gift-cards-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/1054/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1054/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Buy a gift card](https://refcat.app/en/library/apps/airbnb-9etocx/flows/buy-a-gift-card-ev0oje)
 
 
 ```text
@@ -272,7 +272,7 @@ This loading animation for Apple&#x27;s Find My app features a bottom sheet with
 
 **WhatsApp Communities Intro Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/1056-whatsapp-communities-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/1056/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/shots/1056/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md) · [Full flow on Refcat: Communities](https://refcat.app/en/library/apps/whatsapp-gxzau/flows/communities-1padqu)
 
 
 ```text
@@ -329,7 +329,7 @@ This interaction shows the setup flow for an AirTag in Apple&#x27;s Find My app.
 
 **WhatsApp Privacy Sheet Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/1059-whatsapp-privacy-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/1059/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/shots/1059/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md) · [Full flow on Refcat: Privacy settings](https://refcat.app/en/library/apps/whatsapp-gxzau/flows/privacy-settings-1c74oo)
 
 
 ```text
@@ -348,7 +348,7 @@ Upon opening the Privacy Checkup sheet, the illustration at the top comes to lif
 
 **Flipboard Splash Loading Feed Animation**　 ·　 [Play video](../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.2 s
 
-[Design guide](../guides/shots/1044/DESIGN.md) · [App design](../guides/apps/flipboard-3b713b2b/DESIGN.md)
+[Design guide](../guides/shots/1044/DESIGN.md) · [App design](../guides/apps/flipboard-3b713b2b/DESIGN.md) · [Flipboard flows on Refcat](https://refcat.app/en/library/apps/flipboard-1k0nev)
 
 
 ```text
@@ -367,7 +367,7 @@ The loading screen begins with a dark background and a static message. In the bo
 
 **Flipboard Page Flip Interaction**　 ·　 [Play video](../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1060/DESIGN.md) · [App design](../guides/apps/flipboard-3b713b2b/DESIGN.md)
+[Design guide](../guides/shots/1060/DESIGN.md) · [App design](../guides/apps/flipboard-3b713b2b/DESIGN.md) · [Flipboard flows on Refcat](https://refcat.app/en/library/apps/flipboard-1k0nev)
 
 
 ```text
@@ -386,7 +386,7 @@ The interaction demonstrates Flipboard&#x27;s signature 3D page-flip transition.
 
 **Coinbase Wallet Intro Spash**　 ·　 [Play video](../library/by-app/Coinbase%20Wallet/shots/1064-coinbase-wallet-intro-spash/video.mp4)　 ·　 2000 × 2000　 ·　 21.0 s
 
-[Design guide](../guides/shots/1064/DESIGN.md) · [App design](../guides/apps/coinbase-wallet-d7b9b0e3/DESIGN.md)
+[Design guide](../guides/shots/1064/DESIGN.md) · [App design](../guides/apps/coinbase-wallet-d7b9b0e3/DESIGN.md) · [Coinbase Wallet flows on Refcat](https://refcat.app/en/library/apps/coinbase-wallet-sp9te1)
 
 
 ```text
@@ -405,7 +405,7 @@ The onboarding flow begins with a dramatic vertical gradient drop that reveals t
 
 **Wise Pull to Refresh Pattern Animation**　 ·　 [Play video](../library/by-app/Wise/shots/1065-wise-pull-to-refresh-pattern-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1065/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/shots/1065/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md) · [Wise flows on Refcat](https://refcat.app/en/library/apps/wise-tqoflc)
 
 
 ```text
@@ -443,7 +443,7 @@ Swiping horizontally on the main card area transitions between monthly expense r
 
 **Ultrahuman Movement Score Pulse Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1092-ultrahuman-movement-score-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1092/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1092/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -462,7 +462,7 @@ The movement score card updates from 91 to 100. The old score increments while a
 
 **CRED Checking Details Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1067-cred-checking-details-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.2 s
 
-[Design guide](../guides/shots/1067/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1067/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text

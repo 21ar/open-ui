@@ -63,7 +63,7 @@ In Google Chrome&#x27;s tab switcher, users can drag any regular tab card down t
 
 **MD Vinyl Intro**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/0842-md-vinyl-intro/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0842/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/shots/0842/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md) · [MD Vinyl flows on Refcat](https://refcat.app/en/library/apps/md-vinyl-1qx308)
 
 
 ```text
@@ -82,7 +82,7 @@ An onboarding screen for MD Vinyl features a realistic vinyl record that spins c
 
 **MD Vinyl Widgets Carousel Animation**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/0843/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/shots/0843/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md) · [Full flow on Refcat: Widgets](https://refcat.app/en/library/apps/md-vinyl-1qx308/flows/widgets-rp0urm)
 
 
 ```text
@@ -101,7 +101,7 @@ This onboarding screen features a continuous, auto-scrolling showcase of various
 
 **MD Vinyl Player Play Pause Interaction**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0844/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/shots/0844/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md) · [Full flow on Refcat: Now playing](https://refcat.app/en/library/apps/md-vinyl-1qx308/flows/now-playing-y1jhca)
 
 
 ```text
@@ -120,7 +120,7 @@ When the user triggers play, the tonearm smoothly rotates from its resting posit
 
 **MD Vinyl Player Next Song Interaction**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/0845-md-vinyl-player-next-song-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0845/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/shots/0845/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md) · [Full flow on Refcat: Playing next song](https://refcat.app/en/library/apps/md-vinyl-1qx308/flows/playing-next-song-4wqmix)
 
 
 ```text
@@ -162,7 +162,7 @@ Engagement
 
 **Revolut Welcome 3D Phone Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0847/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/0847/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -181,7 +181,7 @@ On the Revolut &lt;18 welcome screen, a vibrant stack of 3D phone models in cont
 
 **Revolut Welcome Money Protected Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0848/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/0848/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -200,7 +200,7 @@ On the Revolut welcome screen, a central 3D isometric illustration plays a conti
 
 **Revolut Welcome 3D Company Coins Flip Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0849/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/0849/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -219,7 +219,7 @@ On the Revolut welcome screen, a vertical stack of three 3D coins representing v
 
 **Revolut Welcome Plane Globe Orbit Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0850/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/0850/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -238,7 +238,7 @@ This onboarding screen features an auto-playing 3D idle animation. A stylized bl
 
 **Revolut Welcome Grow Savings Plant Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0851/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/0851/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -257,7 +257,7 @@ On the welcome screen of the Revolut app, a central 3D illustration inside a gla
 
 **Revolut Welcome Card Zoom In Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0853/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/0853/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -276,7 +276,7 @@ Upon launching the onboarding screen, a giant yellow debit card zooms out from a
 
 **Bump Scratch Map Into Animation Sequence**　 ·　 [Play video](../library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 12.1 s
 
-[Design guide](../guides/shots/0854/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/shots/0854/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md) · [Full flow on Refcat: Scratch map](https://refcat.app/en/library/apps/bump-p3cuhw/flows/scratch-map-zafukb)
 
 
 ```text

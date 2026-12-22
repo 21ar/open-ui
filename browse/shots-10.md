@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Wabi App Detail Top Sheet Swipe Down Morph Interaction**　 ·　 [Play video](../library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.7 s
 
-[Design guide](../guides/shots/1709/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/1709/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Full flow on Refcat: App detail](https://refcat.app/en/library/apps/wabi-rgafye/flows/app-detail-1h2h96)
 
 
 ```text
@@ -63,7 +63,7 @@ This animated video intro for Combyne showcases the core app experience through 
 
 **Brilliant Koji Mascot Gained New Streak Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.3 s
 
-[Design guide](../guides/shots/1698/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/1698/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Full flow on Refcat: Setting a streak goal](https://refcat.app/en/library/apps/brilliant-1apmv7/flows/setting-a-streak-goal-1q7rhs)
 
 
 ```text
@@ -101,7 +101,7 @@ When switching between the &#x27;7 Days&#x27; and &#x27;4 Weeks&#x27; tabs, the 
 
 **TikTok Streak Pet Animation**　 ·　 [Play video](../library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.9 s
 
-[Design guide](../guides/shots/1662/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md)
+[Design guide](../guides/shots/1662/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md) · [TikTok flows on Refcat](https://refcat.app/en/library/apps/tiktok-1q35tl)
 
 
 ```text
@@ -120,7 +120,7 @@ Within a bottom-sheet interface inviting users to hatch a Streak Pet, a playful 
 
 **Fuse Delete Wallet Sheet Checkbox Interaction**　 ·　 [Play video](../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1634/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md)
+[Design guide](../guides/shots/1634/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md) · [Full flow on Refcat: Deleting a wallet](https://refcat.app/en/library/apps/fuse-tidgjn/flows/deleting-a-wallet-1kbbaa)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction showcases a secure wallet deletion flow within a bottom sheet. 
 
 **Airbnb Media Morph Preview Scale Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/1631/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1631/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -158,7 +158,7 @@ When a user taps an image in the photo gallery grid, the image seamlessly scales
 
 **Slack Channel Options Morph Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1618/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/shots/1618/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Full flow on Refcat: Channel](https://refcat.app/en/library/apps/slack-1fdrcj/flows/channel-13i0ba)
 
 
 ```text
@@ -215,7 +215,7 @@ In this interactive map interface, holding down the yellow walking button rapidl
 
 **Lumy Time Slider Interaction**　 ·　 [Play video](../library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.9 s
 
-[Design guide](../guides/shots/1595/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md)
+[Design guide](../guides/shots/1595/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md) · [Lumy flows on Refcat](https://refcat.app/en/library/apps/lumy-e387fh)
 
 
 ```text
@@ -253,7 +253,7 @@ Upon tapping a calendar event, the interface transitions seamlessly to the detai
 
 **Perplexity Voice Mode Chat Stroke Animation**　 ·　 [Play video](../library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/1565/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/1565/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Full flow on Refcat: Asking Perplexity (voice assistant)](https://refcat.app/en/library/apps/perplexity-uo5fap/flows/asking-perplexity-voice-assistant-4xroy4)
 
 
 ```text
@@ -272,7 +272,7 @@ When voice mode is active, the chat input field&#x27;s border transforms into a 
 
 **Perplexity Model Selection Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.6 s
 
-[Design guide](../guides/shots/1564/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/1564/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Full flow on Refcat: Changing searching model](https://refcat.app/en/library/apps/perplexity-uo5fap/flows/changing-searching-model-1lny84)
 
 
 ```text
@@ -291,7 +291,7 @@ The interaction starts with a tap on the mode icon in the search bar, which slid
 
 **Opal Streak Fire Focus Hourglass Icon Animation**　 ·　 [Play video](../library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/1552/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/1552/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text
@@ -310,7 +310,7 @@ The dashboard showcases gamified metrics where the Day Streak fire icon and Focu
 
 **Retro Share Profile Interaction**　 ·　 [Play video](../library/by-app/Retro/shots/1545-retro-share-profile-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1545/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/1545/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -329,7 +329,7 @@ When the user taps the Share Profile button, the button area morphs into a high-
 
 **Mozi Onboarding Carousel Tabs Pulse Interaction**　 ·　 [Play video](../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/1539/DESIGN.md) · [App design](../guides/apps/mozi-2b7daa33/DESIGN.md)
+[Design guide](../guides/shots/1539/DESIGN.md) · [App design](../guides/apps/mozi-2b7daa33/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/mozi-1mc2tj/flows/onboarding-1dlyy7)
 
 
 ```text
@@ -428,7 +428,7 @@ This interaction demonstrates a clean onboarding flow for system permissions. Wh
 
 **CRED Feature Highlight Blurb Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1479/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1479/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text

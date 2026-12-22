@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Airbnb Rare Find Pop Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0904/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0904/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -48,7 +48,7 @@ Trust, Engagement, Focus
 
 **ChatGPT Choose Santa Voice Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4)　 ·　 2000 × 2000　 ·　 13.6 s
 
-[Design guide](../guides/shots/0905/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/0905/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [Full flow on Refcat: Choosing a voice](https://refcat.app/en/library/apps/chatgpt-150fkl/flows/choosing-a-voice-1ymatc)
 
 
 ```text
@@ -67,7 +67,7 @@ When selecting a voice in ChatGPT, a set of four circular dots morphs into dynam
 
 **Riveo Move Handles to Edit Tooltip**　 ·　 [Play video](../library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 9.6 s
 
-[Design guide](../guides/shots/0907/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/shots/0907/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md) · [Riveo flows on Refcat](https://refcat.app/en/library/apps/riveo-tyfkq8)
 
 
 ```text
@@ -105,7 +105,7 @@ The interaction begins with a bottom sheet modal appearing on screen to search f
 
 **Riveo Video Style Delete Interaction**　 ·　 [Play video](../library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0911/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/shots/0911/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md) · [Riveo flows on Refcat](https://refcat.app/en/library/apps/riveo-tyfkq8)
 
 
 ```text
@@ -124,7 +124,7 @@ In the Riveo video editor, deleting an effect track is initiated by dragging the
 
 **Blinkit Secret Santa Child Picker Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.4 s
 
-[Design guide](../guides/shots/0914/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/0914/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -143,7 +143,7 @@ The interaction begins with a rapid, slot-machine-style sequence cycling through
 
 **Threads Snow Gyroscope Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/video.mp4)　 ·　 1500 × 1500　 ·　 16.9 s
 
-[Design guide](../guides/shots/0931/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/0931/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -162,7 +162,7 @@ This seasonal easter egg in the Threads app introduces falling snowflake particl
 
 **Apple Messages Send With Effect Bubble Slider Interaction**　 ·　 [Play video](../library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0916/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0916/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an animated message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-animated-message-enpa3r)
 
 
 ```text
@@ -181,7 +181,7 @@ This interaction allows users to select a bubble effect (Invisible Ink, Gentle, 
 
 **Apple Messages Send With Balloons Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0917/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0917/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an animated message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-animated-message-enpa3r)
 
 
 ```text
@@ -200,7 +200,7 @@ When previewing or sending a message with the Balloons effect in Apple Messages,
 
 **Apple Messages Send With Confetti Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0919/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0919/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an animated message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-animated-message-enpa3r)
 
 
 ```text
@@ -219,7 +219,7 @@ When previewing the Confetti screen effect, a vibrant burst of multi-colored con
 
 **Apple Messages Send With Celebration Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0921-apple-messages-send-with-celebration-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0921/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0921/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an animated message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-animated-message-enpa3r)
 
 
 ```text
@@ -238,7 +238,7 @@ This interaction showcases the &#x27;Send with Celebration&#x27; screen effect i
 
 **Apple Messages Send With Lasers Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0922-apple-messages-send-with-lasers-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0922/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0922/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an animated message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-animated-message-enpa3r)
 
 
 ```text
@@ -257,7 +257,7 @@ This full-screen effect in Apple Messages triggers a dynamic light show of laser
 
 **Apple Messages Send With Spotlight Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0923/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0923/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an animated message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-animated-message-enpa3r)
 
 
 ```text
@@ -276,7 +276,7 @@ This interaction demonstrates the &#x27;Send with Spotlight&#x27; screen effect 
 
 **Apple Messages Send With Echo Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0924/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0924/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an animated message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-animated-message-enpa3r)
 
 
 ```text
@@ -295,7 +295,7 @@ When previewing the &#x27;Echo&#x27; screen effect in Apple Messages, the centra
 
 **Apple Apps Wiggle Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0926/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0926/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -314,7 +314,7 @@ The iconic iOS home screen edit mode animation where app icons wiggle continuous
 
 **Apple Widget Sheet Swipes**　 ·　 [Play video](../library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0927/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0927/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -333,7 +333,7 @@ A horizontal swipe gesture navigates through different widget options within the
 
 **Apple Weather Widget Forecast Location Flip Interaction**　 ·　 [Play video](../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0928/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md)
+[Design guide](../guides/shots/0928/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md) · [Full flow on Refcat: Location](https://refcat.app/en/library/apps/weather-1sggd3/flows/location-194qqc)
 
 
 ```text
@@ -352,7 +352,7 @@ When the user taps the Weather widget in edit mode, the widget performs a smooth
 
 **Arc Search App Icon Dock Picker**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0929-arc-search-app-icon-dock-picker/video.mp4)　 ·　 2000 × 2000　 ·　 8.5 s
 
-[Design guide](../guides/shots/0929/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0929/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Full flow on Refcat: Changing app icon](https://refcat.app/en/library/apps/arc-search-1enriz/flows/changing-app-icon-gkfs1o)
 
 
 ```text
@@ -371,7 +371,7 @@ This interaction showcases a custom app icon picker designed as a classic skeuom
 
 **Arc Search Add Widget Animation**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0930-arc-search-add-widget-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/0930/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0930/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Full flow on Refcat: Adding widget to home screen](https://refcat.app/en/library/apps/arc-search-1enriz/flows/adding-widget-to-home-screen-1syta7)
 
 
 ```text
@@ -390,7 +390,7 @@ This onboarding sequence guides users through adding a widget on iOS. It starts 
 
 **Duolingo Longest Ever Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0940-duolingo-longest-ever-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0940/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0940/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -409,7 +409,7 @@ The interaction begins with a dormant golden egg resting above a dimmed &#x27;18
 
 **Duolingo Friend Streaks Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0932/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0932/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Friend streaks](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/friend-streaks-1fmerk)
 
 
 ```text
@@ -466,7 +466,7 @@ This onboarding animation in the iOS Tips app introduces Apple Intelligence. It 
 
 **Swiggy How India Swiggy&#x27;d Splash**　 ·　 [Play video](../library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/0935/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0935/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text

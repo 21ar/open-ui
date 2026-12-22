@@ -44,7 +44,7 @@ This screen demonstrates a serene transition at the end of a breathing session. 
 
 **Tiimo Welcome Features Animation Across Devices**　 ·　 [Play video](../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4)　 ·　 2000 × 2000　 ·　 13.8 s
 
-[Design guide](../guides/shots/0870/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/shots/0870/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md) · [Tiimo flows on Refcat](https://refcat.app/en/library/apps/tiimo-434zup)
 
 
 ```text
@@ -63,7 +63,7 @@ The onboarding screen displays a static bottom area with call-to-action buttons 
 
 **Tiimo Circular Swipe to Finish Focus Timer**　 ·　 [Play video](../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0871/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/shots/0871/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md) · [Full flow on Refcat: Starting a focus session](https://refcat.app/en/library/apps/tiimo-434zup/flows/starting-a-focus-session-1g9gc9)
 
 
 ```text
@@ -82,7 +82,7 @@ The user drags a checkmark handle clockwise along a circular progress ring to ma
 
 **Bump Contacts Permission Switch Interaction**　 ·　 [Play video](../library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0872/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/shots/0872/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md) · [Bump flows on Refcat](https://refcat.app/en/library/apps/bump-p3cuhw)
 
 
 ```text
@@ -101,7 +101,7 @@ This interaction reimagines the standard, dry system permission toggle into a de
 
 **Duolingo Duo Get Ready Transform**　 ·　 [Play video](../library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0874/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0874/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -120,7 +120,7 @@ During an onboarding sequence, the screen transitions to focus on the Duolingo m
 
 **Duolingo Perfect Lesson Slow Clap**　 ·　 [Play video](../library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0875/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0875/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-1pkvnp)
 
 
 ```text
@@ -139,7 +139,7 @@ Upon completing a perfect lesson, the screen triggers a highly dynamic reward se
 
 **Duolingo Lily Video Call Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0892/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0892/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a video call lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-video-call-lesson-vvu1az)
 
 
 ```text
@@ -158,7 +158,7 @@ The interaction starts with an incoming call screen featuring an idle-animating 
 
 **Duolingo League Leaderboard Move Up Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0877/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0877/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Leaderboard](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/leaderboard-1hkay4)
 
 
 ```text
@@ -177,7 +177,7 @@ Upon loading the league screen, the user&#x27;s row (&#x27;Tiny&#x27;) is highli
 
 **Duolingo Max Reminder Bell Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0878/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0878/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -196,7 +196,7 @@ On the trial reminder screen, a vampire-themed Duolingo mascot floats gently up 
 
 **Apple Playground Generation Scale Transform**　 ·　 [Play video](../library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0879/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0879/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -215,7 +215,7 @@ A spring-based transition in Apple&#x27;s Image Playground where tapping a float
 
 **Duolingo Hearts Vacuum Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0880/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0880/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Hearts](https://refcat.app/en/library/apps/duolingo-1t3oox/flows/hearts-1y202l)
 
 
 ```text
@@ -234,7 +234,7 @@ Upon selecting the correct answer, a heart icon is generated near the &#x27;New 
 
 **Duolingo Duo Superhero Hover Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/0881/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0881/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -329,7 +329,7 @@ This success state animation begins with a central green badge where a checkmark
 
 **Duolingo 5 in a Row Thunder Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0893/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0893/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -348,7 +348,7 @@ Upon selecting the correct answer, a &#x27;5 IN A ROW&#x27; streak badge pops in
 
 **Duolingo Check Steps Bounce Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/0900/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0900/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -367,7 +367,7 @@ The interaction begins with the Duolingo mascot jumping across a series of circu
 
 **Unsplash Submit Confetti**　 ·　 [Play video](../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4)　 ·　 2000 × 2000　 ·　 12.1 s
 
-[Design guide](../guides/shots/0894/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
+[Design guide](../guides/shots/0894/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md) · [Unsplash flows on Refcat](https://refcat.app/en/library/apps/unsplash-egouzy)
 
 
 ```text
@@ -386,7 +386,7 @@ Upon successfully submitting a photo, a success modal appears accompanied by col
 
 **Instagram Story Menu Expand Collapse Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0895/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0895/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Creating a story](https://refcat.app/en/library/apps/instagram-ze848y/flows/creating-a-story-w9a68b)
 
 
 ```text
@@ -405,7 +405,7 @@ The interaction shows the Instagram Story camera sidebar menu collapsing from an
 
 **Instagram Story Question Slider Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/0896/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0896/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Creating a story](https://refcat.app/en/library/apps/instagram-ze848y/flows/creating-a-story-w9a68b)
 
 
 ```text
@@ -424,7 +424,7 @@ This interaction features a question slider sticker. When the user drags or taps
 
 **Instagram Story Grid Menu Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0897/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0897/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Creating a story](https://refcat.app/en/library/apps/instagram-ze848y/flows/creating-a-story-w9a68b)
 
 
 ```text
@@ -443,7 +443,7 @@ Tapping the grid icon in the camera sidebar expands a secondary menu showing six
 
 **Blinkit Secret Santa Intro Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0901/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/0901/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -462,7 +462,7 @@ Upon launching the Secret Santa feature, a playful intro sequence unfolds. A San
 
 **Reddit Recap Banana Loader Animation**　 ·　 [Play video](../library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/0903/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/shots/0903/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md) · [Reddit flows on Refcat](https://refcat.app/en/library/apps/reddit-l6gl15)
 
 
 ```text

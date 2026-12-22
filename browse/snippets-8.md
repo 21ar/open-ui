@@ -18,7 +18,7 @@ Select an image for the video or a title for its prompt.
 
 **Subscribe Button Change Interaction**　 ·　 [Play video](../library/by-app/Queue/snippets/032-subscribe-button-change-interaction/video.mp4)　 ·　 1180 × 330　 ·　 5.8 s
 
-[Design guide](../guides/snippets/032/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/snippets/032/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Subscribing a podcast](https://refcat.app/en/library/apps/queue-1vco9d/flows/subscribing-a-podcast-105z3d)
 
 [View Swift source](../library/by-app/Queue/snippets/032-subscribe-button-change-interaction/source.swift)
 

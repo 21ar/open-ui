@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Blinkit Tab Icon Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0495/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/0495/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -44,7 +44,7 @@ A set of delightful micro-interactions for a bottom navigation bar. When a tab i
 
 **Instagram Heart Like Animation**　 ·　 [Play video](../library/by-app/Instagram/shots/0499-instagram-heart-like-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0499/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0499/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Liking a post](https://refcat.app/en/library/apps/instagram-ze848y/flows/liking-a-post-i11oey)
 
 
 ```text
@@ -120,7 +120,7 @@ In the &#x27;Recurring&#x27; tab empty state, an arch of 3D coins serves as an e
 
 **Sunlit Watch Dial Scroll**　 ·　 [Play video](../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4)　 ·　 948 × 960　 ·　 7.0 s
 
-[Design guide](../guides/shots/0502/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
+[Design guide](../guides/shots/0502/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md) · [Full flow on Refcat: Watch faces](https://refcat.app/en/library/apps/sunlitt-15fj43/flows/watch-faces-tgcesq)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction showcases a watchOS interface where scrolling or scrubbing thro
 
 **Linear Splash Gyroscope**　 ·　 [Play video](../library/by-app/Linear/shots/0511-linear-splash-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 11.0 s
 
-[Design guide](../guides/shots/0511/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
+[Design guide](../guides/shots/0511/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md) · [Linear flows on Refcat](https://refcat.app/en/library/apps/linear-1clze7)
 
 
 ```text
@@ -158,7 +158,7 @@ On the welcome screen of the Linear app, the central 3D-like metallic logo respo
 
 **Speechify Add Document Sheet**　 ·　 [Play video](../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0503/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md)
+[Design guide](../guides/shots/0503/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md) · [Full flow on Refcat: Adding a document](https://refcat.app/en/library/apps/speechify-pmvly6/flows/adding-a-document-5d20yb)
 
 
 ```text
@@ -177,7 +177,7 @@ The interaction showcases a bottom sheet containing document creation and import
 
 **Breathwrk Loading Animation**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/0506/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/shots/0506/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md) · [Breathwrk flows on Refcat](https://refcat.app/en/library/apps/breathwrk-g7n1x)
 
 
 ```text
@@ -196,7 +196,7 @@ This loading screen features an organic, fluid animation of four vertical green 
 
 **Breathwrk Onboarding Commit Interaction**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0507-breathwrk-onboarding-commit-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0507/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/shots/0507/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/breathwrk-g7n1x/flows/onboarding-m1otek)
 
 
 ```text
@@ -215,7 +215,7 @@ In the Breathwrk onboarding flow, selecting a preferred time of day smoothly tra
 
 **Speechify Speed Slider**　 ·　 [Play video](../library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4)　 ·　 2000 × 2000　 ·　 23.3 s
 
-[Design guide](../guides/shots/0508/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md)
+[Design guide](../guides/shots/0508/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md) · [Speechify flows on Refcat](https://refcat.app/en/library/apps/speechify-pmvly6)
 
 
 ```text
@@ -272,7 +272,7 @@ A customization screen where dragging a horizontal slider dynamically updates th
 
 **Pinterest Reorder Interaction Onboarding**　 ·　 [Play video](../library/by-app/Pinterest/shots/0513-pinterest-reorder-interaction-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0513/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/shots/0513/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md) · [Full flow on Refcat: Reordering pins](https://refcat.app/en/library/apps/pinterest-1eakxo/flows/reordering-pins-1abd95)
 
 
 ```text
@@ -291,7 +291,7 @@ This onboarding flow guides users through reordering layered assets (cutouts) in
 
 **Pinterest Background Color Picker**　 ·　 [Play video](../library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 17.1 s
 
-[Design guide](../guides/shots/0514/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/shots/0514/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md) · [Pinterest flows on Refcat](https://refcat.app/en/library/apps/pinterest-1eakxo)
 
 
 ```text
@@ -310,7 +310,7 @@ This onboarding interaction guides users through changing their background color
 
 **Pinterest Onboarding Tooltip**　 ·　 [Play video](../library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0515/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/shots/0515/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/pinterest-1eakxo/flows/onboarding-hxjjoa)
 
 
 ```text
@@ -329,7 +329,7 @@ This onboarding guide uses an animated hand illustration to demonstrate a long-p
 
 **[untitled] Disk Picker Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0518-untitled-disk-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0518/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0518/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 
 ```text
@@ -348,7 +348,7 @@ In this onboarding flow, the user is prompted to choose a disc. Tapping one of t
 
 **[untitled] Hold Drag Add to Folder Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0519-untitled-hold-drag-add-to-folder-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0519/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0519/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [Full flow on Refcat: Merging into a folder](https://refcat.app/en/library/apps/untitled-d3fqkj/flows/merging-into-a-folder-1gxj73)
 
 
 ```text
@@ -367,7 +367,7 @@ This interaction showcases how a user can combine two items into a folder. Long-
 
 **[untitled] Player Disk Peak Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0520-untitled-player-disk-peak-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0520/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0520/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 
 ```text
@@ -386,7 +386,7 @@ When the user taps the play button, a circular vinyl-like disk slides out from b
 
 **[untitled] Browse Cards 3D Transform**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/0521/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0521/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 
 ```text
@@ -405,7 +405,7 @@ This interaction showcases an onboarding carousel where cards transform in 3D sp
 
 **[untitled] Cancel Recording Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0522-untitled-cancel-recording-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0522/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0522/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [Full flow on Refcat: Recording ideas](https://refcat.app/en/library/apps/untitled-d3fqkj/flows/recording-ideas-o07xqx)
 
 
 ```text
@@ -424,7 +424,7 @@ Upon tapping the Cancel button during an active voice recording, the interface t
 
 **[untitled] Mini Player Seek Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0523-untitled-mini-player-seek-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/0523/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0523/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 
 ```text
@@ -443,7 +443,7 @@ This interaction showcases a compact bottom mini-player. Tapping the play and pa
 
 **[untitled] Pull Down to Record Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0524-untitled-pull-down-to-record-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.4 s
 
-[Design guide](../guides/shots/0524/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0524/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [Full flow on Refcat: Recording ideas](https://refcat.app/en/library/apps/untitled-d3fqkj/flows/recording-ideas-o07xqx)
 
 
 ```text
@@ -462,7 +462,7 @@ This interaction showcases a highly tactile pull-to-record gesture. From the emp
 
 **[untitled] Mini Player to Popup Morph**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0525-untitled-mini-player-to-popup-morph/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0525/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0525/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 
 ```text

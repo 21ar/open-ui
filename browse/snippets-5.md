@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Code Tiles Copied Letter Pop Interaction**　 ·　 [Play video](../library/by-app/Opal/snippets/073-code-tiles-copied-letter-pop-interaction/video.mp4)　 ·　 1082 × 456　 ·　 6.0 s
 
-[Design guide](../guides/snippets/073/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/snippets/073/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 [View Swift source](../library/by-app/Opal/snippets/073-code-tiles-copied-letter-pop-interaction/source.swift)
 
@@ -193,7 +193,7 @@ A white rail bends in a gentle smile with five icons tilted to follow it, and a 
 
 **Reward Toast Drop Spring Animation**　 ·　 [Play video](../library/by-app/Numo/snippets/065-reward-toast-drop-spring-animation/video.mp4)　 ·　 1180 × 890　 ·　 8.5 s
 
-[Design guide](../guides/snippets/065/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md)
+[Design guide](../guides/snippets/065/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md) · [Numo flows on Refcat](https://refcat.app/en/library/apps/numo-1ixbyf)
 
 [View Swift source](../library/by-app/Numo/snippets/065-reward-toast-drop-spring-animation/source.swift)
 
@@ -256,7 +256,7 @@ Five tall photo cards fill a light page in two columns, with a small grid icon a
 
 **Auto Submit Button Progress Interaction**　 ·　 [Play video](../library/by-app/Swiggy/snippets/062-auto-submit-button-progress-interaction/video.mp4)　 ·　 1180 × 454　 ·　 7.4 s
 
-[Design guide](../guides/snippets/062/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/snippets/062/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 [View Swift source](../library/by-app/Swiggy/snippets/062-auto-submit-button-progress-interaction/source.swift)
 
@@ -319,7 +319,7 @@ A row of white cards sits under a thin timeline with a month and an icon at each
 
 **Theme Picker Circle Reveal Interaction**　 ·　 [Play video](../library/by-app/Blinkit/snippets/059-theme-picker-circle-reveal-interaction/video.mp4)　 ·　 1180 × 2284　 ·　 5.0 s
 
-[Design guide](../guides/snippets/059/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/snippets/059/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 [View Swift source](../library/by-app/Blinkit/snippets/059-theme-picker-circle-reveal-interaction/source.swift)
 
@@ -340,7 +340,7 @@ A rounded card lists Light theme, Dark theme and System default, each with a sma
 
 **Add To Added Wallet Card Interaction**　 ·　 [Play video](../library/by-app/Family/snippets/058-add-to-added-wallet-card-interaction/video.mp4)　 ·　 1180 × 546　 ·　 10.1 s
 
-[Design guide](../guides/snippets/058/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/snippets/058/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Adding an existing wallet](https://refcat.app/en/library/apps/family-1wvope/flows/adding-an-existing-wallet-ybbr2o)
 
 [View Swift source](../library/by-app/Family/snippets/058-add-to-added-wallet-card-interaction/source.swift)
 
@@ -361,7 +361,7 @@ A white card shows a wallet number, a short address and a green Add button, with
 
 **Steps Orb Fill Digit Drop Animation**　 ·　 [Play video](../library/by-app/Gentler%20Streak/snippets/057-steps-orb-fill-digit-drop-animation/video.mp4)　 ·　 1176 × 1180　 ·　 2.9 s
 
-[Design guide](../guides/snippets/057/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/snippets/057/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Steps](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/steps-173xcb)
 
 [View Swift source](../library/by-app/Gentler%20Streak/snippets/057-steps-orb-fill-digit-drop-animation/source.swift)
 
@@ -382,7 +382,7 @@ A large glowing orb shows the day&#x27;s steps with a pair of small footprints a
 
 **Score Ring Fill Count Animation**　 ·　 [Play video](../library/by-app/Alma/snippets/056-score-ring-fill-count-animation/video.mp4)　 ·　 472 × 476　 ·　 1.9 s
 
-[Design guide](../guides/snippets/056/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/snippets/056/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Full flow on Refcat: Alma score](https://refcat.app/en/library/apps/alma-ypvvo/flows/alma-score-lgj6r0)
 
 [View Swift source](../library/by-app/Alma/snippets/056-score-ring-fill-count-animation/source.swift)
 
@@ -403,7 +403,7 @@ A pale empty track sits on a cream background. A soft yellow arc sweeps around i
 
 **Backup Status Pill Spin Animation**　 ·　 [Play video](../library/by-app/Google%20Photos/snippets/055-backup-status-pill-spin-animation/video.mp4)　 ·　 500 × 178　 ·　 5.0 s
 
-[Design guide](../guides/snippets/055/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/snippets/055/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md) · [Full flow on Refcat: Enabling backup](https://refcat.app/en/library/apps/google-photos-1yfrtq/flows/enabling-backup-jbug8y)
 
 [View Swift source](../library/by-app/Google%20Photos/snippets/055-backup-status-pill-spin-animation/source.swift)
 
@@ -445,7 +445,7 @@ A small red alert icon appears in a pale capsule, and both edges of the capsule 
 
 **Tactile Category Pills Press Interaction**　 ·　 [Play video](../library/by-app/Airbnb/snippets/053-tactile-category-pills-press-interaction/video.mp4)　 ·　 1180 × 198　 ·　 5.6 s
 
-[Design guide](../guides/snippets/053/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/snippets/053/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 [View Swift source](../library/by-app/Airbnb/snippets/053-tactile-category-pills-press-interaction/source.swift)
 
@@ -466,7 +466,7 @@ Four rounded pills sit in a row, each with a tiny drawn icon and a label, the fi
 
 **Step Number To Check Strike Interaction**　 ·　 [Play video](../library/by-app/Particle%20News/snippets/052-step-number-to-check-strike-interaction/video.mp4)　 ·　 1146 × 636　 ·　 4.0 s
 
-[Design guide](../guides/snippets/052/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md)
+[Design guide](../guides/snippets/052/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md) · [Particle News flows on Refcat](https://refcat.app/en/library/apps/particle-news-4hp3qv)
 
 [View Swift source](../library/by-app/Particle%20News/snippets/052-step-number-to-check-strike-interaction/source.swift)
 
@@ -487,7 +487,7 @@ Three setup steps sit in a list, the first already done with a green check and a
 
 **Plan Comparison Checks Stagger Animation**　 ·　 [Play video](../library/by-app/Duolingo/snippets/051-plan-comparison-checks-stagger-animation/video.mp4)　 ·　 1180 × 938　 ·　 7.2 s
 
-[Design guide](../guides/snippets/051/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/snippets/051/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 [View Swift source](../library/by-app/Duolingo/snippets/051-plan-comparison-checks-stagger-animation/source.swift)
 
@@ -508,7 +508,7 @@ Five feature rows fade up into a table with a Free column and a Pro column. The 
 
 **Score Light Fill Reveal Animation**　 ·　 [Play video](../library/by-app/The%20Outsiders/snippets/050-score-light-fill-reveal-animation/video.mp4)　 ·　 1180 × 1346　 ·　 3.1 s
 
-[Design guide](../guides/snippets/050/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/snippets/050/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [The Outsiders flows on Refcat](https://refcat.app/en/library/apps/the-outsiders-1pxfba)
 
 [View Swift source](../library/by-app/The%20Outsiders/snippets/050-score-light-fill-reveal-animation/source.swift)
 

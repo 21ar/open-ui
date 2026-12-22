@@ -96,7 +96,7 @@ Studio Najbrt&#x27;s brand identity for global technology firm Avenga revolves a
 
 **Mews by Koto**　 ·　 [Play video](../library/by-app/Mews/motion/011-mews-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 14.9 s
 
-[Design guide](../guides/motion/011/DESIGN.md) · [App design](../guides/apps/mews-99a29491/DESIGN.md)
+[Design guide](../guides/motion/011/DESIGN.md) · [App design](../guides/apps/mews-99a29491/DESIGN.md) · [Mews flows on Refcat](https://refcat.app/en/library/apps/mews-1uejho)
 
 
 ```text

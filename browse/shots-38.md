@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Bevel Onboarding**　 ·　 [Play video](../library/by-app/Bevel/shots/0016-bevel-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 16.8 s
 
-[Design guide](../guides/shots/0016/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/0016/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/bevel-1oygxh/flows/onboarding-x2cbi1)
 
 
 ```text
@@ -44,7 +44,7 @@ The onboarding experience guides users through key health metrics (Strain, Recov
 
 **[untitled] Folder Interaction Concept**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0017-untitled-folder-interaction-concept/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/0017/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0017/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 
 ```text
@@ -101,7 +101,7 @@ During this onboarding step, the user is prompted to &#x27;prepare for landing b
 
 **Amie Custom Time Circular Slider**　 ·　 [Play video](../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4)　 ·　 2000 × 2000　 ·　 15.6 s
 
-[Design guide](../guides/shots/0025/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0025/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Amie flows on Refcat](https://refcat.app/en/library/apps/amie-1j0kr5)
 
 
 ```text
@@ -158,7 +158,7 @@ This onboarding tutorial sequence guides users through the app&#x27;s key featur
 
 **ElevenLabs Reader Splash**　 ·　 [Play video](../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/0031/DESIGN.md) · [App design](../guides/apps/elevenreader-e0742d4c/DESIGN.md)
+[Design guide](../guides/shots/0031/DESIGN.md) · [App design](../guides/apps/elevenreader-e0742d4c/DESIGN.md) · [ElevenReader flows on Refcat](https://refcat.app/en/library/apps/elevenreader-1cod22)
 
 
 ```text
@@ -177,7 +177,7 @@ The splash screen features a central, high-fidelity 3D sphere with an iridescent
 
 **Airbnb Setup Slider**　 ·　 [Play video](../library/by-app/Airbnb/shots/0032-airbnb-setup-slider/video.mp4)　 ·　 2000 × 2000　 ·　 14.4 s
 
-[Design guide](../guides/shots/0032/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0032/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -196,7 +196,7 @@ This interaction demonstrates a highly tactile pricing calculator. When the user
 
 **Airbnb Add Guests Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0033/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0033/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Adding guests to a reservation](https://refcat.app/en/library/apps/airbnb-15bo24/flows/adding-guests-to-a-reservation-10ljpn)
 
 
 ```text
@@ -234,7 +234,7 @@ An idle mascot animation on an empty state screen indicating that the market is 
 
 **CRED Investment Slider**　 ·　 [Play video](../library/by-app/CRED/shots/0035-cred-investment-slider/video.mp4)　 ·　 1500 × 1500　 ·　 14.3 s
 
-[Design guide](../guides/shots/0035/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0035/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -253,7 +253,7 @@ This interaction showcases a premium investment slider where dragging the horizo
 
 **CRED Interest Selection**　 ·　 [Play video](../library/by-app/CRED/shots/0036-cred-interest-selection/video.mp4)　 ·　 1500 × 1500　 ·　 13.0 s
 
-[Design guide](../guides/shots/0036/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0036/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -272,7 +272,7 @@ In this investment plan selection screen, tapping on a plan card triggers a smoo
 
 **Dot Onboarding**　 ·　 [Play video](../library/by-app/Dot/shots/0038-dot-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 10.4 s
 
-[Design guide](../guides/shots/0038/DESIGN.md) · [App design](../guides/apps/dot-46856bf7/DESIGN.md)
+[Design guide](../guides/shots/0038/DESIGN.md) · [App design](../guides/apps/dot-46856bf7/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/dot-1m6v27/flows/onboarding-hbch7i)
 
 
 ```text
@@ -291,7 +291,7 @@ Upon tapping the &#x27;Start your journey&#x27; button, the light gradient onboa
 
 **Any Distance Time Goal Slider**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0041-any-distance-time-goal-slider/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0041/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/shots/0041/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md) · [Full flow on Refcat: Setting a time goal](https://refcat.app/en/library/apps/any-distance-1kvb80/flows/setting-a-time-goal-1f978n)
 
 
 ```text
@@ -310,7 +310,7 @@ This interaction showcases a highly tactile time goal selector in a fitness trac
 
 **Airbnb Icons Countdown**　 ·　 [Play video](../library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0042/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0042/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -329,7 +329,7 @@ An overlay countdown timer on an Airbnb listing card features a smooth vertical 
 
 **Artifact Splash**　 ·　 [Play video](../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0051/DESIGN.md) · [App design](../guides/apps/artifact-aa778b50/DESIGN.md)
+[Design guide](../guides/shots/0051/DESIGN.md) · [App design](../guides/apps/artifact-aa778b50/DESIGN.md) · [Artifact flows on Refcat](https://refcat.app/en/library/apps/artifact-1r1qpz)
 
 
 ```text
@@ -348,7 +348,7 @@ The pixelated asterisk logo on the Artifact onboarding screen continuously disin
 
 **ChatGPT Listening**　 ·　 [Play video](../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0052/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/0052/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 
 ```text
@@ -371,7 +371,7 @@ Perception of Intelligence, Anticipation, Trust Building
 
 **1Password Watchtower Meter**　 ·　 [Play video](../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0057/DESIGN.md) · [App design](../guides/apps/1password-08bc4be4/DESIGN.md)
+[Design guide](../guides/shots/0057/DESIGN.md) · [App design](../guides/apps/1password-08bc4be4/DESIGN.md) · [Full flow on Refcat: Watchtower](https://refcat.app/en/library/apps/1password-1gzf4j/flows/watchtower-c0zire)
 
 
 ```text
@@ -390,7 +390,7 @@ Upon loading the Watchtower screen, the security score meter animates to life. A
 
 **Atoms Splash**　 ·　 [Play video](../library/by-app/Atoms/shots/0059-atoms-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0059/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md)
+[Design guide](../guides/shots/0059/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md) · [Atoms flows on Refcat](https://refcat.app/en/library/apps/atoms-7386d8)
 
 
 ```text
@@ -409,7 +409,7 @@ The full-screen orange splash screen scales down and morphs into a circular &#x2
 
 **Airbnb Switching Splash**　 ·　 [Play video](../library/by-app/Airbnb/shots/0062-airbnb-switching-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0062/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0062/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Switching to hosting](https://refcat.app/en/library/apps/airbnb-9etocx/flows/switching-to-hosting-1keitd)
 
 
 ```text
@@ -428,7 +428,7 @@ This transition occurs when switching modes within the Airbnb app (e.g., from ho
 
 **Arc Search Fidget Spinner**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0064-arc-search-fidget-spinner/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0064/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0064/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 
 ```text
@@ -447,7 +447,7 @@ On the empty home screen of Arc Search, the central &#x27;A&#x27; logo acts as a
 
 **Arc Search Summarize Interaction**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0065/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0065/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Full flow on Refcat: Summarizing search](https://refcat.app/en/library/apps/arc-search-1enriz/flows/summarizing-search-1iv8s0)
 
 
 ```text

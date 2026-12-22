@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Family Sequence of Sheets Vary in Height Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1394-family-sequence-of-sheets-vary-in-height-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.1 s
 
-[Design guide](../guides/shots/1394/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1394/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -44,7 +44,7 @@ This interaction demonstrates a seamless transition between different stages of 
 
 **Family Add Wallet Button Text Transformations**　 ·　 [Play video](../library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/1393/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1393/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Adding an existing wallet](https://refcat.app/en/library/apps/family-1wvope/flows/adding-an-existing-wallet-ybbr2o)
 
 
 ```text
@@ -63,7 +63,7 @@ This interaction demonstrates a fluid way to handle multi-item selection during 
 
 **Family Contextual Spinner Move to Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/1391/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1391/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -82,7 +82,7 @@ The interaction starts with a tap on a transaction&#x27;s action menu, triggerin
 
 **Family Number Input Commas Shift Place Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/1390/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1390/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -101,7 +101,7 @@ This interaction showcases a highly polished currency input field. As digits are
 
 **Family Adding Tokens Collectibles to Trash Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/1388/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1388/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Trash](https://refcat.app/en/library/apps/family-1wvope/flows/trash-1c22fc)
 
 
 ```text
@@ -124,7 +124,7 @@ Speed, Accessibility
 
 **Family Browser Animated Arrow Empty State**　 ·　 [Play video](../library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1387/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1387/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: In-app browser](https://refcat.app/en/library/apps/family-1wvope/flows/in-app-browser-p587ii)
 
 
 ```text
@@ -143,7 +143,7 @@ When the user navigates to the browser tab, the empty state content is revealed 
 
 **Google Photos Wiggly Circular Progress**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/1370-google-photos-wiggly-circular-progress/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/1370/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/shots/1370/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md) · [Google Photos flows on Refcat](https://refcat.app/en/library/apps/google-photos-1yfrtq)
 
 
 ```text
@@ -200,7 +200,7 @@ This interaction demonstrates how list items are deleted and how the UI transiti
 
 **Airbnb Tab Icon Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/1280/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1280/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -219,7 +219,7 @@ The Experiences tab icon features a 3D-rendered globe that continuously spins on
 
 **Rise Splash**　 ·　 [Play video](../library/by-app/Rise/shots/0133-rise-splash/video.mp4)　 ·　 2000 × 2000　 ·　 13.8 s
 
-[Design guide](../guides/shots/0133/DESIGN.md) · [App design](../guides/apps/rise-563339f8/DESIGN.md)
+[Design guide](../guides/shots/0133/DESIGN.md) · [App design](../guides/apps/rise-563339f8/DESIGN.md) · [Rise flows on Refcat](https://refcat.app/en/library/apps/rise-mwltbr)
 
 
 ```text
@@ -238,7 +238,7 @@ The onboarding flow begins with a dark splash screen and transitions into a narr
 
 **WhatsApp Camera Sheet Illustration Morph Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/1279/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/shots/1279/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md) · [WhatsApp flows on Refcat](https://refcat.app/en/library/apps/whatsapp-gxzau)
 
 
 ```text
@@ -257,7 +257,7 @@ When the &#x27;Use camera effects&#x27; bottom sheet is presented, the header il
 
 **Airbnb New Intro Sequence**　 ·　 [Play video](../library/by-app/Airbnb/shots/1268-airbnb-new-intro-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1268/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1268/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -276,7 +276,7 @@ This onboarding sequence guides users through Airbnb&#x27;s updated tabs inside 
 
 **Airbnb Guest Favorite Icon Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1266/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1266/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -314,7 +314,7 @@ Upon tapping the &#x27;Continue&#x27; button on the welcome screen, the interfac
 
 **Airbnb Search Tab Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/1261/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1261/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Searching homes](https://refcat.app/en/library/apps/airbnb-9etocx/flows/searching-homes-sz1476)
 
 
 ```text
@@ -333,7 +333,7 @@ When tapping the search bar, it expands into a full-screen overlay with a blurre
 
 **Airbnb Yoga Class Card Carousel Morph Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/1260/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1260/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -352,7 +352,7 @@ Tapping an experience card in a list triggers a shared-element transition where 
 
 **Starbucks Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1229/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/shots/1229/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md) · [Starbucks flows on Refcat](https://refcat.app/en/library/apps/starbucks-2kwzj1)
 
 
 ```text
@@ -447,7 +447,7 @@ A price bidding slider where tapping increments snaps the thumb with springy phy
 
 **Superlist Splash Tagline Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1194/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/shots/1194/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md) · [Superlist flows on Refcat](https://refcat.app/en/library/apps/superlist-a5dbe2)
 
 
 ```text
@@ -466,7 +466,7 @@ Upon launching the app, a typing animation spells out &#x27;Lists with&#x27; gui
 
 **Superlist Onboarding AI Making Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/1192/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/shots/1192/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/superlist-a5dbe2/flows/onboarding-1mv535)
 
 
 ```text

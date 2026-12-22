@@ -82,7 +82,7 @@ The brand identity for L’Artista utilizes a vibrant red, black, and white pale
 
 **Instagram by Koto**　 ·　 [Play video](../library/by-app/Instagram/motion/121-instagram-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 8.4 s
 
-[Design guide](../guides/motion/121/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/motion/121/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text
@@ -253,7 +253,7 @@ Benifex utilizes a vibrant multi-colored ribbon motif that forms a cursive &#x27
 
 **Browserbase by Family Style**　 ·　 [Play video](../library/by-app/Browserbase/motion/114-browserbase-by-family-style/video.mp4)　 ·　 1920 × 1920　 ·　 15.0 s
 
-[Design guide](../guides/motion/114/DESIGN.md) · [App design](../guides/apps/browserbase-43f7313d/DESIGN.md)
+[Design guide](../guides/motion/114/DESIGN.md) · [App design](../guides/apps/browserbase-43f7313d/DESIGN.md) · [Browserbase flows on Refcat](https://refcat.app/en/library/apps/browserbase-1nwq3y)
 
 
 ```text

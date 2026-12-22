@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Alma Track Interaction**　 ·　 [Play video](../library/by-app/Alma/shots/1630-alma-track-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/1630/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/shots/1630/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Full flow on Refcat: Logging a food (photo tracking)](https://refcat.app/en/library/apps/alma-ypvvo/flows/logging-a-food-photo-tracking-1pwgjn)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon tapping the floating action button, the screen transitions into a search an
 
 **Linear Issue Actions Popup Interaction**　 ·　 [Play video](../library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.4 s
 
-[Design guide](../guides/shots/1627/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
+[Design guide](../guides/shots/1627/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md) · [Full flow on Refcat: Issue detail](https://refcat.app/en/library/apps/linear-1clze7/flows/issue-detail-hnh8j8)
 
 
 ```text
@@ -82,7 +82,7 @@ A subtle, looping idle animation on an onboarding screen. The line-art illustrat
 
 **Particle News Step Check Animation**　 ·　 [Play video](../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.1 s
 
-[Design guide](../guides/shots/1605/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md)
+[Design guide](../guides/shots/1605/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md) · [Particle News flows on Refcat](https://refcat.app/en/library/apps/particle-news-4hp3qv)
 
 
 ```text
@@ -120,7 +120,7 @@ Upon launching, the app displays a fast-paced sequence of diverse visual styles,
 
 **Swiggy Purchased Loader to Check Mark Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.1 s
 
-[Design guide](../guides/shots/1586/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1586/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -139,7 +139,7 @@ This transition represents a successful purchase flow. It starts with an active 
 
 **The Outsiders Sleep Goal Slider Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.5 s
 
-[Design guide](../guides/shots/1584/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1584/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [Full flow on Refcat: Updating a sleep goal](https://refcat.app/en/library/apps/the-outsiders-1pxfba/flows/updating-a-sleep-goal-smlkf7)
 
 
 ```text
@@ -291,7 +291,7 @@ A dynamic, fast-paced splash and intro montage sequence timed to an upbeat rhyth
 
 **Apple AirPods Live Translation Setup Sheet Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 24.0 s
 
-[Design guide](../guides/shots/1543/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/1543/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -329,7 +329,7 @@ On a dark notification permission onboarding screen, three outline icons represe
 
 **CRED Recurring Payments Card Swipe Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/1540/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1540/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -348,7 +348,7 @@ In the CRED recurring payments interface, candidate payment items are presented 
 
 **MD Vinyl 3D Album Picker Interaction**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 25.3 s
 
-[Design guide](../guides/shots/1538/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/shots/1538/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md) · [MD Vinyl flows on Refcat](https://refcat.app/en/library/apps/md-vinyl-1qx308)
 
 
 ```text
@@ -367,7 +367,7 @@ Users navigate a vertically stacked 3D album picker with real-time perspective d
 
 **Gentler Streak Steps Fill Pulse Animation**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/1535/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/1535/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Steps](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/steps-173xcb)
 
 
 ```text
@@ -405,7 +405,7 @@ A continuous video montage plays across the screen showcasing real-world device 
 
 **TravelPerk Splash**　 ·　 [Play video](../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/1528/DESIGN.md) · [App design](../guides/apps/travelperk-6f940e9b/DESIGN.md)
+[Design guide](../guides/shots/1528/DESIGN.md) · [App design](../guides/apps/travelperk-6f940e9b/DESIGN.md) · [TravelPerk flows on Refcat](https://refcat.app/en/library/apps/travelperk-1vvtmc)
 
 
 ```text
@@ -424,7 +424,7 @@ The interaction begins with a black cross icon centered on a vibrant lime green 
 
 **Grok Voice Speed Slider Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.6 s
 
-[Design guide](../guides/shots/1522/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1522/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Full flow on Refcat: Voice settings](https://refcat.app/en/library/apps/grok-1qgijj/flows/voice-settings-eczk2x)
 
 
 ```text
@@ -443,7 +443,7 @@ Within a voice settings bottom sheet layered over an animated 3D companion masco
 
 **Duolingo Obsidian League Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1521/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1521/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -462,7 +462,7 @@ Tapping the &#x27;Continue&#x27; button on the weekly leaderboard recap dismisse
 
 **Google Search Gemini Toggle**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0157/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/shots/0157/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md) · [Google Photos flows on Refcat](https://refcat.app/en/library/apps/google-photos-1yfrtq)
 
 
 ```text

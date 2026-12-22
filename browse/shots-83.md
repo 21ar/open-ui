@@ -44,7 +44,7 @@ Tapping the mode badge on the receipt card cycles the central illustration throu
 
 **Oura Splash Text Sweep Reveal Animation**　 ·　 [Play video](../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.9 s
 
-[Design guide](../guides/shots/1926/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
+[Design guide](../guides/shots/1926/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md) · [Oura flows on Refcat](https://refcat.app/en/library/apps/oura-bwkkzg)
 
 
 ```text
@@ -82,7 +82,7 @@ Upon timer completion, the card morphs into a success state. A blue receipt then
 
 **Aave Intro Value Prop 3D Lock Animation**　 ·　 [Play video](../library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/2105/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
+[Design guide](../guides/shots/2105/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md) · [Aave flows on Refcat](https://refcat.app/en/library/apps/aave-1qok33)
 
 
 ```text
@@ -101,7 +101,7 @@ This onboarding screen features a central 3D purple lock illustration that serve
 
 **Spotify Fragment Unlock Play Message Interaction**　 ·　 [Play video](../library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 67.9 s
 
-[Design guide](../guides/shots/1925/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1925/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Spotify flows on Refcat](https://refcat.app/en/library/apps/spotify-ab0nul)
 
 
 ```text
@@ -120,7 +120,7 @@ Upon tapping the &#x27;Unlock recording&#x27; button, a 3D pink sphere spins rap
 
 **Apple App Store App Page Header Asset Animation**　 ·　 [Play video](../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/2125/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
+[Design guide](../guides/shots/2125/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md) · [App Store flows on Refcat](https://refcat.app/en/library/apps/app-store-198gj9)
 
 
 ```text
@@ -139,7 +139,7 @@ In the App Store product page header, the custom 3D bubble typography artwork fo
 
 **X NFL Game Pull Down Text Logo Morph Interaction**　 ·　 [Play video](../library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/2088/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/2088/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text
@@ -215,7 +215,7 @@ The Spaces tab features a gentle idle animation where the central illustration b
 
 **Airbnb Photo Pop and Slide Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.0 s
 
-[Design guide](../guides/shots/1857/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1857/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Photo gallery](https://refcat.app/en/library/apps/airbnb-9etocx/flows/photo-gallery-1ogbll)
 
 
 ```text
@@ -234,7 +234,7 @@ Interacting with the photo stack triggers the top image card to scale up, rotate
 
 **Duolingo Chess Matches Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.0 s
 
-[Design guide](../guides/shots/1956/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1956/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Playing chess with a person](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/playing-chess-with-a-person-4hajjw)
 
 
 ```text
@@ -253,7 +253,7 @@ The interface features two primary selection cards for chess matches. On the lef
 
 **Aave Intro Value Prop 3D Clock Animation**　 ·　 [Play video](../library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.9 s
 
-[Design guide](../guides/shots/2106/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
+[Design guide](../guides/shots/2106/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md) · [Aave flows on Refcat](https://refcat.app/en/library/apps/aave-1qok33)
 
 
 ```text
@@ -272,7 +272,7 @@ This onboarding screen features a 3D clock illustration centered on a soft purpl
 
 **Revolut Coachmark Button Highlight Glow Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/2081/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2081/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -310,7 +310,7 @@ Upon tapping a suggested question card, the interface initiates a loading state 
 
 **Duolingo Voice Speak Button Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/2040-duolingo-voice-speak-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 24.7 s
 
-[Design guide](../guides/shots/2040/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2040/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -329,7 +329,7 @@ During a Duolingo speaking exercise, tapping the microphone activates a dynamic 
 
 **Perplexity AI Audio Player**　 ·　 [Play video](../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0071/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/0071/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Perplexity flows on Refcat](https://refcat.app/en/library/apps/perplexity-uo5fap)
 
 
 ```text
@@ -348,7 +348,7 @@ The Perplexity AI audio player features a stylized audio visualizer represented 
 
 **Netflix Clips Feature Intro Animation**　 ·　 [Play video](../library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1937/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/shots/1937/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md) · [Netflix flows on Refcat](https://refcat.app/en/library/apps/netflix-11cucm)
 
 
 ```text
@@ -405,7 +405,7 @@ This onboarding screen introduces the app&#x27;s core value proposition using a 
 
 **Netflix New and Hot List View**　 ·　 [Play video](../library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0109/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/shots/0109/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md) · [Full flow on Refcat: New &amp; hot](https://refcat.app/en/library/apps/netflix-11cucm/flows/new-hot-g3szjy)
 
 
 ```text
@@ -424,7 +424,7 @@ When a user taps a tab in the horizontal &#x27;New &amp; Hot&#x27; navigation ba
 
 **X Campaign Hashtag Based Grok Bot Like Button Interaction**　 ·　 [Play video](../library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.4 s
 
-[Design guide](../guides/shots/2110/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/2110/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text

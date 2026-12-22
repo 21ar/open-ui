@@ -177,7 +177,7 @@ On app launch, an illustrated driver mascot appears above the search card. A bla
 
 **Family Scrubbing Graph Arrow Direction Up Down Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1376/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1376/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -196,7 +196,7 @@ When the user presses and scrubs across the line chart, a vertical guide line an
 
 **Family Token List Item Morph to Send Screen Transition**　 ·　 [Play video](../library/by-app/Family/shots/1383-family-token-list-item-morph-to-send-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1383/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1383/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Sending tokens](https://refcat.app/en/library/apps/family-1wvope/flows/sending-tokens-1mrd2j)
 
 
 ```text
@@ -215,7 +215,7 @@ When a user taps a token from the list, the selected item morphs into a compact,
 
 **Family Tokens Drag and Drop Stacking Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1386/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1386/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -234,7 +234,7 @@ The interaction begins with entering an edit state where list items gain selecti
 
 **Family Wallet Grouping Sort Animation**　 ·　 [Play video](../library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1392/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1392/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: View wallet group](https://refcat.app/en/library/apps/family-1wvope/flows/view-wallet-group-qmg9c1)
 
 
 ```text
@@ -310,7 +310,7 @@ In an onboarding or difficulty selection screen, tapping an option simultaneousl
 
 **Grok Bot Splash Mascot Expression Animation**　 ·　 [Play video](../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.6 s
 
-[Design guide](../guides/shots/2080/DESIGN.md) · [App design](../guides/apps/grok-bot-c2ced68f/DESIGN.md)
+[Design guide](../guides/shots/2080/DESIGN.md) · [App design](../guides/apps/grok-bot-c2ced68f/DESIGN.md) · [Grok Bot flows on Refcat](https://refcat.app/en/library/apps/grok-bot-1g9k1u)
 
 
 ```text
@@ -348,7 +348,7 @@ During an onboarding flow, the initial sync status card collapses into a compact
 
 **Cosmos No Internet Spot Illustration Animation**　 ·　 [Play video](../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1992/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/shots/1992/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md) · [Cosmos flows on Refcat](https://refcat.app/en/library/apps/cosmos-2mqoeg)
 
 
 ```text
@@ -386,7 +386,7 @@ Tapping the card triggers a fluid morph transition. The dark card expands to fil
 
 **Threads Ghost Posts Toggle Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/shots/1896/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/1896/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -424,7 +424,7 @@ This onboarding flow uses a highly realistic 3D page-curl transition to mimic re
 
 **Timepage Date Time Slider**　 ·　 [Play video](../library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0099/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/shots/0099/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md) · [Timepage flows on Refcat](https://refcat.app/en/library/apps/timepage-1l6p9o)
 
 
 ```text

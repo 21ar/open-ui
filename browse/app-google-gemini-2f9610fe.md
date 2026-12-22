@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/google-gemini-1rh7aq) · [Web](https://refcat.app/en/library/apps/google-gemini-lqckoe)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/google-gemini-2f9610fe/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

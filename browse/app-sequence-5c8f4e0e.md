@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/sequence-5c8f4e0e/DESIGN.md)
 
+Full flows on Refcat: [Web](https://refcat.app/en/library/apps/sequence-xahyrq)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/sequence-5c8f4e0e/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

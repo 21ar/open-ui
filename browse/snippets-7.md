@@ -88,7 +88,7 @@ A white sheet lists a transaction&#x27;s amount, date, category and note, with D
 
 **Card Fire Burn Particle Effect Interaction**　 ·　 [Play video](../library/by-app/How%20We%20Feel/snippets/021-card-fire-burn-particle-effect-interaction/video.mp4)　 ·　 1180 × 1978　 ·　 4.9 s
 
-[Design guide](../guides/snippets/021/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/snippets/021/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [Full flow on Refcat: Saving a tool (burn the negative)](https://refcat.app/en/library/apps/how-we-feel-1vb2nc/flows/saving-a-tool-burn-the-negative-o640qj)
 
 [View Swift source](../library/by-app/How%20We%20Feel/snippets/021-card-fire-burn-particle-effect-interaction/source.swift)
 
@@ -109,7 +109,7 @@ A purple card with a few lines of text sits above a round white flame button. Ta
 
 **Selection to Illustration Animation**　 ·　 [Play video](../library/by-app/Revolut/snippets/020-selection-to-illustration-animation/video.mp4)　 ·　 1180 × 1374　 ·　 5.9 s
 
-[Design guide](../guides/snippets/020/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/snippets/020/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 [View Swift source](../library/by-app/Revolut/snippets/020-selection-to-illustration-animation/source.swift)
 
@@ -130,7 +130,7 @@ A green phone sketch sits above five round buttons, numbered 1 to 5. Picking a n
 
 **Spin to Circle Animation**　 ·　 [Play video](../library/by-app/ChatGPT/snippets/019-spin-to-circle-animation/video.mp4)　 ·　 1180 × 1180　 ·　 5.5 s
 
-[Design guide](../guides/snippets/019/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/snippets/019/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 [View Swift source](../library/by-app/ChatGPT/snippets/019-spin-to-circle-animation/source.swift)
 
@@ -155,7 +155,7 @@ Perception of Intelligence, Anticipation, Trust Building
 
 **Bottom Tabs Active Tab Expansion Interaction**　 ·　 [Play video](../library/by-app/Neuecast/snippets/018-bottom-tabs-active-tab-expansion-interaction/video.mp4)　 ·　 990 × 218　 ·　 6.3 s
 
-[Design guide](../guides/snippets/018/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md)
+[Design guide](../guides/snippets/018/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md) · [Neuecast flows on Refcat](https://refcat.app/en/library/apps/neuecast-14eln6)
 
 [View Swift source](../library/by-app/Neuecast/snippets/018-bottom-tabs-active-tab-expansion-interaction/source.swift)
 
@@ -176,7 +176,7 @@ Five gray icons sit in a row, and the selected one sits in a pale capsule with i
 
 **Bottom Sheet Detail Expansion Interaction**　 ·　 [Play video](../library/by-app/Family/snippets/017-bottom-sheet-detail-expansion-interaction/video.mp4)　 ·　 1180 × 1492　 ·　 3.6 s
 
-[Design guide](../guides/snippets/017/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/snippets/017/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 [View Swift source](../library/by-app/Family/snippets/017-bottom-sheet-detail-expansion-interaction/source.swift)
 
@@ -197,7 +197,7 @@ A white Options sheet sits at the bottom of a dimmed screen with three rows: Vie
 
 **Card 3D Flip Interaction**　 ·　 [Play video](../library/by-app/How%20We%20Feel/snippets/016-card-3d-flip-interaction/video.mp4)　 ·　 1180 × 2270　 ·　 2.2 s
 
-[Design guide](../guides/snippets/016/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/snippets/016/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [How We Feel flows on Refcat](https://refcat.app/en/library/apps/how-we-feel-1vb2nc)
 
 [View Swift source](../library/by-app/How%20We%20Feel/snippets/016-card-3d-flip-interaction/source.swift)
 
@@ -260,7 +260,7 @@ A dark panel shows three tiles in a row: AI Echo, Camera and See all. Tapping Se
 
 **Mini Player Play and Scrub Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/snippets/013-mini-player-play-and-scrub-interaction/video.mp4)　 ·　 1180 × 396　 ·　 8.3 s
 
-[Design guide](../guides/snippets/013/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/snippets/013/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 [View Swift source](../library/by-app/%5Buntitled%5D/snippets/013-mini-player-play-and-scrub-interaction/source.swift)
 
@@ -302,7 +302,7 @@ A round plus button, a black mic pill and a round keyboard button sit along the 
 
 **Hide Sensitive Number Interaction**　 ·　 [Play video](../library/by-app/Family/snippets/011-hide-sensitive-number-interaction/video.mp4)　 ·　 1180 × 426　 ·　 8.5 s
 
-[Design guide](../guides/snippets/011/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/snippets/011/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 [View Swift source](../library/by-app/Family/snippets/011-hide-sensitive-number-interaction/source.swift)
 
@@ -323,7 +323,7 @@ A large balance of $588.04 sits above a small row with the dollar change and the
 
 **OTP Input Pulse Fill Success Interaction**　 ·　 [Play video](../library/by-app/Toss/snippets/010-otp-input-pulse-fill-success-interaction/video.mp4)　 ·　 1180 × 1118　 ·　 9.7 s
 
-[Design guide](../guides/snippets/010/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/snippets/010/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md) · [Toss flows on Refcat](https://refcat.app/en/library/apps/toss-1cn9n6)
 
 [View Swift source](../library/by-app/Toss/snippets/010-otp-input-pulse-fill-success-interaction/source.swift)
 
@@ -348,7 +348,7 @@ Speed, Accessibility
 
 **Continue Button to Tick Animation**　 ·　 [Play video](../library/by-app/CRED/snippets/009-continue-button-to-tick-animation/video.mp4)　 ·　 1180 × 398　 ·　 2.8 s
 
-[Design guide](../guides/snippets/009/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/snippets/009/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 [View Swift source](../library/by-app/CRED/snippets/009-continue-button-to-tick-animation/source.swift)
 
@@ -369,7 +369,7 @@ A wide white button reads Continue with a long arrow. Pressing it swaps the labe
 
 **Line Graph Morph Interaction**　 ·　 [Play video](../library/by-app/Family/snippets/008-line-graph-morph-interaction/video.mp4)　 ·　 1180 × 1426　 ·　 4.7 s
 
-[Design guide](../guides/snippets/008/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/snippets/008/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 [View Swift source](../library/by-app/Family/snippets/008-line-graph-morph-interaction/source.swift)
 
@@ -390,7 +390,7 @@ A token header shows its price and the change over the selected range. Picking 1
 
 **Hold to Commit Button Interaction**　 ·　 [Play video](../library/by-app/Opal/snippets/007-hold-to-commit-button-interaction/video.mp4)　 ·　 1180 × 482　 ·　 7.2 s
 
-[Design guide](../guides/snippets/007/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/snippets/007/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 [View Swift source](../library/by-app/Opal/snippets/007-hold-to-commit-button-interaction/source.swift)
 
@@ -432,7 +432,7 @@ A faded 45 grows to full size, then the count rolls up to 46, 47, 48, 49 and 50,
 
 **Forward Toast Icon Animation**　 ·　 [Play video](../library/by-app/Telegram/snippets/005-forward-toast-icon-animation/video.mp4)　 ·　 1180 × 602　 ·　 2.7 s
 
-[Design guide](../guides/snippets/005/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/snippets/005/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Telegram flows on Refcat](https://refcat.app/en/library/apps/telegram-ukgqev)
 
 [View Swift source](../library/by-app/Telegram/snippets/005-forward-toast-icon-animation/source.swift)
 
@@ -453,7 +453,7 @@ Below a chat message, tapping the round forward button brings up a dark toast re
 
 **Plan Switch Card Expand Interaction**　 ·　 [Play video](../library/by-app/AllTrails/snippets/004-plan-switch-card-expand-interaction/video.mp4)　 ·　 1180 × 1110　 ·　 5.0 s
 
-[Design guide](../guides/snippets/004/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
+[Design guide](../guides/snippets/004/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md) · [AllTrails flows on Refcat](https://refcat.app/en/library/apps/alltrails-veknma)
 
 [View Swift source](../library/by-app/AllTrails/snippets/004-plan-switch-card-expand-interaction/source.swift)
 
@@ -474,7 +474,7 @@ Two plan cards sit one above the other, each with its price. The selected card g
 
 **List Item Accordion Expand Interaction**　 ·　 [Play video](../library/by-app/Amie/snippets/003-list-item-accordion-expand-interaction/video.mp4)　 ·　 1180 × 1316　 ·　 8.3 s
 
-[Design guide](../guides/snippets/003/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/snippets/003/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Amie flows on Refcat](https://refcat.app/en/library/apps/amie-1j0kr5)
 
 [View Swift source](../library/by-app/Amie/snippets/003-list-item-accordion-expand-interaction/source.swift)
 
@@ -516,7 +516,7 @@ Under the date Today, 28 Aug, a pale ring draws clockwise in green while the tot
 
 **Group Stage Table Timeline Tab Interaction**　 ·　 [Play video](../library/by-app/Apple%20Sports/snippets/001-group-stage-table-timeline-tab-interaction/video.mp4)　 ·　 1180 × 302　 ·　 11.6 s
 
-[Design guide](../guides/snippets/001/DESIGN.md) · [App design](../guides/apps/apple-sports-13b2ca22/DESIGN.md)
+[Design guide](../guides/snippets/001/DESIGN.md) · [App design](../guides/apps/apple-sports-13b2ca22/DESIGN.md) · [Apple Sports flows on Refcat](https://refcat.app/en/library/apps/apple-sports-10go1m)
 
 [View Swift source](../library/by-app/Apple%20Sports/snippets/001-group-stage-table-timeline-tab-interaction/source.swift)
 

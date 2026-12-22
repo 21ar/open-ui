@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Breathwrk Onboarding**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0460-breathwrk-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 18.9 s
 
-[Design guide](../guides/shots/0460/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/shots/0460/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/breathwrk-g7n1x/flows/onboarding-m1otek)
 
 
 ```text
@@ -101,7 +101,7 @@ Upon tapping the settings button at the bottom of the screen, a bottom sheet sli
 
 **Open Enable Notifications Step**　 ·　 [Play video](../library/by-app/Open/shots/0463-open-enable-notifications-step/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0463/DESIGN.md) · [App design](../guides/apps/open-cf9b7706/DESIGN.md)
+[Design guide](../guides/shots/0463/DESIGN.md) · [App design](../guides/apps/open-cf9b7706/DESIGN.md) · [Open flows on Refcat](https://refcat.app/en/library/apps/open-554dpk)
 
 
 ```text
@@ -120,7 +120,7 @@ On the &#x27;Build your practice&#x27; onboarding screen, a wireframe iPhone ill
 
 **Open Splash**　 ·　 [Play video](../library/by-app/Open/shots/0464-open-splash/video.mp4)　 ·　 2000 × 2000　 ·　 6.9 s
 
-[Design guide](../guides/shots/0464/DESIGN.md) · [App design](../guides/apps/open-cf9b7706/DESIGN.md)
+[Design guide](../guides/shots/0464/DESIGN.md) · [App design](../guides/apps/open-cf9b7706/DESIGN.md) · [Open flows on Refcat](https://refcat.app/en/library/apps/open-554dpk)
 
 
 ```text
@@ -139,7 +139,7 @@ Upon launching, the app displays a dark screen where faint, organic blobs fluidl
 
 **Google Fit Rings Animation**　 ·　 [Play video](../library/by-app/Google%20Fit/shots/0465-google-fit-rings-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.7 s
 
-[Design guide](../guides/shots/0465/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
+[Design guide](../guides/shots/0465/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md) · [Google Fit flows on Refcat](https://refcat.app/en/library/apps/google-fit-kwirsi)
 
 
 ```text
@@ -158,7 +158,7 @@ The interaction showcases Google Fit&#x27;s activity rings. Upon activation, the
 
 **Google Fit Sleep Clock Ring Animation**　 ·　 [Play video](../library/by-app/Google%20Fit/shots/0466-google-fit-sleep-clock-ring-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0466/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
+[Design guide](../guides/shots/0466/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md) · [Full flow on Refcat: Sleep data](https://refcat.app/en/library/apps/google-fit-kwirsi/flows/sleep-data-u6tii5)
 
 
 ```text
@@ -196,7 +196,7 @@ The compass dial rotates smoothly in real-time based on the device&#x27;s physic
 
 **Nike Run Club Send a Cheer**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0477-nike-run-club-send-a-cheer/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0477/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/shots/0477/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md) · [Nike Run Club flows on Refcat](https://refcat.app/en/library/apps/nike-run-club-np1d53)
 
 
 ```text
@@ -234,7 +234,7 @@ The interaction showcases a horizontal card carousel where users swipe left to c
 
 **Blinkit Map Expand**　 ·　 [Play video](../library/by-app/Blinkit/shots/0479-blinkit-map-expand/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0479/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/0479/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -272,7 +272,7 @@ A multi-step onboarding flow explaining the app&#x27;s value. It features a play
 
 **SoundCloud Splash to Login Screen**　 ·　 [Play video](../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0482/DESIGN.md) · [App design](../guides/apps/soundcloud-8720319e/DESIGN.md)
+[Design guide](../guides/shots/0482/DESIGN.md) · [App design](../guides/apps/soundcloud-8720319e/DESIGN.md) · [SoundCloud flows on Refcat](https://refcat.app/en/library/apps/soundcloud-fnk3l4)
 
 
 ```text
@@ -291,7 +291,7 @@ Upon launching, the app displays a minimal black splash screen with a white Soun
 
 **Breathwrk Splash to Login Screen**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/video.mp4)　 ·　 2000 × 2000　 ·　 12.4 s
 
-[Design guide](../guides/shots/0483/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/shots/0483/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md) · [Breathwrk flows on Refcat](https://refcat.app/en/library/apps/breathwrk-g7n1x)
 
 
 ```text
@@ -333,7 +333,7 @@ FOMO, Trust, Focus
 
 **Ahead Quit the App Nudge**　 ·　 [Play video](../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0485/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
+[Design guide](../guides/shots/0485/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md) · [Full flow on Refcat: Closing the app](https://refcat.app/en/library/apps/ahead-93zuzm/flows/closing-the-app-gsue7x)
 
 
 ```text
@@ -352,7 +352,7 @@ When the user is prompted with &#x27;Will you be back tomorrow?&#x27;, a promine
 
 **Tripsy New Trip Background Change**　 ·　 [Play video](../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0488/DESIGN.md) · [App design](../guides/apps/tripsy-b88dbac3/DESIGN.md)
+[Design guide](../guides/shots/0488/DESIGN.md) · [App design](../guides/apps/tripsy-b88dbac3/DESIGN.md) · [Full flow on Refcat: Creating a trip](https://refcat.app/en/library/apps/tripsy-10i8rw/flows/creating-a-trip-1wqr90)
 
 
 ```text
@@ -447,7 +447,7 @@ This screen serves as the welcome or splash page for the MD Calculator app. It f
 
 **Apple Airpods Move Your Head Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0493/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0493/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text

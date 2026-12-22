@@ -44,7 +44,7 @@ This interaction showcases a multi-step pricing carousel on a subscription paywa
 
 **Google Arts &amp; Culture Cards Slide and Pop Animation**　 ·　 [Play video](../library/by-app/Google%20Arts%20%26%20Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/1603/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
+[Design guide](../guides/shots/1603/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md) · [Google Arts &amp; Culture flows on Refcat](https://refcat.app/en/library/apps/google-arts-culture-15p9mg)
 
 
 ```text
@@ -63,7 +63,7 @@ During an onboarding sequence, a central placeholder card with a soft gray gradi
 
 **The Outsiders Allow Notifications Animation**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1583-the-outsiders-allow-notifications-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.0 s
 
-[Design guide](../guides/shots/1583/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1583/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [The Outsiders flows on Refcat](https://refcat.app/en/library/apps/the-outsiders-1pxfba)
 
 
 ```text
@@ -101,7 +101,7 @@ Upon app launch, a small red diamond sits in the center of a deep green screen. 
 
 **Instagram Post Slide Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0015/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0015/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text
@@ -120,7 +120,7 @@ In Instagram&#x27;s post gallery, users can hold and slide directly on the pagin
 
 **Vercel Preview Feature Interaction**　 ·　 [Play video](../library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.3 s
 
-[Design guide](../guides/shots/0013/DESIGN.md) · [App design](../guides/apps/vercel-4a7b27e9/DESIGN.md)
+[Design guide](../guides/shots/0013/DESIGN.md) · [App design](../guides/apps/vercel-4a7b27e9/DESIGN.md) · [Vercel flows on Refcat](https://refcat.app/en/library/apps/vercel-112no2)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction demonstrates a feature showcase where multiple colorful badges 
 
 **Monday Splash**　 ·　 [Play video](../library/by-app/Monday/shots/0113-monday-splash/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0113/DESIGN.md) · [App design](../guides/apps/monday-932eeb10/DESIGN.md)
+[Design guide](../guides/shots/0113/DESIGN.md) · [App design](../guides/apps/monday-932eeb10/DESIGN.md) · [Monday flows on Refcat](https://refcat.app/en/library/apps/monday-1ulfma)
 
 
 ```text
@@ -219,7 +219,7 @@ Direction, Proximity, Confidence, Clarity, Reassurance.
 
 **CRED 3D Gold Vault Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.9 s
 
-[Design guide](../guides/shots/1862/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1862/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -238,7 +238,7 @@ Upon entering the view, a highly detailed 3D gold vault tilts from a reclined, b
 
 **Particle News Cards Swipe Interaction**　 ·　 [Play video](../library/by-app/Particle%20News/shots/1608-particle-news-cards-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.7 s
 
-[Design guide](../guides/shots/1608/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md)
+[Design guide](../guides/shots/1608/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md) · [Particle News flows on Refcat](https://refcat.app/en/library/apps/particle-news-4hp3qv)
 
 
 ```text
@@ -295,7 +295,7 @@ On an onboarding screen for Circle wallet, the user taps the &#x27;Claim welcome
 
 **Bevel Health Personality Avatar Animation**　 ·　 [Play video](../library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/video.mp4)　 ·　 2160 × 2160　 ·　 18.5 s
 
-[Design guide](../guides/shots/2077/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/2077/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Bevel flows on Refcat](https://refcat.app/en/library/apps/bevel-1oygxh)
 
 
 ```text
@@ -314,7 +314,7 @@ In the Bevel app, selecting an AI intelligence personality presents a modal caro
 
 **Bevel Biological Age Dot Pattern Locked Animation**　 ·　 [Play video](../library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1975/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/1975/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Bevel flows on Refcat](https://refcat.app/en/library/apps/bevel-1oygxh)
 
 
 ```text
@@ -352,7 +352,7 @@ An idle animation applied to the background of an &#x27;Invite Friends&#x27; but
 
 **Brilliant Koji Mascot Welcome Back Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.6 s
 
-[Design guide](../guides/shots/1693/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/1693/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Brilliant flows on Refcat](https://refcat.app/en/library/apps/brilliant-1apmv7)
 
 
 ```text
@@ -390,7 +390,7 @@ This onboarding sequence uses a story-style progress bar at the top, advancing a
 
 **Duolingo Year in Review Grand Finale Swipe Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/video.mp4)　 ·　 720 × 720　 ·　 6.2 s
 
-[Design guide](../guides/shots/2159/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2159/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Year in review](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/year-in-review-1sklr5)
 
 
 ```text
@@ -409,7 +409,7 @@ In Duolingo&#x27;s Year in Review story sequence, a teaser screen displays &#x27
 
 **Duolingo Year in Review Streak Card Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/video.mp4)　 ·　 720 × 720　 ·　 1.9 s
 
-[Design guide](../guides/shots/2157/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2157/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Year in review](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/year-in-review-1sklr5)
 
 
 ```text
@@ -428,7 +428,7 @@ A delightful ambient UI state from Duolingo&#x27;s Year in Review card sequence 
 
 **Duolingo Year in Review Learning Minutes Card Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/video.mp4)　 ·　 720 × 720　 ·　 1.8 s
 
-[Design guide](../guides/shots/2156/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2156/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Year in review](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/year-in-review-1sklr5)
 
 
 ```text

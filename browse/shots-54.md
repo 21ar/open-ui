@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Play Spatial Card Gyroscope**　 ·　 [Play video](../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 16.1 s
 
-[Design guide](../guides/shots/0593/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
+[Design guide](../guides/shots/0593/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md) · [Play flows on Refcat](https://refcat.app/en/library/apps/play-1f30mt)
 
 
 ```text
@@ -44,7 +44,7 @@ This interaction showcases a spatial movie card carousel. Tilting the device tri
 
 **Apple App Clips Scan Sheet Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/0594/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0594/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -101,7 +101,7 @@ Upon tapping the green &#x27;LET&#x27;S RACE!&#x27; button on the Avengers Racer
 
 **ChatGPT Choose Voice Swipe Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 33.0 s
 
-[Design guide](../guides/shots/0600/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/0600/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [Full flow on Refcat: Choosing a voice](https://refcat.app/en/library/apps/chatgpt-150fkl/flows/choosing-a-voice-1ymatc)
 
 
 ```text
@@ -139,7 +139,7 @@ During the onboarding flow of Lemo FM, tapping the primary action button (&#x27;
 
 **Opal Splash**　 ·　 [Play video](../library/by-app/Opal/shots/0601-opal-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0601/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/0601/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text
@@ -200,7 +200,7 @@ This interaction features a 3D cylindrical carousel for browsing wallpaper cards
 
 **Spotify Swipe Up Tooltip**　 ·　 [Play video](../library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 11.1 s
 
-[Design guide](../guides/shots/0603/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/0603/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Spotify flows on Refcat](https://refcat.app/en/library/apps/spotify-ab0nul)
 
 
 ```text
@@ -219,7 +219,7 @@ When the podcast player is active, an onboarding tooltip appears near the bottom
 
 **Apple iOS Mic Options Visualiser**　 ·　 [Play video](../library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/video.mp4)　 ·　 2000 × 2000　 ·　 11.1 s
 
-[Design guide](../guides/shots/0617/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0617/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -257,7 +257,7 @@ This interaction features a custom slider on a subscription paywall allowing use
 
 **Spotify Speed Slider Interaction**　 ·　 [Play video](../library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.9 s
 
-[Design guide](../guides/shots/0606/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/0606/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: Updating playback speed](https://refcat.app/en/library/apps/spotify-ab0nul/flows/updating-playback-speed-1wo1im)
 
 
 ```text
@@ -276,7 +276,7 @@ When the user taps the playback speed button, a bottom sheet slides up to reveal
 
 **CRED Referral Cashback Promo Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0608/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0608/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Cred referral](https://refcat.app/en/library/apps/cred-14f7c5/flows/cred-referral-caq6fm)
 
 
 ```text
@@ -295,7 +295,7 @@ This auto-playing promotional sequence showcases a gamified referral system. It 
 
 **Threads Likes Count Up Animation**　 ·　 [Play video](../library/by-app/Threads/shots/0609-threads-likes-count-up-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0609/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/0609/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -409,7 +409,7 @@ When switching between pricing tiers (PRO, MAX, and SCALE), the entire screen&#x
 
 **CRED Travel Story Swipes**　 ·　 [Play video](../library/by-app/CRED/shots/0615-cred-travel-story-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 19.0 s
 
-[Design guide](../guides/shots/0615/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0615/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Travel](https://refcat.app/en/library/apps/cred-14f7c5/flows/travel-4yxefv)
 
 
 ```text
@@ -428,7 +428,7 @@ This interaction showcases a premium travel story carousel. Swiping horizontally
 
 **Airbnb Listing Onboarding Finish Home Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0619-airbnb-listing-onboarding-finish-home-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0619/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0619/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Creating a listing](https://refcat.app/en/library/apps/airbnb-9etocx/flows/creating-a-listing-v48dvp)
 
 
 ```text
@@ -447,7 +447,7 @@ On the final step of the onboarding flow, a 3D isometric illustration of a house
 
 **Instagram Share Profile Card Popup**　 ·　 [Play video](../library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0621/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0621/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Share profile](https://refcat.app/en/library/apps/instagram-ze848y/flows/share-profile-8jvjq)
 
 
 ```text
@@ -466,7 +466,7 @@ Upon opening the share profile screen, a vibrant gradient card containing a QR c
 
 **Airbnb Listing Onboarding Amenities Home Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0622/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0622/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Creating a listing](https://refcat.app/en/library/apps/airbnb-9etocx/flows/creating-a-listing-v48dvp)
 
 
 ```text
