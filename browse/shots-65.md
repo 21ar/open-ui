@@ -44,7 +44,7 @@ Upon entering the new entry screen, the keyboard slides up, bringing the Add Med
 
 **Swiggy Order Loader**　 ·　 [Play video](../library/by-app/Swiggy/shots/0971-swiggy-order-loader/video.mp4)　 ·　 2000 × 2000　 ·　 1.1 s
 
-[Design guide](../guides/shots/0971/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0971/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Placing an order](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/placing-an-order-10d2jd)
 
 
 ```text
@@ -82,7 +82,7 @@ Users swipe horizontally to cycle through ambient soundscapes. The active portal
 
 **Swiggy Christmas Theme Footer Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0974/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0974/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -139,7 +139,7 @@ This promotional banner uses a continuous idle loop to capture user attention on
 
 **CRED 3D Card Swipe Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0978/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0978/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -234,7 +234,7 @@ The animation begins on a &#x27;Shelf Completed&#x27; screen where a locked gift
 
 **Brilliant Lesson Complete Stats to XP Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/0986/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/0986/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Full flow on Refcat: Completing a lesson (math)](https://refcat.app/en/library/apps/brilliant-1apmv7/flows/completing-a-lesson-math-s9ads4)
 
 
 ```text
@@ -253,7 +253,7 @@ Upon lesson completion, a structured sequence reveals individual XP rewards. Eac
 
 **Perplexity Hold Mic Tooltip Pulse Animation**　 ·　 [Play video](../library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0989/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/0989/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Perplexity flows on Refcat](https://refcat.app/en/library/apps/perplexity-uo5fap)
 
 
 ```text
@@ -272,7 +272,7 @@ Upon entering the voice search interface, a soft, semi-transparent teal circle e
 
 **Brilliant Koji Review Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0990/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/0990/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Brilliant flows on Refcat](https://refcat.app/en/library/apps/brilliant-1apmv7)
 
 
 ```text
@@ -291,7 +291,7 @@ On an onboarding testimonial screen, the green mascot Koji sits atop a layered i
 
 **Slack Emoji Reaction Intro Sheet Animation**　 ·　 [Play video](../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0991/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/shots/0991/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Slack flows on Refcat](https://refcat.app/en/library/apps/slack-1fdrcj)
 
 
 ```text
@@ -310,7 +310,7 @@ This onboarding bottom sheet features an animated vector illustration that visua
 
 **Gentler Streak Activity Recap Climbed Up**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0996-gentler-streak-activity-recap-climbed-up/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0996/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0996/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -329,7 +329,7 @@ The interaction begins with a red wave rising from the bottom to establish the s
 
 **Gentler Streak Activity Recap Time Spent**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0992-gentler-streak-activity-recap-time-spent/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0992/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0992/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -348,7 +348,7 @@ This interaction demonstrates a story-style yearly activity recap. Upon tapping 
 
 **Gentler Streak Pause Wellbeing Sad Reaction**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1003/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/1003/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Gentler Streak flows on Refcat](https://refcat.app/en/library/apps/gentler-streak-16ugx4)
 
 
 ```text

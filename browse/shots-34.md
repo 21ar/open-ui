@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **X Explore Interests Empty State Icon Animation**　 ·　 [Play video](../library/by-app/X/shots/1958-x-explore-interests-empty-state-icon-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.2 s
 
-[Design guide](../guides/shots/1958/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/1958/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [Full flow on Refcat: Explore](https://refcat.app/en/library/apps/x-136jg9/flows/explore-12m5gm)
 
 
 ```text
@@ -44,7 +44,7 @@ Above the Explore Your Interests text, a monochrome line icon continuously trans
 
 **Cosmos Social Logos Circle Animation**　 ·　 [Play video](../library/by-app/Cosmos/shots/1957-cosmos-social-logos-circle-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.1 s
 
-[Design guide](../guides/shots/1957/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/shots/1957/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md) · [Cosmos flows on Refcat](https://refcat.app/en/library/apps/cosmos-2mqoeg)
 
 
 ```text
@@ -63,7 +63,7 @@ This onboarding animation features a ring of social media logos (Pinterest, X, T
 
 **WhatsApp Meta AI Logo Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/1948-whatsapp-meta-ai-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.7 s
 
-[Design guide](../guides/shots/1948/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/shots/1948/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md) · [Full flow on Refcat: Chatting with Meta AI](https://refcat.app/en/library/apps/whatsapp-gxzau/flows/chatting-with-meta-ai-1rovql)
 
 
 ```text
@@ -82,7 +82,7 @@ The Meta AI logo, composed of eight teardrop-shaped petals arranged in a circle,
 
 **Waze Roadside Help**　 ·　 [Play video](../library/by-app/Waze/shots/0196-waze-roadside-help/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0196/DESIGN.md) · [App design](../guides/apps/waze-e8fdcb08/DESIGN.md)
+[Design guide](../guides/shots/0196/DESIGN.md) · [App design](../guides/apps/waze-e8fdcb08/DESIGN.md) · [Waze flows on Refcat](https://refcat.app/en/library/apps/waze-1nd709)
 
 
 ```text
@@ -101,7 +101,7 @@ The interaction begins with a tap on the map reporting button, which slides up a
 
 **Strava Year in Sports Review Story Interaction Sequence**　 ·　 [Play video](../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/video.mp4)　 ·　 2160 × 2160　 ·　 52.4 s
 
-[Design guide](../guides/shots/1938/DESIGN.md) · [App design](../guides/apps/strava-c13d939b/DESIGN.md)
+[Design guide](../guides/shots/1938/DESIGN.md) · [App design](../guides/apps/strava-c13d939b/DESIGN.md) · [Strava flows on Refcat](https://refcat.app/en/library/apps/strava-l5k2hr)
 
 
 ```text
@@ -177,7 +177,7 @@ This onboarding flow for the Kuvera app uses a sophisticated transition style wh
 
 **CRED Swipe Unlock BG Scale Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1903-cred-swipe-unlock-bg-scale-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.2 s
 
-[Design guide](../guides/shots/1903/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1903/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -196,7 +196,7 @@ Upon completing the swipe action on the green slider button, the foreground text
 
 **Threads End Scroll to Swipe Back Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/1892-threads-end-scroll-to-swipe-back-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/1892/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/1892/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -253,7 +253,7 @@ This loading sequence for smallcase uses a central isometric diamond platform to
 
 **Duolingo Copy Link Toast Bounce Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1864-duolingo-copy-link-toast-bounce-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/1864/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1864/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Copying a profile link](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/copying-a-profile-link-v3ok4a)
 
 
 ```text
@@ -272,7 +272,7 @@ Upon tapping the &#x27;Copy link&#x27; button, a dark toast notification emerges
 
 **Airbnb Add Guests in Sheet Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1845-airbnb-add-guests-in-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.3 s
 
-[Design guide](../guides/shots/1845/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1845/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Adding guests to a reservation](https://refcat.app/en/library/apps/airbnb-15bo24/flows/adding-guests-to-a-reservation-10ljpn)
 
 
 ```text
@@ -291,7 +291,7 @@ This interaction occurs within a bottom sheet for selecting the number of guests
 
 **Co-Star Globe Zoom Out Animation**　 ·　 [Play video](../library/by-app/Co%E2%80%93Star/shots/1844-co-star-globe-zoom-out-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.1 s
 
-[Design guide](../guides/shots/1844/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md)
+[Design guide](../guides/shots/1844/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md) · [Co–Star flows on Refcat](https://refcat.app/en/library/apps/co-star-410aeu)
 
 
 ```text
@@ -310,7 +310,7 @@ Tapping the primary action button triggers a rapid, cinematic zoom-out sequence 
 
 **Craft Cursor Seek Liquid Glass Magnify Interaction**　 ·　 [Play video](../library/by-app/Craft/shots/1839-craft-cursor-seek-liquid-glass-magnify-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.1 s
 
-[Design guide](../guides/shots/1839/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/shots/1839/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md) · [Craft flows on Refcat](https://refcat.app/en/library/apps/craft-1dgndz)
 
 
 ```text
@@ -329,7 +329,7 @@ When the user long-presses and drags the text cursor, a magnification lens appea
 
 **Orbit Intro Icons Spin Animation**　 ·　 [Play video](../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.9 s
 
-[Design guide](../guides/shots/1833/DESIGN.md) · [App design](../guides/apps/orbit-b6c22d03/DESIGN.md)
+[Design guide](../guides/shots/1833/DESIGN.md) · [App design](../guides/apps/orbit-b6c22d03/DESIGN.md) · [Orbit flows on Refcat](https://refcat.app/en/library/apps/orbit-yk064w)
 
 
 ```text
@@ -386,7 +386,7 @@ The interaction features a horizontal ruler-style timeline picker used to naviga
 
 **YouTube 2025 Recap Explored Interests Channels Badge Animation**　 ·　 [Play video](../library/by-app/YouTube/shots/1802-youtube-2025-recap-explored-interests-channels-badge-animation/video.mp4)　 ·　 2160 × 2160　 ·　 58.2 s
 
-[Design guide](../guides/shots/1802/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
+[Design guide](../guides/shots/1802/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md) · [YouTube flows on Refcat](https://refcat.app/en/library/apps/youtube-am73yj)
 
 
 ```text
@@ -405,7 +405,7 @@ A multi-screen year-in-review story experience for YouTube. The sequence opens w
 
 **Craft Long Press to Move Block Coachmark Interaction**　 ·　 [Play video](../library/by-app/Craft/shots/1784-craft-long-press-to-move-block-coachmark-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.7 s
 
-[Design guide](../guides/shots/1784/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/shots/1784/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md) · [Craft flows on Refcat](https://refcat.app/en/library/apps/craft-1dgndz)
 
 
 ```text
@@ -424,7 +424,7 @@ This onboarding screen guides users through Craft&#x27;s core drag-and-drop gest
 
 **Swiggy How India Swiggy&#x27;d 2025 Wrong Answer Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1780-swiggy-how-india-swiggy-d-2025-wrong-answer-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.1 s
 
-[Design guide](../guides/shots/1780/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1780/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -443,7 +443,7 @@ Upon selecting an incorrect answer in a year-end recap quiz, the option buttons 
 
 **Swiggy How India Swiggy&#x27;d 2025 Level Cleared Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1777-swiggy-how-india-swiggy-d-2025-level-cleared-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.0 s
 
-[Design guide](../guides/shots/1777/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1777/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -462,7 +462,7 @@ The interaction begins with a vibrant red full-screen view featuring a central b
 
 **Blinkit Secret Santa Match Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/1775-blinkit-secret-santa-match-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/1775/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/1775/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text

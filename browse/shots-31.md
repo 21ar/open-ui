@@ -44,7 +44,7 @@ This onboarding sequence utilizes a primary CTA button as a visual timer. A gree
 
 **OpenTable Splash**　 ·　 [Play video](../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.7 s
 
-[Design guide](../guides/shots/1534/DESIGN.md) · [App design](../guides/apps/opentable-1b1d779e/DESIGN.md)
+[Design guide](../guides/shots/1534/DESIGN.md) · [App design](../guides/apps/opentable-1b1d779e/DESIGN.md) · [OpenTable flows on Refcat](https://refcat.app/en/library/apps/opentable-jiucgh)
 
 
 ```text
@@ -63,7 +63,7 @@ The app opens with a solid red splash screen featuring the white OpenTable logo.
 
 **Tide Guide Pricing Sheet Value Prop Slide Interaction**　 ·　 [Play video](../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/1531/DESIGN.md) · [App design](../guides/apps/tide-guide-26e292d2/DESIGN.md)
+[Design guide](../guides/shots/1531/DESIGN.md) · [App design](../guides/apps/tide-guide-26e292d2/DESIGN.md) · [Tide Guide flows on Refcat](https://refcat.app/en/library/apps/tide-guide-1uvyka)
 
 
 ```text
@@ -101,7 +101,7 @@ When a user taps a VHS tape card from the grid, the card animates upwards, rotat
 
 **Instagram Hold Drag Gesture Tooltip Animation**　 ·　 [Play video](../library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 13.2 s
 
-[Design guide](../guides/shots/1527/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/1527/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Gesture control](https://refcat.app/en/library/apps/instagram-ze848y/flows/gesture-control-1o5op1)
 
 
 ```text
@@ -120,7 +120,7 @@ An educational gesture tooltip displays a animated hand icon demonstrating verti
 
 **Discord Allow Notifications Hand Tooltip Animation**　 ·　 [Play video](../library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1198/DESIGN.md) · [App design](../guides/apps/discord-bccc14ee/DESIGN.md)
+[Design guide](../guides/shots/1198/DESIGN.md) · [App design](../guides/apps/discord-bccc14ee/DESIGN.md) · [Full flow on Refcat: Notifications](https://refcat.app/en/library/apps/discord-ay6xic/flows/notifications-1dzozq)
 
 
 ```text
@@ -158,7 +158,7 @@ This interaction showcases a horizontal text picker for selecting film layouts (
 
 **Not Boring Weather Temperature Slider**　 ·　 [Play video](../library/by-app/Not%20Boring%20Weather/shots/0110-not-boring-weather-temperature-slider/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0110/DESIGN.md) · [App design](../guides/apps/not-boring-weather-9a3b2e9f/DESIGN.md)
+[Design guide](../guides/shots/0110/DESIGN.md) · [App design](../guides/apps/not-boring-weather-9a3b2e9f/DESIGN.md) · [Not Boring Weather flows on Refcat](https://refcat.app/en/library/apps/not-boring-weather-gz3wxo)
 
 
 ```text
@@ -177,7 +177,7 @@ This interaction showcases the temperature scrubbing experience in the Not Borin
 
 **Gentler Streak Activity Recap Days Showed Up**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0995/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0995/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -196,7 +196,7 @@ The interaction begins with a blank story template that quickly populates with f
 
 **Gentler Streak Activity Recap Fuel Burnt**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0993/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0993/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction showcases a year-end activity recap sequence. Tapping advances 
 
 **Brilliant Koji Intro Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/0984/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/0984/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Brilliant flows on Refcat](https://refcat.app/en/library/apps/brilliant-1apmv7)
 
 
 ```text
@@ -253,7 +253,7 @@ The interaction begins with a seamless transition from a dark splash screen wher
 
 **Apple Messages Send With Love Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0918-apple-messages-send-with-love-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0918/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0918/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an animated message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-animated-message-enpa3r)
 
 
 ```text
@@ -333,7 +333,7 @@ This interaction showcases a fitness recap story screen where a major statistic 
 
 **Reddit Recap Story Interaction**　 ·　 [Play video](../library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 20.5 s
 
-[Design guide](../guides/shots/0902/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/shots/0902/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md) · [Reddit flows on Refcat](https://refcat.app/en/library/apps/reddit-l6gl15)
 
 
 ```text
@@ -352,7 +352,7 @@ This interaction showcases the Reddit Recap experience, utilizing a story format
 
 **Duolingo Button Tactile Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0876/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0876/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -371,7 +371,7 @@ When the user taps the Keep Learning button, it physically compresses downwards,
 
 **Revolut Welcome Personalized 3D Card Flip Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0852/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/0852/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -409,7 +409,7 @@ In Google Chrome&#x27;s tab switcher, users can long-press and drag a tab card t
 
 **Apple Swipe Up to Delete Wallpaper Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0822/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0822/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -428,7 +428,7 @@ In the iOS Lock Screen customization gallery, users can swipe up on a wallpaper 
 
 **Unsplash Long Press Download Interaction**　 ·　 [Play video](../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0802/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
+[Design guide](../guides/shots/0802/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md) · [Unsplash flows on Refcat](https://refcat.app/en/library/apps/unsplash-egouzy)
 
 
 ```text

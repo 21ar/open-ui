@@ -63,7 +63,7 @@ Shareman organizes shared residential utilities into color-coded sub-brands: Cha
 
 **Etsy by SYLVAIN**　 ·　 [Play video](../library/by-app/Etsy/motion/003-etsy-by-sylvain/video.mp4)　 ·　 1920 × 1920　 ·　 12.0 s
 
-[Design guide](../guides/motion/003/DESIGN.md) · [App design](../guides/apps/etsy-181d9489/DESIGN.md)
+[Design guide](../guides/motion/003/DESIGN.md) · [App design](../guides/apps/etsy-181d9489/DESIGN.md) · [Etsy flows on Refcat](https://refcat.app/en/library/apps/etsy-17noyy)
 
 
 ```text
@@ -215,7 +215,7 @@ Bolulu Hasan Usta&#x27;s visual identity combines rich chocolate brown and warm 
 
 **Blank Street by Wolff Olins**　 ·　 [Play video](../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/video.mp4)　 ·　 1920 × 1920　 ·　 15.0 s
 
-[Design guide](../guides/motion/182/DESIGN.md) · [App design](../guides/apps/blank-street-413e0226/DESIGN.md)
+[Design guide](../guides/motion/182/DESIGN.md) · [App design](../guides/apps/blank-street-413e0226/DESIGN.md) · [Blank Street flows on Refcat](https://refcat.app/en/library/apps/blank-street-sllrjb)
 
 
 ```text

@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Duolingo Super Pitch Story Stepper Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1427-duolingo-super-pitch-story-stepper-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.4 s
 
-[Design guide](../guides/shots/1427/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1427/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Subscribing to Super Duolingo](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/subscribing-to-super-duolingo-qh5kzk)
 
 
 ```text
@@ -44,7 +44,7 @@ Users advance through a multi-step promotional story sequence highlighting Super
 
 **Duolingo Pricing and Notification Page Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1426-duolingo-pricing-and-notification-page-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/1426/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1426/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -63,7 +63,7 @@ The interaction begins with a pricing comparison table where the premium tier co
 
 **Duolingo Unlimited Heart Sparkle Drop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1425-duolingo-unlimited-heart-sparkle-drop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/1425/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1425/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -82,7 +82,7 @@ This idle animation on a subscription upsell screen uses a continuous loop of fa
 
 **CRED Gift Card Carousel Picker Number Input Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1424-cred-gift-card-carousel-picker-number-input-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.6 s
 
-[Design guide](../guides/shots/1424/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1424/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -101,7 +101,7 @@ The interaction begins with a gift card morphing from a grid layout into a focus
 
 **CRED Deal Cards 3D Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1423-cred-deal-cards-3d-carousel-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1423/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1423/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -158,7 +158,7 @@ In the Snapseed gallery view, tapping the grid toggle icon in the top right corn
 
 **Duolingo Chess Checkmate King Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1420-duolingo-chess-checkmate-king-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/1420/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1420/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson (chess)](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-chess-5nmb6a)
 
 
 ```text
@@ -177,7 +177,7 @@ Upon completing a chess puzzle by dragging the rook to the correct square, a seq
 
 **Duolingo Section Unit Complete Trophy Morph Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1417-duolingo-section-unit-complete-trophy-morph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/1417/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1417/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -196,7 +196,7 @@ Upon completing a learning unit, the interface triggers an energetic transition.
 
 **Google Gemini Share Camera Screen Feature Popup Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/1416-google-gemini-share-camera-screen-feature-popup-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.3 s
 
-[Design guide](../guides/shots/1416/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/shots/1416/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md) · [Google Gemini flows on Refcat](https://refcat.app/en/library/apps/google-gemini-1rh7aq)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction features a looping idle animation inside a modal card. The anim
 
 **Zomato For You Toggle Animation**　 ·　 [Play video](../library/by-app/Zomato/shots/1414-zomato-for-you-toggle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1414/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/1414/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -253,7 +253,7 @@ This onboarding interaction uses a dynamic wave graph to visualize energy levels
 
 **Duolingo Chess 5 in a Row Thunder Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1411-duolingo-chess-5-in-a-row-thunder-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1411/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1411/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson (chess)](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-chess-5nmb6a)
 
 
 ```text
@@ -272,7 +272,7 @@ Upon completing a chess puzzle to reach a 5-in-a-row streak, the UI triggers a m
 
 **Duolingo League Leaderboard Jump to Second Position Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1410-duolingo-league-leaderboard-jump-to-second-position-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1410/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1410/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Leaderboard](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/leaderboard-1hkay4)
 
 
 ```text
@@ -291,7 +291,7 @@ In Duolingo&#x27;s league leaderboard screen, the user&#x27;s rank card animates
 
 **Duolingo Chess Perfect Score Massive Thunder Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1409-duolingo-chess-perfect-score-massive-thunder-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/1409/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1409/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson (chess)](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-chess-5nmb6a)
 
 
 ```text
@@ -310,7 +310,7 @@ Upon completing a chess puzzle with a perfect score, the interface triggers a dr
 
 **Duolingo Lesson Complete Head Explode Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1408-duolingo-lesson-complete-head-explode-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1408/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1408/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-1pkvnp)
 
 
 ```text
@@ -329,7 +329,7 @@ Upon completing a lesson, the Duolingo mascot performs a dramatic &#x27;mind blo
 
 **Suno Mini Player Drop on Scroll Interaction**　 ·　 [Play video](../library/by-app/Suno/shots/1407-suno-mini-player-drop-on-scroll-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/1407/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md)
+[Design guide](../guides/shots/1407/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md) · [Suno flows on Refcat](https://refcat.app/en/library/apps/suno-1xzvgo)
 
 
 ```text
@@ -348,7 +348,7 @@ As the user scrolls through song lyrics and descriptions, the expansive player h
 
 **Airbnb Continue Searching Card Scale Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1403-airbnb-continue-searching-card-scale-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1403/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1403/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Searching homes](https://refcat.app/en/library/apps/airbnb-9etocx/flows/searching-homes-sz1476)
 
 
 ```text
@@ -367,7 +367,7 @@ This interaction demonstrates a scroll-driven entrance for a contextual search c
 
 **Family Entering Values to Confirm Screen Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1402-family-entering-values-to-confirm-screen-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/1402/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1402/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -386,7 +386,7 @@ Tapping Continue smoothly morphs the amount entry screen into the transaction co
 
 **Duolingo Ruby League Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1401-duolingo-ruby-league-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/1401/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1401/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -409,7 +409,7 @@ Motivation, Elevates Perceived Value, Emotional Connection
 
 **Duolingo Streak Society Progress and Shimmer Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1399-duolingo-streak-society-progress-and-shimmer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/1399/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1399/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -447,7 +447,7 @@ This onboarding sequence for a camera app uses a series of vertical swipes to na
 
 **Family Spinner Move to Bottom Navigation on Confirm Transaction**　 ·　 [Play video](../library/by-app/Family/shots/1396-family-spinner-move-to-bottom-navigation-on-confirm-transaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/1396/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1396/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -466,7 +466,7 @@ Upon tapping the confirm button, the element morphs into a loading spinner. The 
 
 **Family Wallet Creation Onboarding Sheets Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1395-family-wallet-creation-onboarding-sheets-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 20.2 s
 
-[Design guide](../guides/shots/1395/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1395/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Setting up a wallet](https://refcat.app/en/library/apps/family-1wvope/flows/setting-up-a-wallet-1e0lf2)
 
 
 ```text

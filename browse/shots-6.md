@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Atoms Long Press to Get Started Pulse Interaction**　 ·　 [Play video](../library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1649/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md)
+[Design guide](../guides/shots/1649/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md) · [Atoms flows on Refcat](https://refcat.app/en/library/apps/atoms-7386d8)
 
 
 ```text
@@ -44,7 +44,7 @@ The interaction begins on a light-themed onboarding screen with a central &#x27;
 
 **Grok AI Voice Download Spinner Loader Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/1526/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1526/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -82,7 +82,7 @@ During the payment processing state in Namma Yatri, a dark modal screen displays
 
 **Wise Share with 3 Friends Animation**　 ·　 [Play video](../library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1448/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/shots/1448/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md) · [Wise flows on Refcat](https://refcat.app/en/library/apps/wise-tqoflc)
 
 
 ```text
@@ -101,7 +101,7 @@ On the referral screen, an inline animated visual continuously cycles through se
 
 **Duolingo Emerald League Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 16.5 s
 
-[Design guide](../guides/shots/1437/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1437/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -158,7 +158,7 @@ In this onboarding flow for Honk, a tooltip guides the user to tap the erase but
 
 **Waterllama Add Water Picker to Slider**　 ·　 [Play video](../library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0178/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/shots/0178/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md) · [Full flow on Refcat: Logging water consumption](https://refcat.app/en/library/apps/waterllama-159npz/flows/logging-water-consumption-atjbk8)
 
 
 ```text
@@ -234,7 +234,7 @@ Upon tapping the &#x27;Find&#x27; button, a searching screen with floating parti
 
 **Airbnb Host Pop Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/1286/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1286/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -310,7 +310,7 @@ In this terminal-themed todo application, tapping a task strikes it through and 
 
 **Gentler Streak Activity Recap Outro**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0994-gentler-streak-activity-recap-outro/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0994/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0994/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -329,7 +329,7 @@ The outro sequence begins with a staggered text reveal of the main headline over
 
 **Brilliant Streak Pulse Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 26.7 s
 
-[Design guide](../guides/shots/0985/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/0985/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Full flow on Refcat: Setting a streak goal](https://refcat.app/en/library/apps/brilliant-1apmv7/flows/setting-a-streak-goal-1q7rhs)
 
 
 ```text
@@ -348,7 +348,7 @@ During an onboarding flow, the app demonstrates how streaks work. The streak cou
 
 **Brilliant Lesson Complete Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0983-brilliant-lesson-complete-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0983/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/0983/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Full flow on Refcat: Completing a lesson (math)](https://refcat.app/en/library/apps/brilliant-1apmv7/flows/completing-a-lesson-math-s9ads4)
 
 
 ```text
@@ -405,7 +405,7 @@ In this voice recording app, tapping to collapse the recording sheet triggers a 
 
 **Blinkit Christmas Section Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.9 s
 
-[Design guide](../guides/shots/0925/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/0925/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -424,7 +424,7 @@ This interaction showcases a seasonal Christmas-themed banner that dynamically r
 
 **Apple Messages Send With Fireworks Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0920/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0920/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an animated message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-animated-message-enpa3r)
 
 
 ```text
@@ -443,7 +443,7 @@ This interaction showcases the full-screen &#x27;Fireworks&#x27; message effect 
 
 **CRED Claim Rewards Cashback Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0899/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0899/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Cashback](https://refcat.app/en/library/apps/cred-14f7c5/flows/cashback-1oyv92)
 
 
 ```text
@@ -462,7 +462,7 @@ The interaction begins with a tap on the &#x27;Claim now&#x27; button. This trig
 
 **Blinkit Shared Activity Interaction**　 ·　 [Play video](../library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0882/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/0882/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text

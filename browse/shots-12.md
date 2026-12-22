@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Family Backup Codes Card Morph Between Screens**　 ·　 [Play video](../library/by-app/Family/shots/1355-family-backup-codes-card-morph-between-screens/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1355/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1355/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Backing up a wallet](https://refcat.app/en/library/apps/family-1wvope/flows/backing-up-a-wallet-1bmi7v)
 
 
 ```text
@@ -44,7 +44,7 @@ When selecting a backup method (iCloud Backup or Manual Backup), the chosen card
 
 **Family Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1354-family-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.6 s
 
-[Design guide](../guides/shots/1354/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1354/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -120,7 +120,7 @@ The onboarding sequence begins with a glossy 3D metallic logo animating above a 
 
 **Duolingo 14 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1350-duolingo-14-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/1350/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1350/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -139,7 +139,7 @@ Upon completing a daily lesson, an animated celebration sequence begins on a pla
 
 **Duolingo 18 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1349-duolingo-18-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1349/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1349/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -158,7 +158,7 @@ When completing a streak milestone, the screen transitions from neutral gray to 
 
 **Duolingo XP Boost Activation Full Screen Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1348-duolingo-xp-boost-activation-full-screen-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.2 s
 
-[Design guide](../guides/shots/1348/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1348/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -177,7 +177,7 @@ The full-screen reward screen celebrates an XP Boost activation in Duolingo. The
 
 **Duolingo Chess Incorrect Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1347-duolingo-chess-incorrect-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1347/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1347/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson (chess)](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-chess-5nmb6a)
 
 
 ```text
@@ -196,7 +196,7 @@ When an incorrect puzzle move is made, the mascot&#x27;s expression changes with
 
 **Duolingo Mini Match Complete Circular Path Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1346-duolingo-mini-match-complete-circular-path-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/1346/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1346/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -215,7 +215,7 @@ A post-game completion recap screen displays user progress with dynamic visual f
 
 **Duolingo 14 Day Streak Goal Checkpoint Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1345-duolingo-14-day-streak-goal-checkpoint-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1345/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1345/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -234,7 +234,7 @@ Upon achieving a milestone, Duolingo celebrates the 14-day streak goal checkpoin
 
 **Duolingo Buy Timer Boost Sheet Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1344-duolingo-buy-timer-boost-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/1344/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1344/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Purchasing a timer boost](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/purchasing-a-timer-boost-zz8b6e)
 
 
 ```text
@@ -253,7 +253,7 @@ Tapping the purchase button on the item modal deducts gems from the user&#x27;s 
 
 **Duolingo Gems for Streak Chest Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1343-duolingo-gems-for-streak-chest-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/1343/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1343/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -272,7 +272,7 @@ During Duolingo&#x27;s streak reward sequence, a chest graphic scales up dynamic
 
 **Duolingo 16 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1342-duolingo-16-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1342/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1342/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -291,7 +291,7 @@ Upon completing a daily streak milestone, a grey flame icon bursts with a bright
 
 **Duolingo Chess Oscar Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1341-duolingo-chess-oscar-mascot-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/1341/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1341/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Playing chess with Oscar](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/playing-chess-with-oscar-1ihokr)
 
 
 ```text
@@ -310,7 +310,7 @@ The Oscar character from Duolingo sits behind an isometric chessboard illustrati
 
 **Duolingo 10 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1340-duolingo-10-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/1340/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1340/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -329,7 +329,7 @@ The interaction begins with a grayed-out streak icon that bursts into life as a 
 
 **Duolingo Share Badge Sheet Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1338-duolingo-share-badge-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/1338/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1338/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Monthly badges](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/monthly-badges-515obr)
 
 
 ```text
@@ -348,7 +348,7 @@ Upon tapping the share button, a bottom sheet slides up from the bottom of the s
 
 **Duolingo Gold League Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1337-duolingo-gold-league-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/1337/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1337/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -367,7 +367,7 @@ Upon achieving a new league rank, the central icon transitions into a vibrant, 3
 
 **Duolingo Quest Point Sparkle Drop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1335-duolingo-quest-point-sparkle-drop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1335/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1335/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Quests](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/quests-1u1i6u)
 
 
 ```text
@@ -386,7 +386,7 @@ This animation sequence celebrates a user&#x27;s achievement by physically movin
 
 **Airbnb 3D Card Payment Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1333-airbnb-3d-card-payment-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/1333/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1333/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -405,7 +405,7 @@ The interaction begins with a 3D scene featuring a credit card sliding into a pa
 
 **Not Boring Camera Customize Tabs Swipe Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Camera/shots/1332-not-boring-camera-customize-tabs-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/1332/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md)
+[Design guide](../guides/shots/1332/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md) · [Full flow on Refcat: Customizing camera](https://refcat.app/en/library/apps/not-boring-camera-jfr23z/flows/customizing-camera-jl8ma1)
 
 
 ```text
@@ -424,7 +424,7 @@ The interaction features a 3D camera model that reacts dynamically to tab select
 
 **Sunlit Arrow Gyroscope Interaction**　 ·　 [Play video](../library/by-app/Sunlitt/shots/1331-sunlit-arrow-gyroscope-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.5 s
 
-[Design guide](../guides/shots/1331/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
+[Design guide](../guides/shots/1331/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md) · [Sunlitt flows on Refcat](https://refcat.app/en/library/apps/sunlitt-15fj43)
 
 
 ```text

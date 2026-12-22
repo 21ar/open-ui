@@ -143,7 +143,7 @@ This interaction simulates a physical handheld toy. The screen features a CRT-st
 
 **Family QR Logo Pulse Animation**　 ·　 [Play video](../library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/video.mp4)　 ·　 1280 × 1280　 ·　 10.7 s
 
-[Design guide](../guides/shots/0773/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0773/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Customizing a QR code](https://refcat.app/en/library/apps/family-1wvope/flows/customizing-a-qr-code-zsvb35)
 
 
 ```text
@@ -238,7 +238,7 @@ A fluid rotary knob interface in the Luminar photo editor that allows users to a
 
 **Telegram Storage Pie Chart Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0648/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0648/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Full flow on Refcat: Storage usage](https://refcat.app/en/library/apps/telegram-ukgqev/flows/storage-usage-5wd4fn)
 
 
 ```text
@@ -257,7 +257,7 @@ In Telegram&#x27;s storage settings, tapping any segment of the colorful pie cha
 
 **Telegram Clear Cache Animation**　 ·　 [Play video](../library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0647/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0647/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Full flow on Refcat: Clearing cache](https://refcat.app/en/library/apps/telegram-ukgqev/flows/clearing-cache-15szb6)
 
 
 ```text
@@ -333,7 +333,7 @@ Upon tapping the Thanksgiving event card, it expands to fill the screen. The car
 
 **Airbnb Host Reveal Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0555/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0555/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -356,7 +356,7 @@ Attention, Emotional Connection, Memorable
 
 **Phantom Bottom Tabs Icon Animation**　 ·　 [Play video](../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 16.0 s
 
-[Design guide](../guides/shots/0550/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md)
+[Design guide](../guides/shots/0550/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md) · [Phantom flows on Refcat](https://refcat.app/en/library/apps/phantom-z7i7v5)
 
 
 ```text
@@ -375,7 +375,7 @@ When navigating between tabs, a purple indicator line slides horizontally to the
 
 **[untitled] Link Sharing Sheet**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0516-untitled-link-sharing-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0516/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/shots/0516/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 
 ```text
@@ -394,7 +394,7 @@ When the user taps the &#x27;Enable link sharing&#x27; button, it morphs into a 
 
 **Gentler Streak Activities Graph**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0079-gentler-streak-activities-graph/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0079/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0079/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activities](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activities-x36vki)
 
 
 ```text
@@ -413,7 +413,7 @@ When transitioning between different activity metrics, the graph line smoothly g
 
 **Amie Actions**　 ·　 [Play video](../library/by-app/Amie/shots/0061-amie-actions/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0061/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0061/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Amie flows on Refcat](https://refcat.app/en/library/apps/amie-1j0kr5)
 
 
 ```text
@@ -451,7 +451,7 @@ The interaction begins with a grid of movie posters. Tapping a poster triggers a
 
 **Universe Add Blocks Sheet**　 ·　 [Play video](../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0423/DESIGN.md) · [App design](../guides/apps/universe-3ea47af5/DESIGN.md)
+[Design guide](../guides/shots/0423/DESIGN.md) · [App design](../guides/apps/universe-3ea47af5/DESIGN.md) · [Universe flows on Refcat](https://refcat.app/en/library/apps/universe-1h6fhn)
 
 
 ```text

@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Abode Invite Friends Pop Animation**　 ·　 [Play video](../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.2 s
 
-[Design guide](../guides/shots/1235/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/shots/1235/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md) · [Full flow on Refcat: Sending an invite link](https://refcat.app/en/library/apps/abode-s1vxjf/flows/sending-an-invite-link-5fnc5v)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon transitioning, a bottom sheet slides up from the bottom of the screen. Insi
 
 **Abode Enable Contacts Animation**　 ·　 [Play video](../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/1236/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/shots/1236/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md) · [Abode flows on Refcat](https://refcat.app/en/library/apps/abode-s1vxjf)
 
 
 ```text
@@ -63,7 +63,7 @@ This onboarding screen features a looping idle animation designed to encourage u
 
 **Abode Swipe Widgets Interaction**　 ·　 [Play video](../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.8 s
 
-[Design guide](../guides/shots/1237/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/shots/1237/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md) · [Full flow on Refcat: Widgets](https://refcat.app/en/library/apps/abode-s1vxjf/flows/widgets-1yie9j)
 
 
 ```text
@@ -101,7 +101,7 @@ This intro sequence for the slice app automatically cycles through key value pro
 
 **Julienne Swipe Cards Interaction**　 ·　 [Play video](../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/1244/DESIGN.md) · [App design](../guides/apps/julienne-e65bca3d/DESIGN.md)
+[Design guide](../guides/shots/1244/DESIGN.md) · [App design](../guides/apps/julienne-e65bca3d/DESIGN.md) · [Julienne flows on Refcat](https://refcat.app/en/library/apps/julienne-1t8uma)
 
 
 ```text
@@ -120,7 +120,7 @@ This interaction showcases a recipe discovery card stack where users swipe cards
 
 **Edits Timer Slider Sheet Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1245/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/shots/1245/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Full flow on Refcat: Setting a timer &amp; clip length](https://refcat.app/en/library/apps/edits-1t1q53/flows/setting-a-timer-clip-length-1n0iig)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction showcases a camera timer setup inside a bottom sheet. Users can
 
 **Edits Zoom Curve Tab Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/1246/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/shots/1246/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Edits flows on Refcat](https://refcat.app/en/library/apps/edits-1t1q53)
 
 
 ```text
@@ -177,7 +177,7 @@ An instructional loop animation on an onboarding screen demonstrating card rearr
 
 **Edits Discard Menu Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1250-edits-discard-menu-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1250/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/shots/1250/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Edits flows on Refcat](https://refcat.app/en/library/apps/edits-1t1q53)
 
 
 ```text
@@ -329,7 +329,7 @@ Upon tapping the next button during onboarding, the interface transitions seamle
 
 **Airbnb Identity Verification Card Flip Scan Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/1262/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1262/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Verifying identity](https://refcat.app/en/library/apps/airbnb-9etocx/flows/verifying-identity-2qkmpv)
 
 
 ```text
@@ -390,7 +390,7 @@ Upon tapping the &#x27;Display Clock&#x27; button, the central clock preview car
 
 **Notion AI Sheet Intro Action Trail Transition**　 ·　 [Play video](../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1277/DESIGN.md) · [App design](../guides/apps/notion-486af5da/DESIGN.md)
+[Design guide](../guides/shots/1277/DESIGN.md) · [App design](../guides/apps/notion-486af5da/DESIGN.md) · [Full flow on Refcat: Asking Notion AI](https://refcat.app/en/library/apps/notion-1xqjqj/flows/asking-notion-ai-tcgbjq)
 
 
 ```text
@@ -409,7 +409,7 @@ An onboarding bottom sheet introduces Notion AI with a continuous, vertically sc
 
 **Apple iCloud Storage Icon Animation**　 ·　 [Play video](../library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/1267/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/1267/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -428,7 +428,7 @@ This interaction showcases a delightful idle animation on the iOS iCloud Manage 
 
 **Airbnb Quality Seal Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/1269/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1269/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -451,7 +451,7 @@ Brand Recognition, Emotional Reassurance &amp; Trust Signals
 
 **Lugg Get Started Icons Slide Up Transition**　 ·　 [Play video](../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1270/DESIGN.md) · [App design](../guides/apps/lugg-6f74dbca/DESIGN.md)
+[Design guide](../guides/shots/1270/DESIGN.md) · [App design](../guides/apps/lugg-6f74dbca/DESIGN.md) · [Lugg flows on Refcat](https://refcat.app/en/library/apps/lugg-13hou7)
 
 
 ```text

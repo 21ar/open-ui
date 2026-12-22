@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Uber Green CO2**　 ·　 [Play video](../library/by-app/Uber/shots/0008-uber-green-co2/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0008/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/0008/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Full flow on Refcat: Estimated CO2 saved](https://refcat.app/en/library/apps/uber-1katjn/flows/estimated-co2-saved-9pn9c4)
 
 
 ```text
@@ -44,7 +44,7 @@ The interaction begins with a dynamic intro animation where green leaves spiral 
 
 **World App Worldcoin Graph Interaction**　 ·　 [Play video](../library/by-app/World%20App/shots/0728-world-app-worldcoin-graph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0728/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
+[Design guide](../guides/shots/0728/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md) · [Full flow on Refcat: Worldcoin](https://refcat.app/en/library/apps/world-app-1oa9iw/flows/worldcoin-81xq41)
 
 
 ```text
@@ -63,7 +63,7 @@ This interaction demonstrates a highly responsive line graph scrubbing gesture. 
 
 **Queue Subscribe Podcast Logo Flip Animation**　 ·　 [Play video](../library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0724/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/0724/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Subscribing a podcast](https://refcat.app/en/library/apps/queue-1vco9d/flows/subscribing-a-podcast-105z3d)
 
 
 ```text
@@ -82,7 +82,7 @@ When the user taps the green &#x27;Subscribe&#x27; button, it transitions into a
 
 **Revolut Card Flip Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0711-revolut-card-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0711/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/0711/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -196,7 +196,7 @@ The interface presents a vertical list of years (&#x27;24, &#x27;23, &#x27;22) i
 
 **Apple Stocks Watch Graph Animation**　 ·　 [Play video](../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/video.mp4)　 ·　 960 × 960　 ·　 28.0 s
 
-[Design guide](../guides/shots/0638/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
+[Design guide](../guides/shots/0638/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md) · [Stocks flows on Refcat](https://refcat.app/en/library/apps/stocks-1m6r4e)
 
 
 ```text
@@ -219,7 +219,7 @@ Visual Storytelling
 
 **Apple Stocks Value Props Slide In Animation**　 ·　 [Play video](../library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/0591/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
+[Design guide](../guides/shots/0591/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md) · [Stocks flows on Refcat](https://refcat.app/en/library/apps/stocks-1m6r4e)
 
 
 ```text
@@ -257,7 +257,7 @@ This interaction showcases a highly polished fitness analytics graph. Users can 
 
 **CRED Campaign Title Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0537-cred-campaign-title-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0537/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0537/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -276,7 +276,7 @@ A promotional card features a looping text transition that alternates between tw
 
 **Apple Widget Resizing Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0504/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0504/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -314,7 +314,7 @@ Rotating the Digital Crown scrubs through time, triggering a synchronized visual
 
 **Google Fit Weekly Recap Story Sheet**　 ·　 [Play video](../library/by-app/Google%20Fit/shots/0468-google-fit-weekly-recap-story-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 16.1 s
 
-[Design guide](../guides/shots/0468/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
+[Design guide](../guides/shots/0468/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md) · [Google Fit flows on Refcat](https://refcat.app/en/library/apps/google-fit-kwirsi)
 
 
 ```text
@@ -333,7 +333,7 @@ This interaction showcases a weekly recap delivered via a story-style format ins
 
 **Google Fit Graph Interaction**　 ·　 [Play video](../library/by-app/Google%20Fit/shots/0467-google-fit-graph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0467/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
+[Design guide](../guides/shots/0467/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md) · [Google Fit flows on Refcat](https://refcat.app/en/library/apps/google-fit-kwirsi)
 
 
 ```text
@@ -352,7 +352,7 @@ This interaction demonstrates a highly responsive line graph scrubbing experienc
 
 **Nike Run Club Watch Start Workout Timer**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0435-nike-run-club-watch-start-workout-timer/video.mp4)　 ·　 960 × 960　 ·　 6.6 s
 
-[Design guide](../guides/shots/0435/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/shots/0435/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md) · [Nike Run Club flows on Refcat](https://refcat.app/en/library/apps/nike-run-club-np1d53)
 
 
 ```text
@@ -371,7 +371,7 @@ Upon tapping the prominent green &quot;START&quot; button, the circular button r
 
 **Apple Watch Solar Dial Watch Face**　 ·　 [Play video](../library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/video.mp4)　 ·　 960 × 960　 ·　 16.1 s
 
-[Design guide](../guides/shots/0428/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0428/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -409,7 +409,7 @@ This pricing screen features a dual-carousel layout where the top feature showca
 
 **Mymind Onboarding Story**　 ·　 [Play video](../library/by-app/Mymind/shots/0419-mymind-onboarding-story/video.mp4)　 ·　 2000 × 2000　 ·　 53.0 s
 
-[Design guide](../guides/shots/0419/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/shots/0419/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/mymind-cdv5qx/flows/onboarding-19s8fj)
 
 
 ```text
@@ -447,7 +447,7 @@ Swiping right on a to-do item triggers a checkmark animation within its circular
 
 **App Store Pool Store Page Header Asset Animation**　 ·　 [Play video](../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.6 s
 
-[Design guide](../guides/shots/2188/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
+[Design guide](../guides/shots/2188/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md) · [App Store flows on Refcat](https://refcat.app/en/library/apps/app-store-198gj9)
 
 
 ```text
@@ -466,7 +466,7 @@ In the top artwork hero area of the App Store product page for &#x27;Pool, the s
 
 **Wispr Flow Voice Keyboard Intro Animation**　 ·　 [Play video](../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.4 s
 
-[Design guide](../guides/shots/2171/DESIGN.md) · [App design](../guides/apps/wispr-flow-25b183db/DESIGN.md)
+[Design guide](../guides/shots/2171/DESIGN.md) · [App design](../guides/apps/wispr-flow-25b183db/DESIGN.md) · [Full flow on Refcat: Setting up keyboard](https://refcat.app/en/library/apps/wispr-flow-5cto6f/flows/setting-up-keyboard-1akbu9)
 
 
 ```text

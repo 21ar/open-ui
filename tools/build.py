@@ -58,6 +58,17 @@ def card(r,prefix='../'):
             +f'<a href="{prefix}browse/{r["page"]}#entry-{r["id"]}">{html.escape(r["t"])}</a></td>')
 def grid(items,prefix='../'):
     return '<table>\n'+''.join('<tr>'+''.join(card(r,prefix) for r in items[i:i+3])+'</tr>\n' for i in range(0,len(items),3))+'</table>\n\n'
+# Links to complete app flows on Refcat, keyed by app name and by collection/ID.
+refcat=json.loads(Path('tools/refcat.json').read_text())
+def refcat_apps(n):
+    return ' · '.join(f'[{platform}]({refcat["base"]}{path})' for platform,path in refcat['apps'].get(n,{}).items())
+def refcat_entry(r):
+    flow=refcat['flows'].get(r['k']+'/'+str(r['id']))
+    if flow:return f' · [Full flow on Refcat: {html.escape(flow[0])}]({refcat["base"]}{flow[1]})'
+    apps=refcat['apps'].get(r['n'])
+    if not apps:return ''
+    path=apps['Web'] if r['k']=='appsites' and 'Web' in apps else next(iter(apps.values()))
+    return f' · [{html.escape(r["n"])} flows on Refcat]({refcat["base"]}{path})'
 groups=collections.defaultdict(list)
 tags=collections.defaultdict(list)
 byapp=collections.defaultdict(list)
@@ -78,7 +89,7 @@ def entry(r):
     if r['code']:extra+=' Review the Swift example in library/'+r['code']+'.'
     if r['frames']:extra+=' Compare the storyboard frames in library/'+str(Path(r['frames'][0]).parent)+' and map the visual states.'
     out=f'## Entry {r["id"]}\n\n**{html.escape(r["t"])}**　 ·　 '+media(r['v'],'Play video')+f'　 ·　 {r["w"]} × {r["h"]}　 ·　 {r["s"]:.1f} s\n\n'
-    out+=f'[Design guide](../guides/{k}/{r["id"]}/DESIGN.md) · [App design](../guides/apps/{slug(r["n"])}/DESIGN.md)\n\n'
+    out+=f'[Design guide](../guides/{k}/{r["id"]}/DESIGN.md) · [App design](../guides/apps/{slug(r["n"])}/DESIGN.md){refcat_entry(r)}\n\n'
     if r['code']:out+=media(r['code'],'View Swift source')+'\n\n'
     if r['frames']:out+=' '.join(media(p,image(p,90)) for p in r['frames'])+'\n\n'
     out+=prompt(agent+f'Build an original version of “{r["t"]}” for my current project. Read {sections[k]} ID {r["id"]} in library/index/{k}.json and inspect library/{r["v"]}.'+extra+' Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.')
@@ -95,6 +106,7 @@ for k,group in groups.items():
 for n in sorted(set(names)|set(byapp)):
     text=home+logo(n,'../',76)+f'\n\n# {html.escape(n)}\n\n'
     text+=f'[Read DESIGN.md](../guides/apps/{slug(n)}/DESIGN.md)\n\n'
+    if refcat_apps(n):text+=f'Full flows on Refcat: {refcat_apps(n)}\n\n'
     text+=prompt(agent+f'Use guides/apps/{slug(n)}/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.')
     text+=grid(byapp[n]) if byapp[n] else 'No linked clips yet.\n'
     save(appfile(n),text)

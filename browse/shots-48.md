@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Loóna Intro**　 ·　 [Play video](../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0400/DESIGN.md) · [App design](../guides/apps/loo-na-f1c9be2b/DESIGN.md)
+[Design guide](../guides/shots/0400/DESIGN.md) · [App design](../guides/apps/loo-na-f1c9be2b/DESIGN.md) · [Loóna flows on Refcat](https://refcat.app/en/library/apps/loona-1es6s5)
 
 
 ```text
@@ -63,7 +63,7 @@ In this onboarding screen, dragging the slider thumb across five discrete steps 
 
 **Loóna Setup Escapes Progress**　 ·　 [Play video](../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4)　 ·　 2000 × 2000　 ·　 15.8 s
 
-[Design guide](../guides/shots/0402/DESIGN.md) · [App design](../guides/apps/loo-na-f1c9be2b/DESIGN.md)
+[Design guide](../guides/shots/0402/DESIGN.md) · [App design](../guides/apps/loo-na-f1c9be2b/DESIGN.md) · [Full flow on Refcat: Escapes](https://refcat.app/en/library/apps/loona-1es6s5/flows/escapes-1db1nt)
 
 
 ```text
@@ -82,7 +82,7 @@ This onboarding setup screen features a series of stacked progress bars that loa
 
 **Klima Intro Swipes**　 ·　 [Play video](../library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/0403/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md)
+[Design guide](../guides/shots/0403/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md) · [Klima flows on Refcat](https://refcat.app/en/library/apps/klima-1w6cqc)
 
 
 ```text
@@ -101,7 +101,7 @@ This onboarding flow guides users through Klima&#x27;s features using a horizont
 
 **Corner Intro Background Shuffle**　 ·　 [Play video](../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0404/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md)
+[Design guide](../guides/shots/0404/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md) · [Corner flows on Refcat](https://refcat.app/en/library/apps/corner-1l2mmr)
 
 
 ```text
@@ -139,7 +139,7 @@ A vertical scroll picker designed for selecting workout types. As the user scrol
 
 **Elevate Matched Tick Animation**　 ·　 [Play video](../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0408/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/0408/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 
 ```text
@@ -158,7 +158,7 @@ The animation begins on a dark purple background with subtle glowing particles. 
 
 **Elevate Streak Animation**　 ·　 [Play video](../library/by-app/Elevate/shots/0409-elevate-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0409/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/0409/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Full flow on Refcat: Daily streak](https://refcat.app/en/library/apps/elevate-1s02t5/flows/daily-streak-1kxfko)
 
 
 ```text
@@ -177,7 +177,7 @@ The animation starts with a full-screen transition revealing a success badge. Th
 
 **Elevate Workout Pull String Interaction**　 ·　 [Play video](../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.7 s
 
-[Design guide](../guides/shots/0411/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/0411/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 
 ```text
@@ -215,7 +215,7 @@ When the user taps a color option in the theme picker, a checkmark animates to t
 
 **Arc Search Scroll Morph**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0414-arc-search-scroll-morph/video.mp4)　 ·　 2000 × 2000　 ·　 8.5 s
 
-[Design guide](../guides/shots/0414/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0414/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 
 ```text
@@ -234,7 +234,7 @@ In Arc Search, scrolling through the autocomplete suggestions list dynamically u
 
 **CRED Distance Picker Slider**　 ·　 [Play video](../library/by-app/CRED/shots/0415-cred-distance-picker-slider/video.mp4)　 ·　 2000 × 2000　 ·　 17.3 s
 
-[Design guide](../guides/shots/0415/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0415/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -272,7 +272,7 @@ This onboarding flow features a vertical scroll picker for entering height, weig
 
 **CRED Loading Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0417-cred-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0417/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0417/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -291,7 +291,7 @@ This loading screen features a sleek, dark-mode isometric illustration of a spee
 
 **CRED Tyre Slider**　 ·　 [Play video](../library/by-app/CRED/shots/0418-cred-tyre-slider/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0418/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0418/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -310,7 +310,7 @@ This onboarding screen features a custom slider for selecting the number of tyre
 
 **Mymind Share Sheet Interstitial Nudge**　 ·　 [Play video](../library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0420/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/shots/0420/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md) · [Mymind flows on Refcat](https://refcat.app/en/library/apps/mymind-cdv5qx)
 
 
 ```text
@@ -329,7 +329,7 @@ When the user taps the mymind icon in the iOS share sheet, a full-screen interst
 
 **Mymind Spaces Color Picker**　 ·　 [Play video](../library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0421/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/shots/0421/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md) · [Full flow on Refcat: Creating a space](https://refcat.app/en/library/apps/mymind-cdv5qx/flows/creating-a-space-19d2ux)
 
 
 ```text
@@ -348,7 +348,7 @@ This color picker interaction features a ring of small color swatches surroundin
 
 **Mymind Tab Icon Animation**　 ·　 [Play video](../library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0422/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/shots/0422/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md) · [Mymind flows on Refcat](https://refcat.app/en/library/apps/mymind-cdv5qx)
 
 
 ```text
@@ -386,7 +386,7 @@ This interaction showcases the vertical scrolling navigation within the Apple Wa
 
 **Ladder Send Cheers Interaction**　 ·　 [Play video](../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0425/DESIGN.md) · [App design](../guides/apps/ladder-0bf3d1de/DESIGN.md)
+[Design guide](../guides/shots/0425/DESIGN.md) · [App design](../guides/apps/ladder-0bf3d1de/DESIGN.md) · [Full flow on Refcat: Sending a cheer](https://refcat.app/en/library/apps/ladder-126500/flows/sending-a-cheer-816o5p)
 
 
 ```text
@@ -424,7 +424,7 @@ This interaction features a vertical wheel picker designed for selecting Pokémo
 
 **Nike Run Club Watch End Workout**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0431-nike-run-club-watch-end-workout/video.mp4)　 ·　 960 × 960　 ·　 16.1 s
 
-[Design guide](../guides/shots/0431/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/shots/0431/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md) · [Nike Run Club flows on Refcat](https://refcat.app/en/library/apps/nike-run-club-np1d53)
 
 
 ```text
@@ -443,7 +443,7 @@ The interaction begins with an active workout screen on Apple Watch. Swiping fro
 
 **Apple AirPods Pro Noise Control Slider Settings**　 ·　 [Play video](../library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0432/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0432/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text

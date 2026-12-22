@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Nike Run Club Distance Input Sheet**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0259-nike-run-club-distance-input-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0259/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/shots/0259/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md) · [Full flow on Refcat: Starting a run (distance)](https://refcat.app/en/library/apps/nike-run-club-np1d53/flows/starting-a-run-distance-h77k9g)
 
 
 ```text
@@ -44,7 +44,7 @@ Tapping the distance input field triggers a full-screen bottom sheet that slides
 
 **Nike Run Club Difficult Slider**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0261-nike-run-club-difficult-slider/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0261/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/shots/0261/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md) · [Nike Run Club flows on Refcat](https://refcat.app/en/library/apps/nike-run-club-np1d53)
 
 
 ```text
@@ -63,7 +63,7 @@ This interaction features a horizontal slider at the bottom of the screen used t
 
 **Instagram Achievement**　 ·　 [Play video](../library/by-app/Instagram/shots/0263-instagram-achievement/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0263/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0263/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text
@@ -101,7 +101,7 @@ This onboarding flow uses a horizontal carousel transition to guide users throug
 
 **Duolingo Loading Music Course**　 ·　 [Play video](../library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0265/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0265/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -120,7 +120,7 @@ Upon tapping the Music course card, the app transitions to a dark loading screen
 
 **Duolingo Loading Language**　 ·　 [Play video](../library/by-app/Duolingo/shots/0266-duolingo-loading-language/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0266/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0266/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Adding a course (language)](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/adding-a-course-language-2s2od3)
 
 
 ```text
@@ -139,7 +139,7 @@ Upon tapping a course card, the app transitions to a dark loading screen. The ce
 
 **Duolingo Try Super Page**　 ·　 [Play video](../library/by-app/Duolingo/shots/0268-duolingo-try-super-page/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0268/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0268/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Subscribing to Super Duolingo](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/subscribing-to-super-duolingo-qh5kzk)
 
 
 ```text
@@ -158,7 +158,7 @@ This interaction showcases the Duolingo Super subscription upsell screen. The la
 
 **Duolingo Loading Math Course**　 ·　 [Play video](../library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/0269/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0269/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Adding a course (math)](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/adding-a-course-math-17jpd2)
 
 
 ```text
@@ -177,7 +177,7 @@ Upon tapping the Math course icon, the app transitions to a dark loading screen.
 
 **Duolingo Create Avatar Page**　 ·　 [Play video](../library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0270/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0270/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Creating an avatar](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/creating-an-avatar-1i2rhm)
 
 
 ```text
@@ -196,7 +196,7 @@ This interaction showcases Duolingo&#x27;s avatar creator. Tapping different cus
 
 **Duolingo Create Avatar Sheet**　 ·　 [Play video](../library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0272/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0272/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Creating an avatar](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/creating-an-avatar-1i2rhm)
 
 
 ```text
@@ -215,7 +215,7 @@ When the user taps the empty avatar silhouette on their profile page, a bottom s
 
 **Duolingo Lesson Complete State**　 ·　 [Play video](../library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0273/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0273/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-1pkvnp)
 
 
 ```text
@@ -234,7 +234,7 @@ Upon completing a lesson, the screen transitions to a celebratory state. The mai
 
 **Duolingo Streak Commit and Rewards**　 ·　 [Play video](../library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/video.mp4)　 ·　 2000 × 2000　 ·　 16.9 s
 
-[Design guide](../guides/shots/0274/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0274/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -253,7 +253,7 @@ This flow guides users through confirming their daily streak, setting a commitme
 
 **Duolingo Allow Notifications Sheet**　 ·　 [Play video](../library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0275/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0275/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -272,7 +272,7 @@ Upon tapping a lesson node, a bottom sheet slides up from the bottom of the scre
 
 **Duolingo 5 in a Row**　 ·　 [Play video](../library/by-app/Duolingo/shots/0276-duolingo-5-in-a-row/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/0276/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0276/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -291,7 +291,7 @@ The Duolingo mascot, Duo, performs a joyful celebratory jump in the center of th
 
 **Duolingo Math Slider**　 ·　 [Play video](../library/by-app/Duolingo/shots/0277-duolingo-math-slider/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0277/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0277/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Math](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/math-l203i6)
 
 
 ```text
@@ -348,7 +348,7 @@ Upon launching the app, a sleek black splash screen initiates a staggered fade-i
 
 **Not Boring Calculator Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.8 s
 
-[Design guide](../guides/shots/0287/DESIGN.md) · [App design](../guides/apps/not-boring-calculator-430043ca/DESIGN.md)
+[Design guide](../guides/shots/0287/DESIGN.md) · [App design](../guides/apps/not-boring-calculator-430043ca/DESIGN.md) · [Not Boring Calculator flows on Refcat](https://refcat.app/en/library/apps/not-boring-calculator-1otb5c)
 
 
 ```text
@@ -367,7 +367,7 @@ This interaction showcases a playful and bold calculator display. When the user 
 
 **Duolingo Play Notes Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 73.3 s
 
-[Design guide](../guides/shots/0288/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0288/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -424,7 +424,7 @@ When the player taps a &#x27;FIX&#x27; button at the bottom of the screen, the c
 
 **Telegram Emoji Menu**　 ·　 [Play video](../library/by-app/Telegram/shots/0291-telegram-emoji-menu/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0291/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0291/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Telegram flows on Refcat](https://refcat.app/en/library/apps/telegram-ukgqev)
 
 
 ```text
@@ -443,7 +443,7 @@ This interaction showcases Telegram&#x27;s context menu and reaction system. A l
 
 **Telegram Chat Emoji Reaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0292/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0292/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Telegram flows on Refcat](https://refcat.app/en/library/apps/telegram-ukgqev)
 
 
 ```text

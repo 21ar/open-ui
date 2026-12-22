@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Instagram Add Note**　 ·　 [Play video](../library/by-app/Instagram/shots/0226-instagram-add-note/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0226/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0226/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Adding a note](https://refcat.app/en/library/apps/instagram-ze848y/flows/adding-a-note-1dosdp)
 
 
 ```text
@@ -158,7 +158,7 @@ When entering the selection or edit mode in Apple Shortcuts, the grid of shortcu
 
 **Bloom Splash**　 ·　 [Play video](../library/by-app/Bloom/shots/0235-bloom-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0235/DESIGN.md) · [App design](../guides/apps/bloom-3ef84d55/DESIGN.md)
+[Design guide](../guides/shots/0235/DESIGN.md) · [App design](../guides/apps/bloom-3ef84d55/DESIGN.md) · [Bloom flows on Refcat](https://refcat.app/en/library/apps/bloom-1y6cmb)
 
 
 ```text
@@ -177,7 +177,7 @@ The splash screen starts with a minimalist logo. The central flower icon within 
 
 **Tiimo Onboarding**　 ·　 [Play video](../library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 15.3 s
 
-[Design guide](../guides/shots/0237/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/shots/0237/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/tiimo-434zup/flows/onboarding-q6yhsc)
 
 
 ```text
@@ -333,7 +333,7 @@ An automatic, looping vector animation cycles through a series of surreal, hand-
 
 **ID Splash Permission Popup**　 ·　 [Play video](../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0249/DESIGN.md) · [App design](../guides/apps/id-89f89c02/DESIGN.md)
+[Design guide](../guides/shots/0249/DESIGN.md) · [App design](../guides/apps/id-89f89c02/DESIGN.md) · [ID flows on Refcat](https://refcat.app/en/library/apps/id-18rbw0)
 
 
 ```text
@@ -390,7 +390,7 @@ When a user taps a map pin, a detailed bottom sheet slides up from the bottom of
 
 **Bump Splash**　 ·　 [Play video](../library/by-app/Bump/shots/0253-bump-splash/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0253/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/shots/0253/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md) · [Bump flows on Refcat](https://refcat.app/en/library/apps/bump-p3cuhw)
 
 
 ```text
@@ -409,7 +409,7 @@ Upon launching the app, a dynamic onboarding intro sequence begins automatically
 
 **Any Distance Splash**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0254-any-distance-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0254/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/shots/0254/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md) · [Any Distance flows on Refcat](https://refcat.app/en/library/apps/any-distance-1kvb80)
 
 
 ```text
@@ -428,7 +428,7 @@ The interaction begins with a dark splash screen featuring a glowing, stylized 3
 
 **Product Hunt Pulse Story**　 ·　 [Play video](../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/video.mp4)　 ·　 2000 × 2000　 ·　 36.8 s
 
-[Design guide](../guides/shots/0255/DESIGN.md) · [App design](../guides/apps/product-hunt-5e991566/DESIGN.md)
+[Design guide](../guides/shots/0255/DESIGN.md) · [App design](../guides/apps/product-hunt-5e991566/DESIGN.md) · [Product Hunt flows on Refcat](https://refcat.app/en/library/apps/product-hunt-16bwlr)
 
 
 ```text
@@ -447,7 +447,7 @@ The interaction begins with a tap on a featured story card, triggering a loading
 
 **CRED Invite Card Gyroscope**　 ·　 [Play video](../library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0257/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0257/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text

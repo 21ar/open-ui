@@ -120,7 +120,7 @@ Geist&#x27;s identity system for Anthropic pairs high-contrast humanist hand-dra
 
 **PayPal by Pentagram**　 ·　 [Play video](../library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4)　 ·　 1920 × 1920　 ·　 11.1 s
 
-[Design guide](../guides/motion/052/DESIGN.md) · [App design](../guides/apps/paypal-559ef554/DESIGN.md)
+[Design guide](../guides/motion/052/DESIGN.md) · [App design](../guides/apps/paypal-559ef554/DESIGN.md) · [PayPal flows on Refcat](https://refcat.app/en/library/apps/paypal-sgrtfb)
 
 
 ```text
@@ -158,7 +158,7 @@ Pentagram&#x27;s visual identity for TwelveLabs centers on a digital horse mark 
 
 **Superhuman by Smith &amp; Diction**　 ·　 [Play video](../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4)　 ·　 1920 × 1920　 ·　 18.0 s
 
-[Design guide](../guides/motion/050/DESIGN.md) · [App design](../guides/apps/superhuman-0fb885d7/DESIGN.md)
+[Design guide](../guides/motion/050/DESIGN.md) · [App design](../guides/apps/superhuman-0fb885d7/DESIGN.md) · [Superhuman flows on Refcat](https://refcat.app/en/library/apps/superhuman-ruzv5g)
 
 
 ```text
@@ -177,7 +177,7 @@ Superhuman&#x27;s visual system centers around an iconic chevron-and-sphere moti
 
 **Lovable by Primary**　 ·　 [Play video](../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4)　 ·　 1920 × 1920　 ·　 16.1 s
 
-[Design guide](../guides/motion/049/DESIGN.md) · [App design](../guides/apps/lovable-8e519ea9/DESIGN.md)
+[Design guide](../guides/motion/049/DESIGN.md) · [App design](../guides/apps/lovable-8e519ea9/DESIGN.md) · [Lovable flows on Refcat](https://refcat.app/en/library/apps/lovable-ia1a50)
 
 
 ```text
@@ -215,7 +215,7 @@ Built around a deep forest green and cream palette accented with vibrant neon to
 
 **Expensify by The Collected Works**　 ·　 [Play video](../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4)　 ·　 1920 × 1920　 ·　 20.0 s
 
-[Design guide](../guides/motion/047/DESIGN.md) · [App design](../guides/apps/expensify-33b2d6e0/DESIGN.md)
+[Design guide](../guides/motion/047/DESIGN.md) · [App design](../guides/apps/expensify-33b2d6e0/DESIGN.md) · [Expensify flows on Refcat](https://refcat.app/en/library/apps/expensify-1ip9ve)
 
 
 ```text
@@ -253,7 +253,7 @@ Duffle relies on vibrant saturated purple and stark black-and-white typography t
 
 **Cofounder by Altalogy**　 ·　 [Play video](../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4)　 ·　 1920 × 1920　 ·　 13.2 s
 
-[Design guide](../guides/motion/045/DESIGN.md) · [App design](../guides/apps/cofounder-99d3de58/DESIGN.md)
+[Design guide](../guides/motion/045/DESIGN.md) · [App design](../guides/apps/cofounder-99d3de58/DESIGN.md) · [Cofounder flows on Refcat](https://refcat.app/en/library/apps/cofounder-1hf8y5)
 
 
 ```text
@@ -272,7 +272,7 @@ Cofounder pairs hand-painted, storybook sunflower motifs with sharp editorial ty
 
 **Fauna Robotics by O0**　 ·　 [Play video](../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/video.mp4)　 ·　 1920 × 1920　 ·　 15.2 s
 
-[Design guide](../guides/motion/044/DESIGN.md) · [App design](../guides/apps/fauna-robotics-a3c50b5c/DESIGN.md)
+[Design guide](../guides/motion/044/DESIGN.md) · [App design](../guides/apps/fauna-robotics-a3c50b5c/DESIGN.md) · [Fauna Robotics flows on Refcat](https://refcat.app/en/library/apps/fauna-robotics-1mwotc)
 
 
 ```text
@@ -329,7 +329,7 @@ Reactor is built around a heavy squared archway monogram that oscillates between
 
 **Calendly by Smith &amp; Diction**　 ·　 [Play video](../library/by-app/Calendly/motion/041-calendly-by-smith-diction/video.mp4)　 ·　 1920 × 1920　 ·　 10.1 s
 
-[Design guide](../guides/motion/041/DESIGN.md) · [App design](../guides/apps/calendly-0d7a676c/DESIGN.md)
+[Design guide](../guides/motion/041/DESIGN.md) · [App design](../guides/apps/calendly-0d7a676c/DESIGN.md) · [Calendly flows on Refcat](https://refcat.app/en/library/apps/calendly-1qh4qb)
 
 
 ```text
@@ -348,7 +348,7 @@ Calendly&#x27;s identity builds around a nested circular &#x27;C&#x27; mark, sof
 
 **Replit by Oddfellows**　 ·　 [Play video](../library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4)　 ·　 1920 × 1920　 ·　 60.0 s
 
-[Design guide](../guides/motion/040/DESIGN.md) · [App design](../guides/apps/replit-8f5d7a29/DESIGN.md)
+[Design guide](../guides/motion/040/DESIGN.md) · [App design](../guides/apps/replit-8f5d7a29/DESIGN.md) · [Replit flows on Refcat](https://refcat.app/en/library/apps/replit-1h9nho)
 
 
 ```text
@@ -367,7 +367,7 @@ Built around a connected node-and-block motif, the identity combines a bold sans
 
 **Yazio by Koto**　 ·　 [Play video](../library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 12.8 s
 
-[Design guide](../guides/motion/039/DESIGN.md) · [App design](../guides/apps/yazio-ff6e02ae/DESIGN.md)
+[Design guide](../guides/motion/039/DESIGN.md) · [App design](../guides/apps/yazio-ff6e02ae/DESIGN.md) · [Yazio flows on Refcat](https://refcat.app/en/library/apps/yazio-n7ky7z)
 
 
 ```text
@@ -386,7 +386,7 @@ Koto rebrands nutrition app Yazio around an energetic monster mascot that bounce
 
 **Coda by Koto**　 ·　 [Play video](../library/by-app/Coda/motion/038-coda-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 14.6 s
 
-[Design guide](../guides/motion/038/DESIGN.md) · [App design](../guides/apps/coda-9a476090/DESIGN.md)
+[Design guide](../guides/motion/038/DESIGN.md) · [App design](../guides/apps/coda-9a476090/DESIGN.md) · [Coda flows on Refcat](https://refcat.app/en/library/apps/coda-la0u30)
 
 
 ```text
@@ -405,7 +405,7 @@ Coda&#x27;s identity system centers around soft, pillowy squircle geometry that 
 
 **Salesforce by Athletics**　 ·　 [Play video](../library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4)　 ·　 1920 × 1920　 ·　 15.1 s
 
-[Design guide](../guides/motion/037/DESIGN.md) · [App design](../guides/apps/salesforce-5f4b3e9b/DESIGN.md)
+[Design guide](../guides/motion/037/DESIGN.md) · [App design](../guides/apps/salesforce-5f4b3e9b/DESIGN.md) · [Salesforce flows on Refcat](https://refcat.app/en/library/apps/salesforce-av53ei)
 
 
 ```text
@@ -443,7 +443,7 @@ The visual identity centers on translucent rounded rectangles, iridescent glass 
 
 **Amazon by Koto**　 ·　 [Play video](../library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 12.6 s
 
-[Design guide](../guides/motion/035/DESIGN.md) · [App design](../guides/apps/amazon-74c0fda1/DESIGN.md)
+[Design guide](../guides/motion/035/DESIGN.md) · [App design](../guides/apps/amazon-74c0fda1/DESIGN.md) · [Amazon flows on Refcat](https://refcat.app/en/library/apps/amazon-1e7gc1)
 
 
 ```text

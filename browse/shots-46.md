@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Duolingo ABC Get Started**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/0333/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/shots/0333/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Duolingo ABC flows on Refcat](https://refcat.app/en/library/apps/duolingo-abc-1ht9te)
 
 
 ```text
@@ -44,7 +44,7 @@ The onboarding flow begins with a lively splash screen that transitions to a cle
 
 **Duolingo ABC Loading and Permission Popup**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0334/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/shots/0334/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Duolingo ABC flows on Refcat](https://refcat.app/en/library/apps/duolingo-abc-1ht9te)
 
 
 ```text
@@ -63,7 +63,7 @@ The interaction begins with a loading screen where the Duolingo mascot gently wi
 
 **LookUp Notification Time Curve Picker**　 ·　 [Play video](../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0336/DESIGN.md) · [App design](../guides/apps/lookup-0b247a49/DESIGN.md)
+[Design guide](../guides/shots/0336/DESIGN.md) · [App design](../guides/apps/lookup-0b247a49/DESIGN.md) · [LookUp flows on Refcat](https://refcat.app/en/library/apps/lookup-1qhlqc)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction replaces a standard time picker with a custom wave curve repres
 
 **Arc Search Incognito Toggle**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0337/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0337/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Full flow on Refcat: Switching to incognito mode](https://refcat.app/en/library/apps/arc-search-1enriz/flows/switching-to-incognito-mode-cx1m5d)
 
 
 ```text
@@ -143,7 +143,7 @@ Upon tapping the watched button, a bottom sheet slides up to prompt a movie revi
 
 **Apple AirPods Pro Noise Control Slider**　 ·　 [Play video](../library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/0342/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0342/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -314,7 +314,7 @@ The interaction begins with a compact progress bar displaying &#x27;81%&#x27; at
 
 **Shop Get Started Intro**　 ·　 [Play video](../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4)　 ·　 2000 × 2000　 ·　 10.5 s
 
-[Design guide](../guides/shots/0354/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/shots/0354/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Shop flows on Refcat](https://refcat.app/en/library/apps/shop-11qegk)
 
 
 ```text
@@ -337,7 +337,7 @@ Trust, Engagement, Memorable
 
 **Shop Add to Cart Interaction**　 ·　 [Play video](../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/video.mp4)　 ·　 1080 × 1080　 ·　 3.5 s
 
-[Design guide](../guides/shots/0355/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/shots/0355/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Full flow on Refcat: Adding to cart](https://refcat.app/en/library/apps/shop-11qegk/flows/adding-to-cart-12se2e)
 
 
 ```text
@@ -356,7 +356,7 @@ Upon tapping the &#x27;Add to cart&#x27; button, the button text quickly fades o
 
 **Endel Intro**　 ·　 [Play video](../library/by-app/Endel/shots/0356-endel-intro/video.mp4)　 ·　 2000 × 2000　 ·　 31.9 s
 
-[Design guide](../guides/shots/0356/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/shots/0356/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md) · [Endel flows on Refcat](https://refcat.app/en/library/apps/endel-1a91gk)
 
 
 ```text
@@ -375,7 +375,7 @@ The onboarding flow uses a series of minimalist, dark-themed screens to introduc
 
 **Endel Splash**　 ·　 [Play video](../library/by-app/Endel/shots/0357-endel-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0357/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/shots/0357/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md) · [Endel flows on Refcat](https://refcat.app/en/library/apps/endel-1a91gk)
 
 
 ```text
@@ -394,7 +394,7 @@ Upon launching the app, a dark splash screen displays a staggered, elegant fade-
 
 **Elevate Workout Detail Morph**　 ·　 [Play video](../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0358/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/0358/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 
 ```text
@@ -413,7 +413,7 @@ Upon tapping a workout card, the card morphs and expands to occupy the entire sc
 
 **Elevate Math Workout Input**　 ·　 [Play video](../library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4)　 ·　 2000 × 2000　 ·　 18.2 s
 
-[Design guide](../guides/shots/0359/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/0359/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 
 ```text
@@ -432,7 +432,7 @@ Upon entering a correct answer, the input number is instantly enclosed in a gree
 
 **Elevate Correct Animation**　 ·　 [Play video](../library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0360/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/0360/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 
 ```text
@@ -451,7 +451,7 @@ Upon tapping submit on a correct answer, the input field flashes green before ex
 
 **Elevate Explain Sheet to Page Conversation**　 ·　 [Play video](../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4)　 ·　 2000 × 2000　 ·　 19.6 s
 
-[Design guide](../guides/shots/0361/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/0361/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 
 ```text
@@ -470,7 +470,7 @@ Upon tapping the &#x27;Tell Me More&#x27; button, the dark purple game screen is
 
 **Asana Animated Emoji in Comments**　 ·　 [Play video](../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4)　 ·　 2000 × 2000　 ·　 6.9 s
 
-[Design guide](../guides/shots/0362/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
+[Design guide](../guides/shots/0362/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md) · [Asana flows on Refcat](https://refcat.app/en/library/apps/asana-xepoue)
 
 
 ```text

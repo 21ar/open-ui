@@ -8,6 +8,10 @@ This Cloud checkout runs the builder before commits that change the indexes. In 
 
 GitHub Actions rebuilds the directory and gallery pages after index changes on main. Edit the indexes or builder instead of editing generated pages in browse. Private library prompts require an agent with existing access to this repository.
 
+## Refcat links
+
+`tools/refcat.json` links apps and entries to [Refcat](https://refcat.app), which shows complete app flows screen by screen. `apps` maps an app name to its page per platform. `flows` maps a collection and ID to the flow that covers the same task. Both hold paths relative to `base`. Remove a line to drop its link. Apps without a match are left out.
+
 ## Archive notes
 
 The original inventory lacked 25 shot IDs, one app site and four app records compared with the source counters. Shared media is stored once. Snippets 002, 015, 022 and 056 use default thumbnails because their two-second previews were empty. App names inferred from titles carry the `app_inferred` flag.

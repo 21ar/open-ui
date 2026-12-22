@@ -44,7 +44,7 @@ When switching between different time ranges, the line graph smoothly morphs its
 
 **Bump Friend Scratch Map Switch Interaction**　 ·　 [Play video](../library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/0769/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/shots/0769/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md) · [Full flow on Refcat: Scratch map](https://refcat.app/en/library/apps/bump-p3cuhw/flows/scratch-map-zafukb)
 
 
 ```text
@@ -63,7 +63,7 @@ When the user taps the central &#x27;Friend Map&#x27; button, it initiates a hig
 
 **Spotify Podcast Card Preview Sound Wave Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0768/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/0768/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: Podcast detail](https://refcat.app/en/library/apps/spotify-ab0nul/flows/podcast-detail-14ch7f)
 
 
 ```text
@@ -82,7 +82,7 @@ When the user taps the preview episode button on a podcast card, the card expand
 
 **CRED Wallet Card Morph**　 ·　 [Play video](../library/by-app/CRED/shots/0766-cred-wallet-card-morph/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0766/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0766/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -124,7 +124,7 @@ Engagement, Playful, Confidence
 
 **X Swipe to Like and Bookmark Interaction**　 ·　 [Play video](../library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/video.mp4)　 ·　 1280 × 1280　 ·　 5.4 s
 
-[Design guide](../guides/shots/0798/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/0798/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [Full flow on Refcat: Saving a post to bookmarks](https://refcat.app/en/library/apps/x-136jg9/flows/saving-a-post-to-bookmarks-15egol)
 
 
 ```text
@@ -162,7 +162,7 @@ This interaction features a horizontal day-timer progress bar. When dragged or s
 
 **Things 3 Intro Logo Animation**　 ·　 [Play video](../library/by-app/Things%203/shots/0775-things-3-intro-logo-animation/video.mp4)　 ·　 1280 × 1280　 ·　 4.9 s
 
-[Design guide](../guides/shots/0775/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md)
+[Design guide](../guides/shots/0775/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md) · [Things 3 flows on Refcat](https://refcat.app/en/library/apps/things-3-1yn810)
 
 
 ```text
@@ -200,7 +200,7 @@ An elegant empty state screen for Microsoft Excel notifications featuring a loop
 
 **Family Floating Navbar More and Back Interaction**　 ·　 [Play video](../library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/video.mp4)　 ·　 1280 × 1280　 ·　 5.6 s
 
-[Design guide](../guides/shots/0777/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0777/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -219,7 +219,7 @@ This interaction showcases a fluid transition within a floating bottom navigatio
 
 **Family QR Pixels Radius Slider**　 ·　 [Play video](../library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/video.mp4)　 ·　 1280 × 1280　 ·　 4.8 s
 
-[Design guide](../guides/shots/0778/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0778/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Customizing a QR code](https://refcat.app/en/library/apps/family-1wvope/flows/customizing-a-qr-code-zsvb35)
 
 
 ```text
@@ -257,7 +257,7 @@ An empty state illustration featuring a stylized dog listening to music. The dog
 
 **Family Approvals Empty State Floating Lock Animation**　 ·　 [Play video](../library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/video.mp4)　 ·　 1280 × 1280　 ·　 4.8 s
 
-[Design guide](../guides/shots/0780/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0780/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Approvals](https://refcat.app/en/library/apps/family-1wvope/flows/approvals-wcxp0v)
 
 
 ```text
@@ -276,7 +276,7 @@ An empty state screen for approvals features a central lock illustration with a 
 
 **Apple Arcade Splash Logo Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/video.mp4)　 ·　 1280 × 1280　 ·　 2.2 s
 
-[Design guide](../guides/shots/0781/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0781/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -299,7 +299,7 @@ Brand Recognition, Attention, Memorable
 
 **Family QR Logo 3D Rotate Color Pulse Interaction**　 ·　 [Play video](../library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/video.mp4)　 ·　 1280 × 1280　 ·　 11.9 s
 
-[Design guide](../guides/shots/0782/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0782/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Customizing a QR code](https://refcat.app/en/library/apps/family-1wvope/flows/customizing-a-qr-code-zsvb35)
 
 
 ```text
@@ -318,7 +318,7 @@ This interaction showcases a dynamic QR code on a dark background. The central l
 
 **Family QR Color Slider**　 ·　 [Play video](../library/by-app/Family/shots/0783-family-qr-color-slider/video.mp4)　 ·　 1280 × 1280　 ·　 6.9 s
 
-[Design guide](../guides/shots/0783/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0783/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Customizing a QR code](https://refcat.app/en/library/apps/family-1wvope/flows/customizing-a-qr-code-zsvb35)
 
 
 ```text
@@ -337,7 +337,7 @@ In this customization screen, dragging the slider handle across the vibrant grad
 
 **Family Pocket Card Subtle Character Animation**　 ·　 [Play video](../library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/video.mp4)　 ·　 1280 × 1280　 ·　 5.0 s
 
-[Design guide](../guides/shots/0784/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0784/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -356,7 +356,7 @@ A promotional card for &#x27;Pocket&#x27; features a delightful idle animation o
 
 **Family Graph Up Down Arrow Animation**　 ·　 [Play video](../library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/video.mp4)　 ·　 1280 × 1280　 ·　 4.1 s
 
-[Design guide](../guides/shots/0785/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0785/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -375,7 +375,7 @@ When dragging or scrubbing across the Ethereum price chart, the price and percen
 
 **Family QR Swipe Color Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/video.mp4)　 ·　 1280 × 1280　 ·　 9.5 s
 
-[Design guide](../guides/shots/0786/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0786/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Customizing a QR code](https://refcat.app/en/library/apps/family-1wvope/flows/customizing-a-qr-code-zsvb35)
 
 
 ```text
@@ -394,7 +394,7 @@ In the Family app&#x27;s receive screen, swiping horizontally across the QR code
 
 **Zomato Delivery Bike Icon Animation**　 ·　 [Play video](../library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/video.mp4)　 ·　 1280 × 1280　 ·　 2.8 s
 
-[Design guide](../guides/shots/0787/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/0787/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Full flow on Refcat: Delivery](https://refcat.app/en/library/apps/zomato-1idksl/flows/delivery-q9a75s)
 
 
 ```text
@@ -470,7 +470,7 @@ The interaction showcases a premium feature carousel within a dating app. Trigge
 
 **Apple Touch and Hold Gesture**　 ·　 [Play video](../library/by-app/Apple/shots/0796-apple-touch-and-hold-gesture/video.mp4)　 ·　 2000 × 2000　 ·　 16.4 s
 
-[Design guide](../guides/shots/0796/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0796/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text

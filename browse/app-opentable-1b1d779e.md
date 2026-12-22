@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/opentable-1b1d779e/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/opentable-jiucgh) · [Android](https://refcat.app/en/library/apps/opentable-ro9rl6) · [Web](https://refcat.app/en/library/apps/opentable-1qem77)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/opentable-1b1d779e/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

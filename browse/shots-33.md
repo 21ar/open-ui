@@ -44,7 +44,7 @@ This interaction showcases an automated onboarding or feature introduction seque
 
 **Amie Pricing**　 ·　 [Play video](../library/by-app/Amie/shots/0319-amie-pricing/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0319/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0319/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Amie flows on Refcat](https://refcat.app/en/library/apps/amie-1j0kr5)
 
 
 ```text
@@ -101,7 +101,7 @@ When the user presses and holds the stop button, a circular progress ring draws 
 
 **Nike Run Club Achievements**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0260-nike-run-club-achievements/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/0260/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/shots/0260/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md) · [Full flow on Refcat: Achievements](https://refcat.app/en/library/apps/nike-run-club-np1d53/flows/achievements-sdnll2)
 
 
 ```text
@@ -120,7 +120,7 @@ In the Nike Run Club app, tapping an achievement card from a horizontal carousel
 
 **Shazam Dynamic Island Listening**　 ·　 [Play video](../library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0232/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
+[Design guide](../guides/shots/0232/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md) · [Full flow on Refcat: Listening to a song](https://refcat.app/en/library/apps/shazam-1y7jgi/flows/listening-to-a-song-1jk1cc)
 
 
 ```text
@@ -139,7 +139,7 @@ While Shazam listens in the background, the Dynamic Island displays an active st
 
 **Airbnb Gift Feature Intro Card Split Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 1.2 s
 
-[Design guide](../guides/shots/2150/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/2150/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -177,7 +177,7 @@ On the readiness screen, a dark-themed semi-circular gauge features an animated 
 
 **CRED Printing Tickets Shuffle Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/shots/2121/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/2121/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -196,7 +196,7 @@ Upon completing a ticket transaction on CRED, the primary action button transiti
 
 **Revolut RevPoints Feature Coachmark Border Pulse Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.8 s
 
-[Design guide](../guides/shots/2118/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2118/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -215,7 +215,7 @@ The interaction begins with a full-screen modal overlay introducing the RevPoint
 
 **Duolingo Family Plan Free Super Comparison Table Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.9 s
 
-[Design guide](../guides/shots/2083/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2083/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -291,7 +291,7 @@ The onboarding experience of Mindllama features a card carousel with cute mascot
 
 **Claude Voice Selection Border Pulse Interaction**　 ·　 [Play video](../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.8 s
 
-[Design guide](../guides/shots/2055/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md)
+[Design guide](../guides/shots/2055/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md) · [Full flow on Refcat: Choosing an AI voice](https://refcat.app/en/library/apps/claude-135czv/flows/choosing-an-ai-voice-1f94xu)
 
 
 ```text
@@ -310,7 +310,7 @@ In the Claude voice settings screen, swiping through the voice options centers e
 
 **Opal Code Copied Text Pop Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/2049/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/2049/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text
@@ -405,7 +405,7 @@ Upon tapping the Next Round button, the quiz screen smoothly transitions to the 
 
 **Grok Tool Connected Pulse Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.3 s
 
-[Design guide](../guides/shots/1991/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1991/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -424,7 +424,7 @@ When connecting a service like Gmail to Grok, a modal sheet displays the service
 
 **Duolingo Duo Cup Suit Reveal Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.0 s
 
-[Design guide](../guides/shots/1980/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1980/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -462,7 +462,7 @@ On an invite code passcode screen, a 3D rubber duck floatie mascot drifts across
 
 **Instagram Instant Feature Coachmark Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.8 s
 
-[Design guide](../guides/shots/1962/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/1962/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text

@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Airbnb Listing Onboarding Setup Home Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0623-airbnb-listing-onboarding-setup-home-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0623/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0623/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Creating a listing](https://refcat.app/en/library/apps/airbnb-9etocx/flows/creating-a-listing-v48dvp)
 
 
 ```text
@@ -234,7 +234,7 @@ This interaction showcases the effort rating slider in Apple Fitness. Tapping th
 
 **Craft Background Preset Selection Sheet**　 ·　 [Play video](../library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0651/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/shots/0651/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md) · [Craft flows on Refcat](https://refcat.app/en/library/apps/craft-1dgndz)
 
 
 ```text
@@ -253,7 +253,7 @@ When a user taps a preset card within the bottom sheet, the document background 
 
 **Craft Zoom Slider Interaction**　 ·　 [Play video](../library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/0652/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/shots/0652/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md) · [Craft flows on Refcat](https://refcat.app/en/library/apps/craft-1dgndz)
 
 
 ```text
@@ -272,7 +272,7 @@ In the Craft document editor, tapping the zoom action reveals a horizontal slide
 
 **Zomato AR Intro Sheet**　 ·　 [Play video](../library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0653/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/0653/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -291,7 +291,7 @@ This interaction features an onboarding bottom sheet introducing an Augmented Re
 
 **Google Home Looking for Devices Animation**　 ·　 [Play video](../library/by-app/Google%20Home/shots/0655-google-home-looking-for-devices-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.9 s
 
-[Design guide](../guides/shots/0655/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
+[Design guide](../guides/shots/0655/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md) · [Full flow on Refcat: Adding a device](https://refcat.app/en/library/apps/google-home-lzs86k/flows/adding-a-device-1peqr7)
 
 
 ```text
@@ -310,7 +310,7 @@ An abstract geometric illustration representing smart home devices animates in a
 
 **Google Home Welcome Screen Animation**　 ·　 [Play video](../library/by-app/Google%20Home/shots/0656-google-home-welcome-screen-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0656/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
+[Design guide](../guides/shots/0656/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md) · [Google Home flows on Refcat](https://refcat.app/en/library/apps/google-home-lzs86k)
 
 
 ```text
@@ -329,7 +329,7 @@ The onboarding screen features a central vector illustration composed of minimal
 
 **Google Home Location Access Animation**　 ·　 [Play video](../library/by-app/Google%20Home/shots/0657-google-home-location-access-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0657/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
+[Design guide](../guides/shots/0657/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md) · [Google Home flows on Refcat](https://refcat.app/en/library/apps/google-home-lzs86k)
 
 
 ```text
@@ -348,7 +348,7 @@ This onboarding screen uses a clean, looping vector illustration to explain loca
 
 **Swiggy Location Unavailable Empty Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0658/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0658/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -367,7 +367,7 @@ An empathetic and delightful empty state animation featuring a burger mascot on 
 
 **Threads Swipe to Like Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0659/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/0659/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Full flow on Refcat: Liking a thread](https://refcat.app/en/library/apps/threads-dnrq/flows/liking-a-thread-jpee35)
 
 
 ```text
@@ -386,7 +386,7 @@ Swiping left on a post card reveals a hidden red heart icon on the left margin. 
 
 **Phantom Splash to Welcome**　 ·　 [Play video](../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/0660/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md)
+[Design guide](../guides/shots/0660/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md) · [Phantom flows on Refcat](https://refcat.app/en/library/apps/phantom-z7i7v5)
 
 
 ```text
@@ -405,7 +405,7 @@ The interaction begins on a solid purple splash screen featuring the white Phant
 
 **Endel Premium Screen Animation**　 ·　 [Play video](../library/by-app/Endel/shots/0661-endel-premium-screen-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0661/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/shots/0661/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md) · [Full flow on Refcat: Subscribing to premium](https://refcat.app/en/library/apps/endel-1a91gk/flows/subscribing-to-premium-18rc2d)
 
 
 ```text
@@ -443,7 +443,7 @@ This interaction showcases a clean, minimal text transition at the start of an o
 
 **Threads Invite Card 3D Spin Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.2 s
 
-[Design guide](../guides/shots/0667/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/0667/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Full flow on Refcat: Inviting friends](https://refcat.app/en/library/apps/threads-dnrq/flows/inviting-friends-1l875y)
 
 
 ```text

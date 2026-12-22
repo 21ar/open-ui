@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Uber Splash**　 ·　 [Play video](../library/by-app/Uber/shots/0063-uber-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/0063/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/0063/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Uber flows on Refcat](https://refcat.app/en/library/apps/uber-1katjn)
 
 
 ```text
@@ -44,7 +44,7 @@ The interaction begins on a black splash screen featuring two vertical white lin
 
 **Mymind Serendipity Waitlist**　 ·　 [Play video](../library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/video.mp4)　 ·　 2000 × 2000　 ·　 15.9 s
 
-[Design guide](../guides/shots/0056/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/shots/0056/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md) · [Full flow on Refcat: Serendipity](https://refcat.app/en/library/apps/mymind-cdv5qx/flows/serendipity-8n0pit)
 
 
 ```text
@@ -82,7 +82,7 @@ At the top of an onboarding bottom sheet, the central app icon performs a snappy
 
 **Cash App Lock Card Interaction**　 ·　 [Play video](../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4)　 ·　 1500 × 1500　 ·　 9.0 s
 
-[Design guide](../guides/shots/2182/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
+[Design guide](../guides/shots/2182/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md) · [Full flow on Refcat: Locking a card](https://refcat.app/en/library/apps/cash-app-10uieb/flows/locking-a-card-1jhcsa)
 
 
 ```text
@@ -101,7 +101,7 @@ Tapping the card lock button dims the card surface and displays a centered lock 
 
 **Swiggy Gourmet Header Dish Carousel Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.3 s
 
-[Design guide](../guides/shots/2180/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/2180/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -120,7 +120,7 @@ In the Swiggy Gourmet header, an automated continuous carousel displays small di
 
 **Wabi Assistant Icons Shuffle Copy Prompt Interaction**　 ·　 [Play video](../library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.4 s
 
-[Design guide](../guides/shots/2177/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/2177/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 
 ```text
@@ -196,7 +196,7 @@ On the Lab screen of a running fitness app, an ECG heartbeat waveform traces smo
 
 **Revolut Feature Buttons Coachmark Border Pulse Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2117-revolut-feature-buttons-coachmark-border-pulse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.8 s
 
-[Design guide](../guides/shots/2117/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2117/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -215,7 +215,7 @@ This onboarding sequence introduces the app&#x27;s core features by cycling thro
 
 **Stoic Feeling Story Interaction**　 ·　 [Play video](../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/0026/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md)
+[Design guide](../guides/shots/0026/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md) · [Stoic flows on Refcat](https://refcat.app/en/library/apps/stoic-1u0bez)
 
 
 ```text
@@ -234,7 +234,7 @@ When a user selects a mood category using the face icons at the top, the corresp
 
 **CRED Autopay Bills Stack Animation**　 ·　 [Play video](../library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.5 s
 
-[Design guide](../guides/shots/2107/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/2107/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -272,7 +272,7 @@ In this destination selector, items are arranged in a vertical list where only t
 
 **Netflix Poster Reflection on Bottom Tabs Interaction**　 ·　 [Play video](../library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.4 s
 
-[Design guide](../guides/shots/2099/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/shots/2099/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md) · [Netflix flows on Refcat](https://refcat.app/en/library/apps/netflix-11cucm)
 
 
 ```text
@@ -329,7 +329,7 @@ During onboarding, headline copy types onto the screen over a soft cloud backgro
 
 **X Tabs Text Morph Swipe Interaction**　 ·　 [Play video](../library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.1 s
 
-[Design guide](../guides/shots/2045/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/2045/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text
@@ -386,7 +386,7 @@ An update pop-up dismisses to trigger a receipt paper printing reveal from the t
 
 **Grok Connect Tools Logo Carousel Spin Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.3 s
 
-[Design guide](../guides/shots/1990/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1990/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -451,7 +451,7 @@ Engagement, Clarity, Progress, Delight, Memorability.
 
 **XChat Logo Color Change on Tap Interaction**　 ·　 [Play video](../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.8 s
 
-[Design guide](../guides/shots/1961/DESIGN.md) · [App design](../guides/apps/xchat-7bc83212/DESIGN.md)
+[Design guide](../guides/shots/1961/DESIGN.md) · [App design](../guides/apps/xchat-7bc83212/DESIGN.md) · [XChat flows on Refcat](https://refcat.app/en/library/apps/xchat-zjw8sk)
 
 
 ```text
@@ -470,7 +470,7 @@ On the onboarding screen of XChat, tapping triggers a synchronized color transit
 
 **Grok App Icons in Sheet Arc Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1952/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/1952/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text

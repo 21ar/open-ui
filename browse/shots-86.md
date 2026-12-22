@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **ChatGPT Model Intensity Slider Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2053-chatgpt-model-intensity-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.7 s
 
-[Design guide](../guides/shots/2053/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/2053/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 
 ```text
@@ -44,7 +44,7 @@ An interactive model selection slider expands above the keyboard with a frosted 
 
 **Swiggy DineCash Hero Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/2044-swiggy-dinecash-hero-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.2 s
 
-[Design guide](../guides/shots/2044/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/2044/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -63,7 +63,7 @@ On screen load, a large 3D hexagonal DineCash rupee badge smoothly scales down a
 
 **X Money Intro Sequence Animation**　 ·　 [Play video](../library/by-app/X/shots/2038-x-money-intro-sequence-animation/video.mp4)　 ·　 2160 × 2160　 ·　 24.1 s
 
-[Design guide](../guides/shots/2038/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/2038/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text
@@ -82,7 +82,7 @@ An automated product showcase walkthrough for X Money that cycles through key fi
 
 **Brilliant Choose Voice Interaction**　 ·　 [Play video](../library/by-app/Brilliant/shots/2037-brilliant-choose-voice-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 14.6 s
 
-[Design guide](../guides/shots/2037/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/2037/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Brilliant flows on Refcat](https://refcat.app/en/library/apps/brilliant-1apmv7)
 
 
 ```text
@@ -101,7 +101,7 @@ During onboarding, selecting a voice style causes the green animated mascot badg
 
 **Duolingo Lighting Mascot Score Increase Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2032-duolingo-lighting-mascot-score-increase-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.2 s
 
-[Design guide](../guides/shots/2032/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2032/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Score information](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/score-information-1ngxys)
 
 
 ```text
@@ -120,7 +120,7 @@ A post-lesson score celebration begins with Duo the owl charging up with an elec
 
 **Duolingo Chef Kiss Mascot Zero Mistakes Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2031-duolingo-chef-kiss-mascot-zero-mistakes-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/2031/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2031/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -139,7 +139,7 @@ Upon finishing a flawless lesson, Duo the owl in a chef hat animates with a chef
 
 **Duolingo Shocked Mascot Zero Mistakes Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2030-duolingo-shocked-mascot-zero-mistakes-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.6 s
 
-[Design guide](../guides/shots/2030/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2030/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -158,7 +158,7 @@ Following lesson completion, the Duolingo mascot drops in with an exaggerated sh
 
 **Duolingo Yelling Mascot Perfect Lesson Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2029-duolingo-yelling-mascot-perfect-lesson-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/2029/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2029/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-1pkvnp)
 
 
 ```text
@@ -177,7 +177,7 @@ Upon completing a perfect lesson, Duo the owl animates with an explosive celebra
 
 **Duolingo Foam Finger Mascot Combo Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2028-duolingo-foam-finger-mascot-combo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/2028/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2028/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -196,7 +196,7 @@ Following lesson completion, the screen transitions to a combo celebration scree
 
 **Duolingo Strong Lighting Mascot Combo Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2027-duolingo-strong-lighting-mascot-combo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.4 s
 
-[Design guide](../guides/shots/2027/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2027/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -215,7 +215,7 @@ Upon achieving a combo streak, the Duolingo owl mascot undergoes an energetic po
 
 **Duolingo Day 3 Notepad in Fire Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2026-duolingo-day-3-notepad-in-fire-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/2026/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2026/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -234,7 +234,7 @@ A streak celebration screen begins with an inactive grey flame and counter incre
 
 **Duolingo Strong Mascot Perfect Lesson Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2025-duolingo-strong-mascot-perfect-lesson-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/2025/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2025/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-1pkvnp)
 
 
 ```text
@@ -272,7 +272,7 @@ Tapping the Unbox Filter button triggers a 3D box animation where the top flaps 
 
 **Duolingo Tap Chest Open Card Spin Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/2005-duolingo-tap-chest-open-card-spin-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.3 s
 
-[Design guide](../guides/shots/2005/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2005/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -291,7 +291,7 @@ When the user taps to upgrade or open a chest, the chest reacts with bouncy spri
 
 **Stoic Slider**　 ·　 [Play video](../library/by-app/Stoic/shots/0002-stoic-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0002/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md)
+[Design guide](../guides/shots/0002/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md) · [Stoic flows on Refcat](https://refcat.app/en/library/apps/stoic-1u0bez)
 
 
 ```text
@@ -348,7 +348,7 @@ On the initial splash screen of the Sixtep app, abstract white blocks expand int
 
 **Not Boring Weather Cloudburst Pop Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Weather/shots/1983-not-boring-weather-cloudburst-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.6 s
 
-[Design guide](../guides/shots/1983/DESIGN.md) · [App design](../guides/apps/not-boring-weather-9a3b2e9f/DESIGN.md)
+[Design guide](../guides/shots/1983/DESIGN.md) · [App design](../guides/apps/not-boring-weather-9a3b2e9f/DESIGN.md) · [Not Boring Weather flows on Refcat](https://refcat.app/en/library/apps/not-boring-weather-gz3wxo)
 
 
 ```text
@@ -367,7 +367,7 @@ This interaction showcases the transition into &#x27;Cloudburst&#x27;, a hidden 
 
 **Apple Sports Fifa Group Stage Timeline Interaction**　 ·　 [Play video](../library/by-app/Apple%20Sports/shots/1979-apple-sports-fifa-group-stage-timeline-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.8 s
 
-[Design guide](../guides/shots/1979/DESIGN.md) · [App design](../guides/apps/apple-sports-13b2ca22/DESIGN.md)
+[Design guide](../guides/shots/1979/DESIGN.md) · [App design](../guides/apps/apple-sports-13b2ca22/DESIGN.md) · [Apple Sports flows on Refcat](https://refcat.app/en/library/apps/apple-sports-10go1m)
 
 
 ```text
@@ -386,7 +386,7 @@ In the Apple Sports app, tapping between the tournament stage tabs (GS, R32, R16
 
 **Duolingo League Results Leaderboard Animation Sequence**　 ·　 [Play video](../library/by-app/Duolingo/shots/1943-duolingo-league-results-leaderboard-animation-sequence/video.mp4)　 ·　 2160 × 2160　 ·　 13.5 s
 
-[Design guide](../guides/shots/1943/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1943/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Leaderboard](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/leaderboard-1hkay4)
 
 
 ```text
@@ -405,7 +405,7 @@ The sequence begins with an animated league results intro card that slides out t
 
 **CRED Card Value Props Story Morph Sequence Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1941-cred-card-value-props-story-morph-sequence-animation/video.mp4)　 ·　 2160 × 2160　 ·　 29.9 s
 
-[Design guide](../guides/shots/1941/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1941/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -443,7 +443,7 @@ An auto-playing, looping intro animation on a financial onboarding screen. The c
 
 **CRED Voucher Claim Now Button Tap Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1913-cred-voucher-claim-now-button-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.0 s
 
-[Design guide](../guides/shots/1913/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1913/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Vouchers](https://refcat.app/en/library/apps/cred-14f7c5/flows/vouchers-cph98p)
 
 
 ```text
@@ -462,7 +462,7 @@ Upon tapping the &#x27;Claim Now&#x27; button, the button briefly scales down to
 
 **CRED Voucher Claimed Tap Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1912-cred-voucher-claimed-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 20.6 s
 
-[Design guide](../guides/shots/1912/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1912/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Vouchers](https://refcat.app/en/library/apps/cred-14f7c5/flows/vouchers-cph98p)
 
 
 ```text

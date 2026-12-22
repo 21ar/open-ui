@@ -44,7 +44,7 @@ This interaction simulates clearing a layer of powdered sugar or snow from a sur
 
 **Apple iCloud+ Cloud To App Icons Morph Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.9 s
 
-[Design guide](../guides/appsites/099/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/appsites/099/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Full flow on Refcat: iCloud+](https://refcat.app/en/library/apps/apple-cs8lll/flows/icloud-81ldmn)
 
 
 ```text
@@ -63,7 +63,7 @@ On Apple&#x27;s iCloud+ webpage, a central 3D translucent blue cloud illustratio
 
 **Apple iPad Mini Pencil Color Reveal Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/appsites/098/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/appsites/098/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -215,7 +215,7 @@ On Super Random Studio&#x27;s interactive site, a detailed 3D/skeuomorphic recei
 
 **Atlas Card Zoom Morph Text Animation**　 ·　 [Play video](../library/by-app/Atlas%20Card/appsites/039-atlas-card-zoom-morph-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/appsites/039/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md)
+[Design guide](../guides/appsites/039/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md) · [Atlas Card flows on Refcat](https://refcat.app/en/library/apps/atlas-card-1c06qt)
 
 
 ```text
@@ -234,7 +234,7 @@ On the mobile web hero section of Atlas Card, a floating card initially displays
 
 **Linear Plan Compass Horizontal Scroll Interaction**　 ·　 [Play video](../library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/appsites/038/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
+[Design guide](../guides/appsites/038/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md) · [Full flow on Refcat: Plan](https://refcat.app/en/library/apps/linear-18wsw3/flows/plan-zhsq0n)
 
 
 ```text
@@ -253,7 +253,7 @@ On Linear&#x27;s mobile product page for Linear Plan, a futuristic curved horizo
 
 **Cash App 3D Card Spin on Scroll Interaction**　 ·　 [Play video](../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.0 s
 
-[Design guide](../guides/appsites/037/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
+[Design guide](../guides/appsites/037/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md) · [Cash App flows on Refcat](https://refcat.app/en/library/apps/cash-app-17ghnv)
 
 
 ```text
@@ -272,7 +272,7 @@ On design.cash.app, scrolling vertically navigates through a stack of custom Cas
 
 **Apple iPhone Air Hand Slide Hold Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/036-apple-iphone-air-hand-slide-hold-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/appsites/036/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/appsites/036/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -291,7 +291,7 @@ On a mobile web product landing page, a rendered showcase introduces the &#x27;i
 
 **Cursor Year in Review Timeline Animations**　 ·　 [Play video](../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4)　 ·　 2160 × 2160　 ·　 131.1 s
 
-[Design guide](../guides/appsites/035/DESIGN.md) · [App design](../guides/apps/cursor-2239943c/DESIGN.md)
+[Design guide](../guides/appsites/035/DESIGN.md) · [App design](../guides/apps/cursor-2239943c/DESIGN.md) · [Cursor flows on Refcat](https://refcat.app/en/library/apps/cursor-1sqsro)
 
 
 ```text
@@ -329,7 +329,7 @@ On Todd Hamilton&#x27;s portfolio site, project previews are framed inside a 3D 
 
 **Cash App Canvas Scroll Interaction**　 ·　 [Play video](../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.2 s
 
-[Design guide](../guides/appsites/033/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
+[Design guide](../guides/appsites/033/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md) · [Cash App flows on Refcat](https://refcat.app/en/library/apps/cash-app-17ghnv)
 
 
 ```text
@@ -367,7 +367,7 @@ On a landing page showcase, multiple email notification cards float into view fr
 
 **Framer Awards 3D Cash Spin Animation**　 ·　 [Play video](../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.7 s
 
-[Design guide](../guides/appsites/031/DESIGN.md) · [App design](../guides/apps/framer-acb2c480/DESIGN.md)
+[Design guide](../guides/appsites/031/DESIGN.md) · [App design](../guides/apps/framer-acb2c480/DESIGN.md) · [Full flow on Refcat: Site awards](https://refcat.app/en/library/apps/framer-p6lfut/flows/site-awards-17cyjg)
 
 
 ```text
@@ -386,7 +386,7 @@ A promotional hero card featuring a 3D animated ring of US dollar bills rotating
 
 **Rivian Modes Swipe Morph to Scenes Interaction**　 ·　 [Play video](../library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.0 s
 
-[Design guide](../guides/appsites/030/DESIGN.md) · [App design](../guides/apps/rivian-5087aa0e/DESIGN.md)
+[Design guide](../guides/appsites/030/DESIGN.md) · [App design](../guides/apps/rivian-5087aa0e/DESIGN.md) · [Rivian flows on Refcat](https://refcat.app/en/library/apps/rivian-n12m1j)
 
 
 ```text
@@ -443,7 +443,7 @@ On Shopify&#x27;s Winter &#x27;26 Edition landing page, scrolling down drives a 
 
 **Framer 3D Shinny Coin Flip Animation**　 ·　 [Play video](../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.1 s
 
-[Design guide](../guides/appsites/027/DESIGN.md) · [App design](../guides/apps/framer-acb2c480/DESIGN.md)
+[Design guide](../guides/appsites/027/DESIGN.md) · [App design](../guides/apps/framer-acb2c480/DESIGN.md) · [Framer flows on Refcat](https://refcat.app/en/library/apps/framer-p6lfut)
 
 
 ```text
@@ -462,7 +462,7 @@ A sleek, metallic 3D gold coin featuring the Framer logo continuously rotates ar
 
 **Atlas Card Header Video Zoom Transitions**　 ·　 [Play video](../library/by-app/Atlas%20Card/appsites/026-atlas-card-header-video-zoom-transitions/video.mp4)　 ·　 2160 × 2160　 ·　 22.4 s
 
-[Design guide](../guides/appsites/026/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md)
+[Design guide](../guides/appsites/026/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md) · [Atlas Card flows on Refcat](https://refcat.app/en/library/apps/atlas-card-1c06qt)
 
 
 ```text

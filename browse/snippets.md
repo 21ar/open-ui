@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Voice Cards Character Drop**　 ·　 [Play video](../library/by-app/Brilliant/snippets/169-voice-cards-character-drop-speak-interaction/video.mp4)　 ·　 1042 × 1188　 ·　 8.8 s
 
-[Design guide](../guides/snippets/169/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/snippets/169/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Brilliant flows on Refcat](https://refcat.app/en/library/apps/brilliant-1apmv7)
 
 [View Swift source](../library/by-app/Brilliant/snippets/169-voice-cards-character-drop-speak-interaction/source.swift)
 
@@ -46,7 +46,7 @@ Two tall grey cards named Melodic and Deep sit side by side above a Voice on swi
 
 **Stat Discs Pop and Coin Flip**　 ·　 [Play video](../library/by-app/ChatGPT/snippets/168-stat-discs-pop-coin-flip-animation/video.mp4)　 ·　 1180 × 2284　 ·　 9.9 s
 
-[Design guide](../guides/snippets/168/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/snippets/168/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 [View Swift source](../library/by-app/ChatGPT/snippets/168-stat-discs-pop-coin-flip-animation/source.swift)
 
@@ -92,7 +92,7 @@ On a dark screen sit two totals side by side, Total Debits and Total Credits, ea
 
 **Recovery Card Shrink to Lock Tile**　 ·　 [Play video](../library/by-app/Family/snippets/166-recovery-card-shrink-to-lock-tile-interaction/video.mp4)　 ·　 1180 × 1792　 ·　 6.3 s
 
-[Design guide](../guides/snippets/166/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/snippets/166/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 [View Swift source](../library/by-app/Family/snippets/166-recovery-card-shrink-to-lock-tile-interaction/source.swift)
 
@@ -113,7 +113,7 @@ A purple card lists twelve example words in two numbered columns, with a purple 
 
 **Priority Picker Blur Popup**　 ·　 [Play video](../library/by-app/Linear/snippets/165-priority-picker-blur-popup-interaction/video.mp4)　 ·　 1180 × 1404　 ·　 6.0 s
 
-[Design guide](../guides/snippets/165/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
+[Design guide](../guides/snippets/165/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md) · [Full flow on Refcat: Selecting a priority](https://refcat.app/en/library/apps/linear-1clze7/flows/selecting-a-priority-5ipb4h)
 
 [View Swift source](../library/by-app/Linear/snippets/165-priority-picker-blur-popup-interaction/source.swift)
 
@@ -134,7 +134,7 @@ A dark editor shows an issue title and a row of small chips above a strip of too
 
 **Plus Menu Section Expand**　 ·　 [Play video](../library/by-app/Crouton/snippets/164-plus-menu-section-expand-pill-insert-interaction/video.mp4)　 ·　 1180 × 1348　 ·　 8.0 s
 
-[Design guide](../guides/snippets/164/DESIGN.md) · [App design](../guides/apps/crouton-2964bdf3/DESIGN.md)
+[Design guide](../guides/snippets/164/DESIGN.md) · [App design](../guides/apps/crouton-2964bdf3/DESIGN.md) · [Crouton flows on Refcat](https://refcat.app/en/library/apps/crouton-1y1own)
 
 [View Swift source](../library/by-app/Crouton/snippets/164-plus-menu-section-expand-pill-insert-interaction/source.swift)
 
@@ -201,7 +201,7 @@ Motivation, Elevates Perceived Value, Emotional Connection
 
 **Invite Ticket 3D Spin**　 ·　 [Play video](../library/by-app/Threads/snippets/161-invite-ticket-3d-spin-interaction/video.mp4)　 ·　 1150 × 1760　 ·　 31.2 s
 
-[Design guide](../guides/snippets/161/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/snippets/161/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 [View Swift source](../library/by-app/Threads/snippets/161-invite-ticket-3d-spin-interaction/source.swift)
 
@@ -264,7 +264,7 @@ A white panel shows a sleep symbol, the title Sleep enough and a small ring besi
 
 **Feed Title Parallax Page Swipe Interaction**　 ·　 [Play video](../library/by-app/Reddit/snippets/158-feed-title-parallax-page-swipe-interaction/video.mp4)　 ·　 1180 × 1984　 ·　 8.8 s
 
-[Design guide](../guides/snippets/158/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/snippets/158/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md) · [Reddit flows on Refcat](https://refcat.app/en/library/apps/reddit-l6gl15)
 
 [View Swift source](../library/by-app/Reddit/snippets/158-feed-title-parallax-page-swipe-interaction/source.swift)
 
@@ -348,7 +348,7 @@ A green disk grows out of nothing on a pale screen, with an added amount of 2.5 
 
 **Outline Trace To Solid Mark Animation**　 ·　 [Play video](../library/by-app/Google%20Arts%20%26%20Culture/snippets/154-outline-trace-to-solid-mark-animation/video.mp4)　 ·　 490 × 956　 ·　 13.4 s
 
-[Design guide](../guides/snippets/154/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
+[Design guide](../guides/snippets/154/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md) · [Google Arts &amp; Culture flows on Refcat](https://refcat.app/en/library/apps/google-arts-culture-15p9mg)
 
 [View Swift source](../library/by-app/Google%20Arts%20%26%20Culture/snippets/154-outline-trace-to-solid-mark-animation/source.swift)
 
@@ -369,7 +369,7 @@ On a warm brown gradient, thin pale lines begin drawing a mark made of a ring, a
 
 **Clip Length Ruler Countdown Segments Interaction**　 ·　 [Play video](../library/by-app/Edits/snippets/153-clip-length-ruler-countdown-segments-interaction/video.mp4)　 ·　 1180 × 1034　 ·　 8.6 s
 
-[Design guide](../guides/snippets/153/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/snippets/153/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Full flow on Refcat: Setting a timer &amp; clip length](https://refcat.app/en/library/apps/edits-1t1q53/flows/setting-a-timer-clip-length-1n0iig)
 
 [View Swift source](../library/by-app/Edits/snippets/153-clip-length-ruler-countdown-segments-interaction/source.swift)
 
@@ -390,7 +390,7 @@ A dark panel titled Timer shows a Clip length reading of 600s above a long ruler
 
 **Prompt Card Row Tilt Snap Swipe Interaction**　 ·　 [Play video](../library/by-app/Wabi/snippets/152-prompt-card-row-tilt-snap-swipe-interaction/video.mp4)　 ·　 1180 × 704　 ·　 6.4 s
 
-[Design guide](../guides/snippets/152/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/snippets/152/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 [View Swift source](../library/by-app/Wabi/snippets/152-prompt-card-row-tilt-snap-swipe-interaction/source.swift)
 
@@ -453,7 +453,7 @@ Stacked orange bars fill a black screen, one per hour, each as wide as that hour
 
 **Date Mode Tabs Dissolve Interaction**　 ·　 [Play video](../library/by-app/Canopi/snippets/149-date-mode-tabs-dissolve-interaction/video.mp4)　 ·　 1140 × 842　 ·　 4.4 s
 
-[Design guide](../guides/snippets/149/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
+[Design guide](../guides/snippets/149/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md) · [Canopi flows on Refcat](https://refcat.app/en/library/apps/canopi-achal9)
 
 [View Swift source](../library/by-app/Canopi/snippets/149-date-mode-tabs-dissolve-interaction/source.swift)
 
@@ -516,7 +516,7 @@ A dark card holds a large disc that slowly turns, with a tray of five small colo
 
 **Listening Capsule Waveform Bars Interaction**　 ·　 [Play video](../library/by-app/Shazam/snippets/146-listening-capsule-waveform-bars-interaction/video.mp4)　 ·　 1180 × 320　 ·　 11.8 s
 
-[Design guide](../guides/snippets/146/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
+[Design guide](../guides/snippets/146/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md) · [Full flow on Refcat: Listening to a song](https://refcat.app/en/library/apps/shazam-1y7jgi/flows/listening-to-a-song-1jk1cc)
 
 [View Swift source](../library/by-app/Shazam/snippets/146-listening-capsule-waveform-bars-interaction/source.swift)
 

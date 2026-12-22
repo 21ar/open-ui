@@ -24,7 +24,7 @@ Select an image for the video or a title for its prompt.
 
 **Grok App Launch Fade Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/storyboards/049/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/storyboards/049/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 [<img src="../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S1.png" width="90" alt="Preview">](../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S1.png) [<img src="../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S2.png" width="90" alt="Preview">](../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S2.png) [<img src="../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S3.png" width="90" alt="Preview">](../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S3.png) [<img src="../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S4.png" width="90" alt="Preview">](../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S4.png) [<img src="../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S5.png" width="90" alt="Preview">](../library/by-app/Grok/storyboards/049-grok-app-launch-fade-interaction/S5.png)
 
@@ -93,7 +93,7 @@ Attention, Memorable
 
 **Mymind Splash Intro Animation**　 ·　 [Play video](../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.7 s
 
-[Design guide](../guides/storyboards/063/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/storyboards/063/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md) · [Mymind flows on Refcat](https://refcat.app/en/library/apps/mymind-cdv5qx)
 
 [<img src="../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S1.png" width="90" alt="Preview">](../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S1.png) [<img src="../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S2.png" width="90" alt="Preview">](../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S2.png) [<img src="../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S3.png" width="90" alt="Preview">](../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S3.png) [<img src="../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S4.png" width="90" alt="Preview">](../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S4.png) [<img src="../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S5.png" width="90" alt="Preview">](../library/by-app/Mymind/storyboards/063-mymind-splash-intro-animation/S5.png)
 
@@ -116,7 +116,7 @@ Focus, Clarity, Recognition, Trust, Delight.
 
 **Lovi Splash Logo Animation**　 ·　 [Play video](../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/storyboards/064/DESIGN.md) · [App design](../guides/apps/lovi-b3f343f5/DESIGN.md)
+[Design guide](../guides/storyboards/064/DESIGN.md) · [App design](../guides/apps/lovi-b3f343f5/DESIGN.md) · [Lovi flows on Refcat](https://refcat.app/en/library/apps/lovi-86z1un)
 
 [<img src="../library/by-app/Lovi/storyboards/064-lovi-splash-logo-animation/S1.png" width="90" alt="Preview">](../library/by-app/Lovi/storyboards/064-lovi-splash-logo-animation/S1.png) [<img src="../library/by-app/Lovi/storyboards/064-lovi-splash-logo-animation/S2.png" width="90" alt="Preview">](../library/by-app/Lovi/storyboards/064-lovi-splash-logo-animation/S2.png) [<img src="../library/by-app/Lovi/storyboards/064-lovi-splash-logo-animation/S3.png" width="90" alt="Preview">](../library/by-app/Lovi/storyboards/064-lovi-splash-logo-animation/S3.png) [<img src="../library/by-app/Lovi/storyboards/064-lovi-splash-logo-animation/S4.png" width="90" alt="Preview">](../library/by-app/Lovi/storyboards/064-lovi-splash-logo-animation/S4.png)
 
@@ -139,7 +139,7 @@ Curiosity, Recognition, Trust, Engagement, Delight.
 
 **ChatGPT Your Year Chat Stats Flip Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.5 s
 
-[Design guide](../guides/storyboards/066/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/storyboards/066/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 [<img src="../library/by-app/ChatGPT/storyboards/066-chatgpt-your-year-chat-stats-flip-animation/S1.png" width="90" alt="Preview">](../library/by-app/ChatGPT/storyboards/066-chatgpt-your-year-chat-stats-flip-animation/S1.png) [<img src="../library/by-app/ChatGPT/storyboards/066-chatgpt-your-year-chat-stats-flip-animation/S2.png" width="90" alt="Preview">](../library/by-app/ChatGPT/storyboards/066-chatgpt-your-year-chat-stats-flip-animation/S2.png) [<img src="../library/by-app/ChatGPT/storyboards/066-chatgpt-your-year-chat-stats-flip-animation/S3.png" width="90" alt="Preview">](../library/by-app/ChatGPT/storyboards/066-chatgpt-your-year-chat-stats-flip-animation/S3.png) [<img src="../library/by-app/ChatGPT/storyboards/066-chatgpt-your-year-chat-stats-flip-animation/S4.png" width="90" alt="Preview">](../library/by-app/ChatGPT/storyboards/066-chatgpt-your-year-chat-stats-flip-animation/S4.png)
 
@@ -208,7 +208,7 @@ Clarity, Progress, Confidence, Recognition, Reassurance.
 
 **Oura Splash Morph to Intro Animation**　 ·　 [Play video](../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/storyboards/061/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
+[Design guide](../guides/storyboards/061/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md) · [Oura flows on Refcat](https://refcat.app/en/library/apps/oura-bwkkzg)
 
 [<img src="../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S1.png" width="90" alt="Preview">](../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S1.png) [<img src="../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S2.png" width="90" alt="Preview">](../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S2.png) [<img src="../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S3.png" width="90" alt="Preview">](../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S3.png) [<img src="../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S4.png" width="90" alt="Preview">](../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S4.png) [<img src="../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S5.png" width="90" alt="Preview">](../library/by-app/Oura/storyboards/061-oura-splash-morph-to-intro-animation/S5.png)
 
@@ -231,7 +231,7 @@ Recognition, Curiosity, Immersion, Trust, Delight.
 
 **FocusFlight Boarding Pass Check in Scroll Interaction**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.7 s
 
-[Design guide](../guides/storyboards/060/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/storyboards/060/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md) · [FocusFlight flows on Refcat](https://refcat.app/en/library/apps/focusflight-1lz4u7)
 
 [<img src="../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S1.png" width="90" alt="Preview">](../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S1.png) [<img src="../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S2.png" width="90" alt="Preview">](../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S2.png) [<img src="../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S3.png" width="90" alt="Preview">](../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S3.png) [<img src="../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S4.png" width="90" alt="Preview">](../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S4.png) [<img src="../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S5.png" width="90" alt="Preview">](../library/by-app/FocusFlight/storyboards/060-focusflight-boarding-pass-check-in-scroll-interaction/S5.png)
 
@@ -277,7 +277,7 @@ Direction, Proximity, Confidence, Clarity, Reassurance.
 
 **CRED Deal Unlocked Card Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/storyboards/058/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/storyboards/058/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 [<img src="../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S1.png" width="90" alt="Preview">](../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S1.png) [<img src="../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S2.png" width="90" alt="Preview">](../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S2.png) [<img src="../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S3.png" width="90" alt="Preview">](../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S3.png) [<img src="../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S4.png" width="90" alt="Preview">](../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S4.png) [<img src="../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S5.png" width="90" alt="Preview">](../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S5.png) [<img src="../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S6.png" width="90" alt="Preview">](../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S6.png) [<img src="../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S7.png" width="90" alt="Preview">](../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S7.png) [<img src="../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S8.png" width="90" alt="Preview">](../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S8.png) [<img src="../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S9.png" width="90" alt="Preview">](../library/by-app/CRED/storyboards/058-cred-deal-unlocked-card-animation/S9.png)
 
@@ -369,7 +369,7 @@ Engagement, Clarity, Progress, Delight, Memorability.
 
 **Slash Input Unfocus Cards Stack Animation**　 ·　 [Play video](../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/storyboards/054/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/storyboards/054/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Slack flows on Refcat](https://refcat.app/en/library/apps/slack-1fdrcj)
 
 [<img src="../library/by-app/Slack/storyboards/054-slash-input-unfocus-cards-stack-animation/S1.png" width="90" alt="Preview">](../library/by-app/Slack/storyboards/054-slash-input-unfocus-cards-stack-animation/S1.png) [<img src="../library/by-app/Slack/storyboards/054-slash-input-unfocus-cards-stack-animation/S2.png" width="90" alt="Preview">](../library/by-app/Slack/storyboards/054-slash-input-unfocus-cards-stack-animation/S2.png) [<img src="../library/by-app/Slack/storyboards/054-slash-input-unfocus-cards-stack-animation/S3.png" width="90" alt="Preview">](../library/by-app/Slack/storyboards/054-slash-input-unfocus-cards-stack-animation/S3.png) [<img src="../library/by-app/Slack/storyboards/054-slash-input-unfocus-cards-stack-animation/S4.png" width="90" alt="Preview">](../library/by-app/Slack/storyboards/054-slash-input-unfocus-cards-stack-animation/S4.png)
 
@@ -392,7 +392,7 @@ Focus, Clarity, Feedback, Continuity, Delight.
 
 **Grok Connect Tools Logo Carousel Spin Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.3 s
 
-[Design guide](../guides/storyboards/053/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/storyboards/053/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 [<img src="../library/by-app/Grok/storyboards/053-grok-connect-tools-logo-carousel-spin-animation/S1.png" width="90" alt="Preview">](../library/by-app/Grok/storyboards/053-grok-connect-tools-logo-carousel-spin-animation/S1.png) [<img src="../library/by-app/Grok/storyboards/053-grok-connect-tools-logo-carousel-spin-animation/S2.png" width="90" alt="Preview">](../library/by-app/Grok/storyboards/053-grok-connect-tools-logo-carousel-spin-animation/S2.png) [<img src="../library/by-app/Grok/storyboards/053-grok-connect-tools-logo-carousel-spin-animation/S3.png" width="90" alt="Preview">](../library/by-app/Grok/storyboards/053-grok-connect-tools-logo-carousel-spin-animation/S3.png)
 

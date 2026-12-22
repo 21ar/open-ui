@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/perplexity-585f8713/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/perplexity-uo5fap) · [Android](https://refcat.app/en/library/apps/perplexity-11qyqj) · [Web](https://refcat.app/en/library/apps/perplexity-p7nwlk)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/perplexity-585f8713/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

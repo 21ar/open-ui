@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Zellerfeld by Studio Dumbar**　 ·　 [Play video](../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/video.mp4)　 ·　 1920 × 1920　 ·　 15.0 s
 
-[Design guide](../guides/motion/147/DESIGN.md) · [App design](../guides/apps/zellerfeld-85377d87/DESIGN.md)
+[Design guide](../guides/motion/147/DESIGN.md) · [App design](../guides/apps/zellerfeld-85377d87/DESIGN.md) · [Zellerfeld flows on Refcat](https://refcat.app/en/library/apps/zellerfeld-vhyb3b)
 
 
 ```text

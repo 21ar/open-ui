@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/calendly-0d7a676c/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/calendly-1qh4qb) · [Android](https://refcat.app/en/library/apps/calendly-1i41v4) · [Web](https://refcat.app/en/library/apps/calendly-19xyi1)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/calendly-0d7a676c/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

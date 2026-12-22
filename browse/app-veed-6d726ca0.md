@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/veed-6d726ca0/DESIGN.md)
 
+Full flows on Refcat: [Web](https://refcat.app/en/library/apps/veed-7y1mj7)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/veed-6d726ca0/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

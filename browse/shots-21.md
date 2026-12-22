@@ -44,7 +44,7 @@ The interaction begins with a staggered reveal of illustrated cards across the s
 
 **Bevel New Features Story Interaction**　 ·　 [Play video](../library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 21.8 s
 
-[Design guide](../guides/shots/2014/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/2014/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Bevel flows on Refcat](https://refcat.app/en/library/apps/bevel-1oygxh)
 
 
 ```text
@@ -101,7 +101,7 @@ Upon completing a activity or loading the modal, a monochrome placeholder transf
 
 **ChatGPT Intelligence Picker Long Press Slider Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/shots/1977/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/1977/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 
 ```text
@@ -120,7 +120,7 @@ In the ChatGPT app, interacting with the intelligence level selector triggers a 
 
 **CRED Gold Coin Invite Card Flip Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.7 s
 
-[Design guide](../guides/shots/1971/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1971/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -139,7 +139,7 @@ The referral card in the center of the screen exhibits a continuous, automated i
 
 **Slash Input Unfocus Cards Stack Animation**　 ·　 [Play video](../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1967/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/shots/1967/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Slack flows on Refcat](https://refcat.app/en/library/apps/slack-1fdrcj)
 
 
 ```text
@@ -162,7 +162,7 @@ Focus, Clarity, Feedback, Continuity, Delight.
 
 **Threads Music Lyrics Highlight Sync Animation**　 ·　 [Play video](../library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/video.mp4)　 ·　 2160 × 2160　 ·　 17.7 s
 
-[Design guide](../guides/shots/1965/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/shots/1965/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -219,7 +219,7 @@ In the Google app, opening the homepage customization bottom sheet reveals a hor
 
 **TikTok Swipe Up Coach Mark Interaction**　 ·　 [Play video](../library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.0 s
 
-[Design guide](../guides/shots/1924/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md)
+[Design guide](../guides/shots/1924/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md) · [TikTok flows on Refcat](https://refcat.app/en/library/apps/tiktok-1q35tl)
 
 
 ```text
@@ -238,7 +238,7 @@ This onboarding interaction starts with a minimalist white screen featuring a lo
 
 **Spotify BTS ARMY Campaign Popover Modal Carousel Interaction**　 ·　 [Play video](../library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.3 s
 
-[Design guide](../guides/shots/1923/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1923/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Spotify flows on Refcat](https://refcat.app/en/library/apps/spotify-ab0nul)
 
 
 ```text
@@ -257,7 +257,7 @@ This interaction showcases a promotional popover modal in Spotify designed for t
 
 **Elevate Correct Answer Words Morph Interaction**　 ·　 [Play video](../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1890/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/1890/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 
 ```text
@@ -295,7 +295,7 @@ The interaction allows users to search for currencies by drawing their symbols d
 
 **Apple Astronomy Wallpaper 3D Planets Morph Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.0 s
 
-[Design guide](../guides/shots/1881/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/1881/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -371,7 +371,7 @@ Upon scrolling up on the home screen, the 3x2 grid of large, stylized category i
 
 **Google Photos Feature Intro Bottom Sheet**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 10.0 s
 
-[Design guide](../guides/shots/0019/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/shots/0019/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md) · [Google Photos flows on Refcat](https://refcat.app/en/library/apps/google-photos-1yfrtq)
 
 
 ```text
@@ -428,7 +428,7 @@ The interaction begins with a blue bottom sheet displaying a &#x27;Preparing&#x2
 
 **The Outsiders Sleep Expand Value Prop Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.5 s
 
-[Design guide](../guides/shots/1818/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1818/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [Full flow on Refcat: Sleep](https://refcat.app/en/library/apps/the-outsiders-1pxfba/flows/sleep-1hafrg)
 
 
 ```text
@@ -466,7 +466,7 @@ The interaction begins with a 3D coin featuring the UK flag spinning rapidly on 
 
 **Craft Snappy Scroll Interaction**　 ·　 [Play video](../library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 1.6 s
 
-[Design guide](../guides/shots/1800/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/shots/1800/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md) · [Craft flows on Refcat](https://refcat.app/en/library/apps/craft-1dgndz)
 
 
 ```text

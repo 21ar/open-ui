@@ -44,7 +44,7 @@ This interaction demonstrates a highly responsive financial cash flow graph. As 
 
 **Duolingo Ruler Drag Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0838/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0838/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -63,7 +63,7 @@ This interaction demonstrates a gamified slider used for measurement learning. T
 
 **Apple Action Button Assign Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 24.3 s
 
-[Design guide](../guides/shots/0793/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0793/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -120,7 +120,7 @@ This interaction showcases a highly tactile and skeuomorphic music player. Users
 
 **CRED Slide to Unlock Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.9 s
 
-[Design guide](../guides/shots/0701/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0701/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -196,7 +196,7 @@ The interaction begins with a splash screen where the green logo draws and morph
 
 **Bevel Watch Resistant Scroll Interaction**　 ·　 [Play video](../library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/video.mp4)　 ·　 952 × 960　 ·　 27.8 s
 
-[Design guide](../guides/shots/0453/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/0453/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Bevel flows on Refcat](https://refcat.app/en/library/apps/bevel-1oygxh)
 
 
 ```text
@@ -215,7 +215,7 @@ This watchOS interaction demonstrates fluid navigation within a fitness tracking
 
 **Klima Onboarding Chat Interaction**　 ·　 [Play video](../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 63.4 s
 
-[Design guide](../guides/shots/0406/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md)
+[Design guide](../guides/shots/0406/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/klima-1w6cqc/flows/onboarding-17fe1h)
 
 
 ```text
@@ -257,7 +257,7 @@ Learning, Retention, Engagement
 
 **Bevel Personality Picker Dark Mode Interaction**　 ·　 [Play video](../library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.7 s
 
-[Design guide](../guides/shots/2202/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/2202/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Full flow on Refcat: Switching to dark mode](https://refcat.app/en/library/apps/bevel-1oygxh/flows/switching-to-dark-mode-1pp6nc)
 
 
 ```text
@@ -295,7 +295,7 @@ A dark-mode onboarding tour demonstrates core app capabilities through simulated
 
 **Claude Ultracode Effort Selection Easter Egg Tap Interaction**　 ·　 [Play video](../library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 23.2 s
 
-[Design guide](../guides/shots/2084/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md)
+[Design guide](../guides/shots/2084/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md) · [Full flow on Refcat: Updating effort](https://refcat.app/en/library/apps/claude-135czv/flows/updating-effort-fs8ts0)
 
 
 ```text
@@ -314,7 +314,7 @@ The interaction begins in the Effort picker bottom sheet, moves back to the main
 
 **WhatsApp Plus Theme Illustration Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/2057/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/shots/2057/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md) · [WhatsApp flows on Refcat](https://refcat.app/en/library/apps/whatsapp-gxzau)
 
 
 ```text
@@ -352,7 +352,7 @@ When the user taps and holds the central circular microphone button, the main sc
 
 **Spotify BTS ARMY Campaign 3D Intro Play Message Interaction**　 ·　 [Play video](../library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 60.4 s
 
-[Design guide](../guides/shots/1928/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1928/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Spotify flows on Refcat](https://refcat.app/en/library/apps/spotify-ab0nul)
 
 
 ```text
@@ -409,7 +409,7 @@ The interaction begins with a splash screen featuring the Freeletics logo, which
 
 **Arc Search Raise to Call Arc**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0299-arc-search-raise-to-call-arc/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0299/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0299/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 
 ```text
@@ -428,7 +428,7 @@ The interaction begins on the standard Arc Search home screen. Upon triggering t
 
 **Duolingo Super Splash**　 ·　 [Play video](../library/by-app/Duolingo/shots/0271-duolingo-super-splash/video.mp4)　 ·　 2000 × 2000　 ·　 19.8 s
 
-[Design guide](../guides/shots/0271/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0271/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Super Duolingo](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/super-duolingo-1q2wti)
 
 
 ```text
@@ -447,7 +447,7 @@ The interaction begins with a shimmering &#x27;Super Duolingo&#x27; logo on a da
 
 **Tiimo Splash**　 ·　 [Play video](../library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0236/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/shots/0236/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md) · [Tiimo flows on Refcat](https://refcat.app/en/library/apps/tiimo-434zup)
 
 
 ```text

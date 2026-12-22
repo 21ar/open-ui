@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Alma Onboarding Cards Circular Carousel Illustration Scale Animation**　 ·　 [Play video](../library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.6 s
 
-[Design guide](../guides/shots/1669/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/shots/1669/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/alma-ypvvo/flows/onboarding-1hrkid)
 
 
 ```text
@@ -82,7 +82,7 @@ Upon opening the Add Habits screen, a grid of habit tags fades and slides up int
 
 **TikTok Background Color Pulse Change on Tap Interaction**　 ·　 [Play video](../library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1661/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md)
+[Design guide](../guides/shots/1661/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md) · [TikTok flows on Refcat](https://refcat.app/en/library/apps/tiktok-1q35tl)
 
 
 ```text
@@ -139,7 +139,7 @@ On this onboarding screen for the &#x27;thru&#x27; app, a circular frame contain
 
 **Sora Feature Intro Video**　 ·　 [Play video](../library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4)　 ·　 2160 × 2160　 ·　 9.3 s
 
-[Design guide](../guides/shots/1635/DESIGN.md) · [App design](../guides/apps/sora-6a553ae7/DESIGN.md)
+[Design guide](../guides/shots/1635/DESIGN.md) · [App design](../guides/apps/sora-6a553ae7/DESIGN.md) · [Sora flows on Refcat](https://refcat.app/en/library/apps/sora-1ow8d2)
 
 
 ```text
@@ -158,7 +158,7 @@ An onboarding screen featuring an automated carousel of video cards. The cards t
 
 **Duolingo Chest Open Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 22.3 s
 
-[Design guide](../guides/shots/1600/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1600/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -177,7 +177,7 @@ This gamified reward sequence guides the user through upgrading a chest from Com
 
 **Swiggy One Blck Upgrade Header Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.3 s
 
-[Design guide](../guides/shots/1590/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1590/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Swiggy One membership](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/swiggy-one-membership-1amksu)
 
 
 ```text
@@ -196,7 +196,7 @@ Upon loading the upgrade screen, the standard Swiggy One logo morphs into &#x27;
 
 **Duolingo 100 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1588-duolingo-100-day-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.8 s
 
-[Design guide](../guides/shots/1588/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1588/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -215,7 +215,7 @@ The animation begins with a grey flame-shaped placeholder that morphs into a yel
 
 **Duolingo Match Complete Duo Sparkle Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.7 s
 
-[Design guide](../guides/shots/1585/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1585/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -253,7 +253,7 @@ Upon tapping a city walk card, a shared-element transition expands the card into
 
 **GOAT Top Tabs Swipe Interaction**　 ·　 [Play video](../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/1573/DESIGN.md) · [App design](../guides/apps/goat-a54d16be/DESIGN.md)
+[Design guide](../guides/shots/1573/DESIGN.md) · [App design](../guides/apps/goat-a54d16be/DESIGN.md) · [GOAT flows on Refcat](https://refcat.app/en/library/apps/goat-1j8tzz)
 
 
 ```text
@@ -272,7 +272,7 @@ In the GOAT app, the top navigation tabs are arranged along a circular arc. Swip
 
 **Klook Splash**　 ·　 [Play video](../library/by-app/Klook/shots/0114-klook-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/0114/DESIGN.md) · [App design](../guides/apps/klook-f9655981/DESIGN.md)
+[Design guide](../guides/shots/0114/DESIGN.md) · [App design](../guides/apps/klook-f9655981/DESIGN.md) · [Klook flows on Refcat](https://refcat.app/en/library/apps/klook-1gwlwa)
 
 
 ```text
@@ -291,7 +291,7 @@ Upon launching the app, the Klook splash screen displays a white background with
 
 **Microsoft Copilot Splash**　 ·　 [Play video](../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/0101/DESIGN.md) · [App design](../guides/apps/microsoft-copilot-54fc858f/DESIGN.md)
+[Design guide](../guides/shots/0101/DESIGN.md) · [App design](../guides/apps/microsoft-copilot-54fc858f/DESIGN.md) · [Microsoft Copilot flows on Refcat](https://refcat.app/en/library/apps/microsoft-copilot-1o5lba)
 
 
 ```text
@@ -310,7 +310,7 @@ The Microsoft Copilot splash screen begins with two separate, colorful ribbon el
 
 **Riveo Splash**　 ·　 [Play video](../library/by-app/Riveo/shots/0096-riveo-splash/video.mp4)　 ·　 2000 × 2000　 ·　 16.9 s
 
-[Design guide](../guides/shots/0096/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/shots/0096/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md) · [Riveo flows on Refcat](https://refcat.app/en/library/apps/riveo-tyfkq8)
 
 
 ```text
@@ -329,7 +329,7 @@ The app opens with a high-energy, glitchy video intro that resolves into the bra
 
 **Timepage Theme Selection Interaction**　 ·　 [Play video](../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0095/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/shots/0095/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md) · [Full flow on Refcat: Changing app theme](https://refcat.app/en/library/apps/timepage-1l6p9o/flows/changing-app-theme-jt115p)
 
 
 ```text
@@ -348,7 +348,7 @@ In Timepage, scrolling the bottom category slider scatters the color swatches ac
 
 **Timepage Slide to Calendar View**　 ·　 [Play video](../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0090/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/shots/0090/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md) · [Full flow on Refcat: Calendar overview](https://refcat.app/en/library/apps/timepage-1l6p9o/flows/calendar-overview-1w26sk)
 
 
 ```text
@@ -367,7 +367,7 @@ This interaction demonstrates a seamless transition between two primary calendar
 
 **Timepage Day View Expand**　 ·　 [Play video](../library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/0089/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/shots/0089/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md) · [Timepage flows on Refcat](https://refcat.app/en/library/apps/timepage-1l6p9o)
 
 
 ```text
@@ -386,7 +386,7 @@ When a user taps a day block in the calendar view, the block smoothly expands ho
 
 **Duolingo Combo Mascot Thunder Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/0582/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0582/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -405,7 +405,7 @@ Upon completing a lesson, the owl mascot flies into view with lightning effects 
 
 **Mymind Create New Note Sheet**　 ·　 [Play video](../library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0055/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/shots/0055/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md) · [Full flow on Refcat: Creating a new note](https://refcat.app/en/library/apps/mymind-cdv5qx/flows/creating-a-new-note-neeukz)
 
 
 ```text
@@ -443,7 +443,7 @@ This interaction showcases a digital flight pass card that flips horizontally wi
 
 **Perplexity Getting Started Options**　 ·　 [Play video](../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0037/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/0037/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Perplexity flows on Refcat](https://refcat.app/en/library/apps/perplexity-uo5fap)
 
 
 ```text
@@ -462,7 +462,7 @@ On the home screen of the Perplexity app, beneath the central logo and tagline, 
 
 **Stoic Feeling Slider**　 ·　 [Play video](../library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0023/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md)
+[Design guide](../guides/shots/0023/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md) · [Stoic flows on Refcat](https://refcat.app/en/library/apps/stoic-1u0bez)
 
 
 ```text

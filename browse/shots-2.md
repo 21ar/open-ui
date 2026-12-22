@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **The Outsiders Name Text Path Animation**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1593-the-outsiders-name-text-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/1593/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/shots/1593/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md) · [The Outsiders flows on Refcat](https://refcat.app/en/library/apps/the-outsiders-1pxfba)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon tapping the next button after entering their name, the typed name &#x27;Ris
 
 **Edits Share Video Progress Animation**　 ·　 [Play video](../library/by-app/Edits/shots/1537-edits-share-video-progress-animation/video.mp4)　 ·　 2000 × 2000　 ·　 25.6 s
 
-[Design guide](../guides/shots/1537/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/shots/1537/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Full flow on Refcat: Exporting a video](https://refcat.app/en/library/apps/edits-1t1q53/flows/exporting-a-video-1jwn6l)
 
 
 ```text
@@ -63,7 +63,7 @@ During video export, a vivid gradient stroke progressively draws clockwise aroun
 
 **Duolingo 30 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1447-duolingo-30-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.2 s
 
-[Design guide](../guides/shots/1447/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1447/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -82,7 +82,7 @@ The streak celebration starts with a muted grey screen that ignites as Duo hatch
 
 **Uber One Splash**　 ·　 [Play video](../library/by-app/Uber/shots/1415-uber-one-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/1415/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/1415/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Full flow on Refcat: Subscribing to Uber One](https://refcat.app/en/library/apps/uber-1l1sh4/flows/subscribing-to-uber-one-11acgp)
 
 
 ```text
@@ -101,7 +101,7 @@ The interaction begins with a dark splash screen featuring a gold Uber One arch 
 
 **Duolingo 10 Day Streak Goal Checkpoint Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1336-duolingo-10-day-streak-goal-checkpoint-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/1336/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1336/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -177,7 +177,7 @@ This onboarding screen features an automatic, looping animation that visually ex
 
 **CapWords Practice Complete Confetti Interaction**　 ·　 [Play video](../library/by-app/CapWords/shots/1224-capwords-practice-complete-confetti-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.0 s
 
-[Design guide](../guides/shots/1224/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/shots/1224/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md) · [Full flow on Refcat: Completing a daily review](https://refcat.app/en/library/apps/capwords-q1qp7g/flows/completing-a-daily-review-lsq87k)
 
 
 ```text
@@ -196,7 +196,7 @@ Upon completing a practice session, a circular wheel of icons appears and spins 
 
 **How We Feel Onboarding**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0153-how-we-feel-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 58.9 s
 
-[Design guide](../guides/shots/0153/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/shots/0153/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/how-we-feel-1vb2nc/flows/onboarding-lpncw3)
 
 
 ```text
@@ -215,7 +215,7 @@ The onboarding flow for How We Feel uses organic, fluid motion to create a calm 
 
 **Retro Get Started**　 ·　 [Play video](../library/by-app/Retro/shots/0141-retro-get-started/video.mp4)　 ·　 2000 × 2000　 ·　 15.6 s
 
-[Design guide](../guides/shots/0141/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/0141/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -234,7 +234,7 @@ The onboarding screen features an automatic carousel showcasing different brand 
 
 **Ahead Stats to Commit to Pricing**　 ·　 [Play video](../library/by-app/Ahead/shots/0139-ahead-stats-to-commit-to-pricing/video.mp4)　 ·　 2000 × 2000　 ·　 21.0 s
 
-[Design guide](../guides/shots/0139/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
+[Design guide](../guides/shots/0139/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md) · [Ahead flows on Refcat](https://refcat.app/en/library/apps/ahead-93zuzm)
 
 
 ```text
@@ -272,7 +272,7 @@ Upon tapping a free sticker pack, the background dims as a playful confetti expl
 
 **Sunlitt Scroll Time Tooltip**　 ·　 [Play video](../library/by-app/Sunlitt/shots/0123-sunlitt-scroll-time-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0123/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
+[Design guide](../guides/shots/0123/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md) · [Sunlitt flows on Refcat](https://refcat.app/en/library/apps/sunlitt-15fj43)
 
 
 ```text
@@ -291,7 +291,7 @@ During onboarding, dragging a vertical slider scrubs a sun icon along a 3D orbit
 
 **CRED Milestone Badges Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1154-cred-milestone-badges-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.4 s
 
-[Design guide](../guides/shots/1154/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1154/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -310,7 +310,7 @@ Users navigate through earned and locked milestone badges using horizontal swipe
 
 **Numo Tooltip Pop Animation**　 ·　 [Play video](../library/by-app/Numo/shots/1122-numo-tooltip-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/1122/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md)
+[Design guide](../guides/shots/1122/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md) · [Numo flows on Refcat](https://refcat.app/en/library/apps/numo-1ixbyf)
 
 
 ```text
@@ -329,7 +329,7 @@ During an onboarding walkthrough, the user taps the &#x27;Next&#x27; button on a
 
 **Not Boring Weather City Temperature Slider**　 ·　 [Play video](../library/by-app/Not%20Boring%20Weather/shots/0112-not-boring-weather-city-temperature-slider/video.mp4)　 ·　 2000 × 2000　 ·　 19.0 s
 
-[Design guide](../guides/shots/0112/DESIGN.md) · [App design](../guides/apps/not-boring-weather-9a3b2e9f/DESIGN.md)
+[Design guide](../guides/shots/0112/DESIGN.md) · [App design](../guides/apps/not-boring-weather-9a3b2e9f/DESIGN.md) · [Not Boring Weather flows on Refcat](https://refcat.app/en/library/apps/not-boring-weather-gz3wxo)
 
 
 ```text
@@ -348,7 +348,7 @@ In this weather application, dragging the horizontal slider at the bottom of the
 
 **WhatsApp Illustration Morph Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/1079-whatsapp-illustration-morph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/1079/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/shots/1079/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md) · [WhatsApp flows on Refcat](https://refcat.app/en/library/apps/whatsapp-gxzau)
 
 
 ```text
@@ -367,7 +367,7 @@ On the WhatsApp &quot;About&quot; screen, the central green circular illustratio
 
 **ChatGPT New Chat Drag Up Gesture Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2200-chatgpt-new-chat-drag-up-gesture-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/2200/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/2200/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 
 ```text
@@ -424,7 +424,7 @@ On Baristro&#x27;s grind adjustment screen, the user scrubs a realistic 3D metal
 
 **Shop Surprise Me Gift Globe Interaction**　 ·　 [Play video](../library/by-app/Shop/shots/2197-shop-surprise-me-gift-globe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.3 s
 
-[Design guide](../guides/shots/2197/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/shots/2197/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Shop flows on Refcat](https://refcat.app/en/library/apps/shop-11qegk)
 
 
 ```text
@@ -462,7 +462,7 @@ This interaction allows users to precisely adjust coffee grind settings using a 
 
 **Opal Streak Animation**　 ·　 [Play video](../library/by-app/Opal/shots/2195-opal-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.0 s
 
-[Design guide](../guides/shots/2195/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/2195/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Opal flows on Refcat](https://refcat.app/en/library/apps/opal-gdnpw5)
 
 
 ```text

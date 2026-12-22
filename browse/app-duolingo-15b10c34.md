@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/duolingo-m22vzv) · [Android](https://refcat.app/en/library/apps/duolingo-1t3oox) · [Web](https://refcat.app/en/library/apps/duolingo-j0firo)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/duolingo-15b10c34/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

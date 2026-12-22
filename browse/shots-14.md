@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Marriott Bonvoy Splash**　 ·　 [Play video](../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0737/DESIGN.md) · [App design](../guides/apps/marriott-bonvoy-dbbf8c3a/DESIGN.md)
+[Design guide](../guides/shots/0737/DESIGN.md) · [App design](../guides/apps/marriott-bonvoy-dbbf8c3a/DESIGN.md) · [Marriott Bonvoy flows on Refcat](https://refcat.app/en/library/apps/marriott-bonvoy-1ggqxk)
 
 
 ```text
@@ -44,7 +44,7 @@ The Marriott Bonvoy app opens with a clean white splash screen displaying the br
 
 **World App Orb Scan Onboarding**　 ·　 [Play video](../library/by-app/World%20App/shots/0722-world-app-orb-scan-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 13.2 s
 
-[Design guide](../guides/shots/0722/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
+[Design guide](../guides/shots/0722/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md) · [Full flow on Refcat: Verify with orb](https://refcat.app/en/library/apps/world-app-1oa9iw/flows/verify-with-orb-az5ah6)
 
 
 ```text
@@ -63,7 +63,7 @@ This onboarding flow guides the user through pairing their device with the World
 
 **CRED Verification Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0716-cred-verification-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0716/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0716/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -101,7 +101,7 @@ The interaction begins with an onboarding tooltip featuring a green dot that sli
 
 **Duolingo Year in Review League Trophy Carousel Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/video.mp4)　 ·　 720 × 720　 ·　 5.4 s
 
-[Design guide](../guides/shots/2158/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2158/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Year in review](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/year-in-review-1sklr5)
 
 
 ```text
@@ -139,7 +139,7 @@ Selecting different yearly tabs triggers a fluid transition where the central ci
 
 **Opal Gem Unlocked Animation**　 ·　 [Play video](../library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0587/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/0587/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Full flow on Refcat: Unlocking gem](https://refcat.app/en/library/apps/opal-gdnpw5/flows/unlocking-gem-ymcvp2)
 
 
 ```text
@@ -158,7 +158,7 @@ The interaction begins with a floating, unrefined 3D rock labeled &#x27;Gem Unlo
 
 **Opal Gem Wiggle Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0585/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/shots/0585/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md) · [Full flow on Refcat: Gems](https://refcat.app/en/library/apps/opal-gdnpw5/flows/gems-1ci9hb)
 
 
 ```text
@@ -177,7 +177,7 @@ When the user taps the &#x27;Locked&#x27; button at the bottom of the screen, bo
 
 **Lake Loading Animation**　 ·　 [Play video](../library/by-app/Lake/shots/0562-lake-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0562/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/0562/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text
@@ -234,7 +234,7 @@ When the user taps the star icon to favorite a song, the icon scales down slight
 
 **Amie Drag to Calendar Morph**　 ·　 [Play video](../library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0322/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0322/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Full flow on Refcat: Creating an event from calendar](https://refcat.app/en/library/apps/amie-1j0kr5/flows/creating-an-event-from-calendar-1aws1h)
 
 
 ```text
@@ -272,7 +272,7 @@ This interaction showcases a custom notification lock screen that transitions in
 
 **Superlist Task to List Switch**　 ·　 [Play video](../library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0053/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/shots/0053/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md) · [Superlist flows on Refcat](https://refcat.app/en/library/apps/superlist-a5dbe2)
 
 
 ```text
@@ -291,7 +291,7 @@ This interaction demonstrates a seamless transition between creating a task and 
 
 **Revolut Create Delete Pocket Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.2 s
 
-[Design guide](../guides/shots/2116/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2116/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Full flow on Refcat: Creating a pocket](https://refcat.app/en/library/apps/revolut-1nidw2/flows/creating-a-pocket-1vulx7)
 
 
 ```text
@@ -310,7 +310,7 @@ Upon confirming the pocket creation, the pocket details view scales up smoothly 
 
 **X Money Virtual Card Morph Slide Up Interaction**　 ·　 [Play video](../library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/2078/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/2078/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text
@@ -329,7 +329,7 @@ Tapping the virtual card on the main balance dashboard triggers a shared element
 
 **Duolingo XP Gained Fab Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.3 s
 
-[Design guide](../guides/shots/2048/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2048/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -348,7 +348,7 @@ On the Duolingo leaderboard screen, a floating purple reward icon displaying a t
 
 **Oura Ring Connect Charger Animation**　 ·　 [Play video](../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4)　 ·　 2160 × 2160　 ·　 16.0 s
 
-[Design guide](../guides/shots/2018/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
+[Design guide](../guides/shots/2018/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md) · [Full flow on Refcat: Connecting to Oura Ring](https://refcat.app/en/library/apps/oura-bwkkzg/flows/connecting-to-oura-ring-13ojfe)
 
 
 ```text
@@ -367,7 +367,7 @@ During hardware pairing, a 3D animated tutorial demonstrates placing the Oura Ri
 
 **Grok App Connected Pulse Animation**　 ·　 [Play video](../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.4 s
 
-[Design guide](../guides/shots/2017/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/shots/2017/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md) · [Grok flows on Refcat](https://refcat.app/en/library/apps/grok-1qgijj)
 
 
 ```text
@@ -424,7 +424,7 @@ Users categorize images as &#x27;Real&#x27; or &#x27;AI&#x27; by either swiping 
 
 **Swiggy Chat Response Loading Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.1 s
 
-[Design guide](../guides/shots/1922/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1922/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -443,7 +443,7 @@ Upon submitting a query, the keyboard slides down and the user&#x27;s message tr
 
 **Zara Logo Splash to Permissions Story Interaction**　 ·　 [Play video](../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 18.2 s
 
-[Design guide](../guides/shots/1899/DESIGN.md) · [App design](../guides/apps/zara-3e08adeb/DESIGN.md)
+[Design guide](../guides/shots/1899/DESIGN.md) · [App design](../guides/apps/zara-3e08adeb/DESIGN.md) · [Zara flows on Refcat](https://refcat.app/en/library/apps/zara-1grxld)
 
 
 ```text
@@ -462,7 +462,7 @@ Tapping &#x27;Enter&#x27; on a black splash screen triggers a dramatic scale-up 
 
 **Lovi Splash Logo Animation**　 ·　 [Play video](../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1882/DESIGN.md) · [App design](../guides/apps/lovi-b3f343f5/DESIGN.md)
+[Design guide](../guides/shots/1882/DESIGN.md) · [App design](../guides/apps/lovi-b3f343f5/DESIGN.md) · [Lovi flows on Refcat](https://refcat.app/en/library/apps/lovi-86z1un)
 
 
 ```text

@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Photo Tile Zoom To Preview**　 ·　 [Play video](../library/by-app/Airbnb/snippets/121-photo-tile-zoom-to-preview-interaction/video.mp4)　 ·　 1180 × 1434　 ·　 7.4 s
 
-[Design guide](../guides/snippets/121/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/snippets/121/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Full flow on Refcat: Photo gallery](https://refcat.app/en/library/apps/airbnb-9etocx/flows/photo-gallery-1ogbll)
 
 [View Swift source](../library/by-app/Airbnb/snippets/121-photo-tile-zoom-to-preview-interaction/source.swift)
 
@@ -46,7 +46,7 @@ Six drawn food photos sit in two neat columns on a white screen. Tapping one mak
 
 **Percent Answer Badge Rings Keypad**　 ·　 [Play video](../library/by-app/Elevate/snippets/120-percent-answer-badge-rings-keypad-interaction/video.mp4)　 ·　 1180 × 2284　 ·　 6.8 s
 
-[Design guide](../guides/snippets/120/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/snippets/120/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 [View Swift source](../library/by-app/Elevate/snippets/120-percent-answer-badge-rings-keypad-interaction/source.swift)
 
@@ -67,7 +67,7 @@ A question reads 10% of 10 on a deep plum screen, with a stack of faint triangle
 
 **Drag Plus Into List Create Row**　 ·　 [Play video](../library/by-app/Things%203/snippets/119-drag-plus-into-list-create-row-interaction/video.mp4)　 ·　 1180 × 1322　 ·　 8.2 s
 
-[Design guide](../guides/snippets/119/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md)
+[Design guide](../guides/snippets/119/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md) · [Full flow on Refcat: Creating a new to-do](https://refcat.app/en/library/apps/things-3-1yn810/flows/creating-a-new-to-do-1mudou)
 
 [View Swift source](../library/by-app/Things%203/snippets/119-drag-plus-into-list-create-row-interaction/source.swift)
 
@@ -88,7 +88,7 @@ An empty screen displays a blue plus button in the bottom right corner. The butt
 
 **Achievement Gem Rise Reveal**　 ·　 [Play video](../library/by-app/Nike%20Training%20Club/snippets/118-achievement-gem-rise-reveal-animation/video.mp4)　 ·　 1180 × 2344　 ·　 6.4 s
 
-[Design guide](../guides/snippets/118/DESIGN.md) · [App design](../guides/apps/nike-training-club-ee036a0a/DESIGN.md)
+[Design guide](../guides/snippets/118/DESIGN.md) · [App design](../guides/apps/nike-training-club-ee036a0a/DESIGN.md) · [Nike Training Club flows on Refcat](https://refcat.app/en/library/apps/nike-training-club-vn6t3p)
 
 [View Swift source](../library/by-app/Nike%20Training%20Club/snippets/118-achievement-gem-rise-reveal-animation/source.swift)
 
@@ -109,7 +109,7 @@ A small silver card with a faceted gem and a New tag sits on a pale page. Tappin
 
 **Plus Button Floating Rows Fan**　 ·　 [Play video](../library/by-app/Craft/snippets/117-plus-button-floating-rows-fan-interaction/video.mp4)　 ·　 690 × 1528　 ·　 11.1 s
 
-[Design guide](../guides/snippets/117/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/snippets/117/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md) · [Craft flows on Refcat](https://refcat.app/en/library/apps/craft-1dgndz)
 
 [View Swift source](../library/by-app/Craft/snippets/117-plus-button-floating-rows-fan-interaction/source.swift)
 
@@ -130,7 +130,7 @@ The video starts with a plus button at the bottom of the screen. Tapping it open
 
 **Amount Pair Focus Scale Swap**　 ·　 [Play video](../library/by-app/Wise/snippets/116-amount-pair-focus-scale-swap-interaction/video.mp4)　 ·　 1180 × 2150　 ·　 15.2 s
 
-[Design guide](../guides/snippets/116/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/snippets/116/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md) · [Wise flows on Refcat](https://refcat.app/en/library/apps/wise-tqoflc)
 
 [View Swift source](../library/by-app/Wise/snippets/116-amount-pair-focus-scale-swap-interaction/source.swift)
 
@@ -172,7 +172,7 @@ An orange episode card with a small cover, a title, a length and a date sits und
 
 **Seat Map Section Price Pin**　 ·　 [Play video](../library/by-app/SeatGeek/snippets/114-seat-map-section-price-pin-interaction/video.mp4)　 ·　 892 × 1166　 ·　 8.8 s
 
-[Design guide](../guides/snippets/114/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md)
+[Design guide](../guides/snippets/114/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md) · [SeatGeek flows on Refcat](https://refcat.app/en/library/apps/seatgeek-6dpntm)
 
 [View Swift source](../library/by-app/SeatGeek/snippets/114-seat-map-section-price-pin-interaction/source.swift)
 
@@ -235,7 +235,7 @@ A single task called Cycling sits under a thin green progress bar on a pale scre
 
 **Gift Box Pop Card Confetti Animation**　 ·　 [Play video](../library/by-app/Blinkit/snippets/111-gift-box-pop-card-confetti-animation/video.mp4)　 ·　 1176 × 1012　 ·　 11.7 s
 
-[Design guide](../guides/snippets/111/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/snippets/111/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 [View Swift source](../library/by-app/Blinkit/snippets/111-gift-box-pop-card-confetti-animation/source.swift)
 
@@ -277,7 +277,7 @@ A round lilac avatar pops into the middle of a green screen. A soft mint circle 
 
 **Widget Size Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple/snippets/109-widget-size-carousel-swipe-interaction/video.mp4)　 ·　 1180 × 930　 ·　 8.8 s
 
-[Design guide](../guides/snippets/109/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/snippets/109/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 [View Swift source](../library/by-app/Apple/snippets/109-widget-size-carousel-swipe-interaction/source.swift)
 
@@ -298,7 +298,7 @@ A square orange timer widget sits under the caption Interactive Timer on a light
 
 **Clip Discard Pill Pop Interaction**　 ·　 [Play video](../library/by-app/Edits/snippets/108-clip-discard-pill-pop-interaction/video.mp4)　 ·　 500 × 470　 ·　 5.6 s
 
-[Design guide](../guides/snippets/108/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/snippets/108/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Edits flows on Refcat](https://refcat.app/en/library/apps/edits-1t1q53)
 
 [View Swift source](../library/by-app/Edits/snippets/108-clip-discard-pill-pop-interaction/source.swift)
 
@@ -319,7 +319,7 @@ A small black clip thumbnail sits on a dark screen with a tiny cross badge on it
 
 **Step Goal Stepper Digit Roll Interaction**　 ·　 [Play video](../library/by-app/GO%20Club/snippets/107-step-goal-stepper-digit-roll-interaction/video.mp4)　 ·　 1088 × 450　 ·　 5.5 s
 
-[Design guide](../guides/snippets/107/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/snippets/107/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [Full flow on Refcat: Steps](https://refcat.app/en/library/apps/go-club-1lh6yx/flows/steps-1pdjlk)
 
 [View Swift source](../library/by-app/GO%20Club/snippets/107-step-goal-stepper-digit-roll-interaction/source.swift)
 
@@ -340,7 +340,7 @@ A large white step goal of 10,000 sits under the words Daily steps, with a small
 
 **Mini Player To Popup Player Morph Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/snippets/106-mini-player-to-popup-player-morph-interaction/video.mp4)　 ·　 1180 × 2326　 ·　 7.9 s
 
-[Design guide](../guides/snippets/106/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/snippets/106/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 [View Swift source](../library/by-app/%5Buntitled%5D/snippets/106-mini-player-to-popup-player-morph-interaction/source.swift)
 
@@ -361,7 +361,7 @@ A dark rounded mini player sits near the bottom of a white screen, with a small 
 
 **Countdown Digit Fall Replace Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/snippets/105-countdown-digit-fall-replace-animation/video.mp4)　 ·　 1146 × 1224　 ·　 9.6 s
 
-[Design guide](../guides/snippets/105/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/snippets/105/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 [View Swift source](../library/by-app/Ultrahuman/snippets/105-countdown-digit-fall-replace-animation/source.swift)
 
@@ -424,7 +424,7 @@ A gray square thumb with a black arrow sits at the left end of a black strip, be
 
 **Turntable Record Play Pause Interaction**　 ·　 [Play video](../library/by-app/MD%20Vinyl/snippets/102-turntable-record-play-pause-interaction/video.mp4)　 ·　 1180 × 2284　 ·　 9.8 s
 
-[Design guide](../guides/snippets/102/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/snippets/102/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md) · [Full flow on Refcat: Now playing](https://refcat.app/en/library/apps/md-vinyl-1qx308/flows/now-playing-y1jhca)
 
 [View Swift source](../library/by-app/MD%20Vinyl/snippets/102-turntable-record-play-pause-interaction/source.swift)
 
@@ -466,7 +466,7 @@ A layered glass flower floats on a soft blue page above the word Neutral and a p
 
 **Quest Progress Bar Fill Ring Pulse Animation**　 ·　 [Play video](../library/by-app/Duolingo/snippets/100-quest-progress-bar-fill-ring-pulse-animation/video.mp4)　 ·　 1180 × 416　 ·　 5.8 s
 
-[Design guide](../guides/snippets/100/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/snippets/100/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Quests](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/quests-1u1i6u)
 
 [View Swift source](../library/by-app/Duolingo/snippets/100-quest-progress-bar-fill-ring-pulse-animation/source.swift)
 
@@ -487,7 +487,7 @@ A single quest row sits on a dark page, with its title above a grey progress bar
 
 **Flashcard Swipe Gesture Tip Animation**　 ·　 [Play video](../library/by-app/CapWords/snippets/099-flashcard-swipe-gesture-tip-animation/video.mp4)　 ·　 1180 × 1248　 ·　 15.2 s
 
-[Design guide](../guides/snippets/099/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/snippets/099/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md) · [CapWords flows on Refcat](https://refcat.app/en/library/apps/capwords-q1qp7g)
 
 [View Swift source](../library/by-app/CapWords/snippets/099-flashcard-swipe-gesture-tip-animation/source.swift)
 
@@ -508,7 +508,7 @@ A pale grey flashcard with an ice cream cone and the words Helado en cono sits o
 
 **Profile Card Rise Flip Interaction**　 ·　 [Play video](../library/by-app/Instagram/snippets/098-profile-card-rise-flip-interaction/video.mp4)　 ·　 1180 × 2358　 ·　 8.6 s
 
-[Design guide](../guides/snippets/098/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/snippets/098/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 [View Swift source](../library/by-app/Instagram/snippets/098-profile-card-rise-flip-interaction/source.swift)
 

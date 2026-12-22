@@ -44,7 +44,7 @@ Users adjust coffee grind settings by horizontally dragging or scrubbing a reali
 
 **Duolingo Lesson Complete Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0278/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0278/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-1pkvnp)
 
 
 ```text
@@ -63,7 +63,7 @@ Upon completing a lesson, the screen triggers a highly energetic celebration seq
 
 **Duolingo Math Slider Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0279-duolingo-math-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.1 s
 
-[Design guide](../guides/shots/0279/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0279/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Math](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/math-l203i6)
 
 
 ```text
@@ -101,7 +101,7 @@ The splash animation opens with a glowing, neon gradient GPS running route displ
 
 **Revolut Splash Intro Video Sequence**　 ·　 [Play video](../library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/video.mp4)　 ·　 2160 × 2160　 ·　 19.4 s
 
-[Design guide](../guides/shots/2111/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2111/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -177,7 +177,7 @@ An animated album artwork illustration for a workout playlist on Apple Music. Th
 
 **CRED Activate Face ID Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1920-cred-activate-face-id-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1920/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1920/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -196,7 +196,7 @@ The central Face ID icon, composed of brackets and a face outline, morphs into a
 
 **CRED Card in Hand Slide in Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1906-cred-card-in-hand-slide-in-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.1 s
 
-[Design guide](../guides/shots/1906/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1906/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -215,7 +215,7 @@ Upon entering the screen, a high-quality cutout of a hand holding a credit card 
 
 **CRED Credit Card Full Page Offers Swipe Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/1898/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1898/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [Full flow on Refcat: Credit card offers](https://refcat.app/en/library/apps/cred-14f7c5/flows/credit-card-offers-e0a0fm)
 
 
 ```text
@@ -234,7 +234,7 @@ As the user scrolls down the page, the prominent credit card illustration smooth
 
 **Adidas Logo Splash to Intro Message Swipe Animation**　 ·　 [Play video](../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/1895/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md)
+[Design guide](../guides/shots/1895/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md) · [Adidas flows on Refcat](https://refcat.app/en/library/apps/adidas-u0ndr9)
 
 
 ```text
@@ -291,7 +291,7 @@ The animation begins with three individual card representations, dark rectangles
 
 **Instagram Story Multiple Captions Spin Animation**　 ·　 [Play video](../library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1830/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/1830/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text
@@ -367,7 +367,7 @@ The interaction begins with a full-screen video background. A central cloud icon
 
 **Tiimo Splash Logo Animation**　 ·　 [Play video](../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0827/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/shots/0827/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md) · [Tiimo flows on Refcat](https://refcat.app/en/library/apps/tiimo-434zup)
 
 
 ```text
@@ -447,7 +447,7 @@ The onboarding screen features a looping montage of cinematic movie clips playin
 
 **Nike Run Club Splash**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0086-nike-run-club-splash/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0086/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/shots/0086/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md) · [Nike Run Club flows on Refcat](https://refcat.app/en/library/apps/nike-run-club-np1d53)
 
 
 ```text
@@ -466,7 +466,7 @@ Upon launching the app, a dark screen fades in a high-energy video montage of ru
 
 **Duolingo Quest Point Trail Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1787/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1787/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Quests](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/quests-1u1i6u)
 
 
 ```text

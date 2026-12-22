@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/substack-00f8a2c2/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/substack-csma0l) · [Android](https://refcat.app/en/library/apps/substack-xxi8wr) · [Web](https://refcat.app/en/library/apps/substack-1ssgba)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/substack-00f8a2c2/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

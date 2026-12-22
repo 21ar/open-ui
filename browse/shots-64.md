@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Swiggy How India Swiggy&#x27;d Wrong Answer Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0936/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0936/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon selecting the wrong answer in this year-in-review quiz, the chosen button f
 
 **Swiggy How India Swiggy&#x27;d Intro Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0939/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0939/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -405,7 +405,7 @@ The onboarding flow begins with a heavily blurred screen prompting the user to &
 
 **Apple Stocks Ticker Tape Scroll Interaction**　 ·　 [Play video](../library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0965/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
+[Design guide](../guides/shots/0965/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md) · [Stocks flows on Refcat](https://refcat.app/en/library/apps/stocks-1m6r4e)
 
 
 ```text
@@ -443,7 +443,7 @@ This interaction showcases Apple Safari&#x27;s fluid tab switcher on iOS. Tappin
 
 **Arc Search Pinch to Summarize Interaction Tip Animation**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0968/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0968/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Full flow on Refcat: Summarizing search](https://refcat.app/en/library/apps/arc-search-1enriz/flows/summarizing-search-1iv8s0)
 
 
 ```text
@@ -462,7 +462,7 @@ This onboarding animation guides users on how to use Arc Search&#x27;s &#x27;Pin
 
 **Pinterest Shared Sheet Swipe Interaction**　 ·　 [Play video](../library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/0970/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/shots/0970/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md) · [Full flow on Refcat: Sharing a pin](https://refcat.app/en/library/apps/pinterest-1eakxo/flows/sharing-a-pin-jrkul2)
 
 
 ```text

@@ -234,7 +234,7 @@ The motion identity pairs a bold, custom arched wordmark that reveals through ho
 
 **Cursor by Kimera**　 ·　 [Play video](../library/by-app/Cursor/motion/034-kimera/video.mp4)　 ·　 1920 × 1920　 ·　 23.8 s
 
-[Design guide](../guides/motion/034/DESIGN.md) · [App design](../guides/apps/cursor-2239943c/DESIGN.md)
+[Design guide](../guides/motion/034/DESIGN.md) · [App design](../guides/apps/cursor-2239943c/DESIGN.md) · [Cursor flows on Refcat](https://refcat.app/en/library/apps/cursor-1sqsro)
 
 
 ```text
@@ -310,7 +310,7 @@ Constructed from intersecting concentric circles and sacred geometry grids, the 
 
 **Threads by Studio NARI**　 ·　 [Play video](../library/by-app/Threads/motion/030-threads-by-studio-nari/video.mp4)　 ·　 1920 × 1920　 ·　 8.0 s
 
-[Design guide](../guides/motion/030/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/motion/030/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md) · [Threads flows on Refcat](https://refcat.app/en/library/apps/threads-dnrq)
 
 
 ```text
@@ -348,7 +348,7 @@ Raycash pairs a bold geometric sans wordmark with an expanding three-bar ray sym
 
 **Magnific by AREA 17**　 ·　 [Play video](../library/by-app/Magnific/motion/028-magnific-by-area-17/video.mp4)　 ·　 1920 × 1920　 ·　 14.4 s
 
-[Design guide](../guides/motion/028/DESIGN.md) · [App design](../guides/apps/magnific-4fce3fa3/DESIGN.md)
+[Design guide](../guides/motion/028/DESIGN.md) · [App design](../guides/apps/magnific-4fce3fa3/DESIGN.md) · [Magnific flows on Refcat](https://refcat.app/en/library/apps/magnific-caoui9)
 
 
 ```text
@@ -443,7 +443,7 @@ Skyline&#x27;s visual identity centers on an aerodynamic, dual-curve &#x27;S&#x2
 
 **Joby Aviation by TinyWins**　 ·　 [Play video](../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/video.mp4)　 ·　 1920 × 1920　 ·　 21.1 s
 
-[Design guide](../guides/motion/023/DESIGN.md) · [App design](../guides/apps/joby-aviation-b848d035/DESIGN.md)
+[Design guide](../guides/motion/023/DESIGN.md) · [App design](../guides/apps/joby-aviation-b848d035/DESIGN.md) · [Joby Aviation flows on Refcat](https://refcat.app/en/library/apps/joby-aviation-pf90cc)
 
 
 ```text
@@ -462,7 +462,7 @@ Custom sans-serif typography (Joby Sans), atmospheric color transitions, and flu
 
 **Sunday by Standard Projects**　 ·　 [Play video](../library/by-app/Sunday/motion/022-sunday-by-standard-projects/video.mp4)　 ·　 1920 × 1920　 ·　 23.0 s
 
-[Design guide](../guides/motion/022/DESIGN.md) · [App design](../guides/apps/sunday-bc5dd045/DESIGN.md)
+[Design guide](../guides/motion/022/DESIGN.md) · [App design](../guides/apps/sunday-bc5dd045/DESIGN.md) · [Sunday flows on Refcat](https://refcat.app/en/library/apps/sunday-3wp2uq)
 
 
 ```text

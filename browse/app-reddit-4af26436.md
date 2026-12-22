@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/reddit-4af26436/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/reddit-l6gl15) · [Android](https://refcat.app/en/library/apps/reddit-79sycc) · [Web](https://refcat.app/en/library/apps/reddit-4pv6za)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/reddit-4af26436/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

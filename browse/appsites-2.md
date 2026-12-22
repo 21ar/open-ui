@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Apple Watch Morph Transition**　 ·　 [Play video](../library/by-app/Apple/appsites/025-apple-watch-morph-transition/video.mp4)　 ·　 2160 × 2160　 ·　 2.8 s
 
-[Design guide](../guides/appsites/025/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/appsites/025/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -82,7 +82,7 @@ On the Pool landing page, scrolling down drives a continuous scroll-linked story
 
 **Atlas Card 3D Reveal Globe Animation**　 ·　 [Play video](../library/by-app/Atlas%20Card/appsites/022-atlas-card-3d-reveal-globe-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.7 s
 
-[Design guide](../guides/appsites/022/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md)
+[Design guide](../guides/appsites/022/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md) · [Atlas Card flows on Refcat](https://refcat.app/en/library/apps/atlas-card-1c06qt)
 
 
 ```text
@@ -158,7 +158,7 @@ In the hero section of Evervault&#x27;s website, an animated payment card slides
 
 **Dub Slide to Compare Interaction**　 ·　 [Play video](../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 14.2 s
 
-[Design guide](../guides/appsites/018/DESIGN.md) · [App design](../guides/apps/dub-a40af3a7/DESIGN.md)
+[Design guide](../guides/appsites/018/DESIGN.md) · [App design](../guides/apps/dub-a40af3a7/DESIGN.md) · [Dub flows on Refcat](https://refcat.app/en/library/apps/dub-11evaw)
 
 
 ```text
@@ -196,7 +196,7 @@ On an editorial article page, a 3D book representation invites exploration with 
 
 **Air Logo Flip to Footer Path Animation**　 ·　 [Play video](../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.5 s
 
-[Design guide](../guides/appsites/016/DESIGN.md) · [App design](../guides/apps/air-ddd06810/DESIGN.md)
+[Design guide](../guides/appsites/016/DESIGN.md) · [App design](../guides/apps/air-ddd06810/DESIGN.md) · [Air flows on Refcat](https://refcat.app/en/library/apps/air-op43bb)
 
 
 ```text
@@ -234,7 +234,7 @@ Super Random Studio&#x27;s mobile interface features two overlapping circular se
 
 **Sequence Polaroid Photos Expand Interaction**　 ·　 [Play video](../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.4 s
 
-[Design guide](../guides/appsites/014/DESIGN.md) · [App design](../guides/apps/sequence-5c8f4e0e/DESIGN.md)
+[Design guide](../guides/appsites/014/DESIGN.md) · [App design](../guides/apps/sequence-5c8f4e0e/DESIGN.md) · [Sequence flows on Refcat](https://refcat.app/en/library/apps/sequence-xahyrq)
 
 
 ```text
@@ -272,7 +272,7 @@ On the landing page hero, dynamic dynamic dynamic dynamic dynamic dynamic replac
 
 **Inkwell Spiral Split Animation**　 ·　 [Play video](../library/by-app/Inkwell/appsites/012-inkwell-spiral-split-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/appsites/012/DESIGN.md) · [App design](../guides/apps/inkwell-4cb86936/DESIGN.md)
+[Design guide](../guides/appsites/012/DESIGN.md) · [App design](../guides/apps/inkwell-4cb86936/DESIGN.md) · [Inkwell flows on Refcat](https://refcat.app/en/library/apps/inkwell-nch3bc)
 
 
 ```text
@@ -291,7 +291,7 @@ Upon initial entrance, a single compressed, stacked visual element in the center
 
 **Collins Tab Icon Animation**　 ·　 [Play video](../library/by-app/Collins/appsites/011-collins-tab-icon-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/appsites/011/DESIGN.md) · [App design](../guides/apps/collins-8eac2fbe/DESIGN.md)
+[Design guide](../guides/appsites/011/DESIGN.md) · [App design](../guides/apps/collins-8eac2fbe/DESIGN.md) · [Collins flows on Refcat](https://refcat.app/en/library/apps/collins-1qlldq)
 
 
 ```text
@@ -348,7 +348,7 @@ An interactive movie visualizer for discovering movies. A full-screen grid of po
 
 **Dropbox Brand Guidelines Menu Interaction**　 ·　 [Play video](../library/by-app/Dropbox%20Brand%20Guidelines/appsites/008-dropbox-brand-guidelines-menu-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.3 s
 
-[Design guide](../guides/appsites/008/DESIGN.md) · [App design](../guides/apps/dropbox-brand-guidelines-17cf77d8/DESIGN.md)
+[Design guide](../guides/appsites/008/DESIGN.md) · [App design](../guides/apps/dropbox-brand-guidelines-17cf77d8/DESIGN.md) · [Dropbox Brand Guidelines flows on Refcat](https://refcat.app/en/library/apps/dropbox-brand-guidelines-qwg262)
 
 
 ```text

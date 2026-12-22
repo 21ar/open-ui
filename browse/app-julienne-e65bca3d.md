@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/julienne-e65bca3d/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/julienne-1t8uma) · [Web](https://refcat.app/en/library/apps/julienne-1umrps)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/julienne-e65bca3d/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

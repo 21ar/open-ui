@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Instagram Story Caption Animation**　 ·　 [Play video](../library/by-app/Instagram/shots/1788-instagram-story-caption-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.2 s
 
-[Design guide](../guides/shots/1788/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/1788/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text
@@ -44,7 +44,7 @@ This interaction demonstrates a dynamic reaction bubble within an Instagram Stor
 
 **Swiggy How India Swiggy&#x27;d 2025 All Levels Complete Celebration Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1778-swiggy-how-india-swiggy-d-2025-all-levels-complete-celebration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1778/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1778/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -63,7 +63,7 @@ Upon completing all levels in the Swiggy 2025 recap, the celebration screen reve
 
 **Duolingo 185 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1771-duolingo-185-day-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.4 s
 
-[Design guide](../guides/shots/1771/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1771/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -101,7 +101,7 @@ During the onboarding flow, a series of video cards automatically carousel from 
 
 **Swiggy Instamart Long Press Summarise Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1754-swiggy-instamart-long-press-summarise-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.1 s
 
-[Design guide](../guides/shots/1754/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1754/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Instamart](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/instamart-1id0oc)
 
 
 ```text
@@ -139,7 +139,7 @@ While scrubbing the audio playback timeline, the current timestamp and chapter t
 
 **Spotify 2025 Wrapped Artist Message Video**　 ·　 [Play video](../library/by-app/Spotify/shots/1735-spotify-2025-wrapped-artist-message-video/video.mp4)　 ·　 2160 × 2160　 ·　 31.1 s
 
-[Design guide](../guides/shots/1735/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1735/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: 2025 Wrapped](https://refcat.app/en/library/apps/spotify-ab0nul/flows/2025-wrapped-f78ouz)
 
 
 ```text
@@ -158,7 +158,7 @@ During the Spotify Wrapped end-of-year recap, a title screen featuring pulsating
 
 **Spotify 2025 Wrapped Badge Reveal Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1733-spotify-2025-wrapped-badge-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.4 s
 
-[Design guide](../guides/shots/1733/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/1733/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Full flow on Refcat: 2025 Wrapped](https://refcat.app/en/library/apps/spotify-ab0nul/flows/2025-wrapped-f78ouz)
 
 
 ```text
@@ -177,7 +177,7 @@ The animation begins with a hand-drawn line tracing a circular path. As the circ
 
 **Wabi Intro Swipe Up Interaction**　 ·　 [Play video](../library/by-app/Wabi/shots/1730-wabi-intro-swipe-up-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 20.1 s
 
-[Design guide](../guides/shots/1730/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/1730/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 
 ```text
@@ -196,7 +196,7 @@ On the initial intro screen, a glossy 3D glass dome rests at the bottom indicati
 
 **Apple App Store Awards 2025 Video Animation**　 ·　 [Play video](../library/by-app/App%20Store/shots/1729-apple-app-store-awards-2025-video-animation/video.mp4)　 ·　 2160 × 2160　 ·　 30.1 s
 
-[Design guide](../guides/shots/1729/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
+[Design guide](../guides/shots/1729/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md) · [App Store flows on Refcat](https://refcat.app/en/library/apps/app-store-198gj9)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction showcases an embedded video player integrated into an App Store
 
 **Duolingo 2025 Recap Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1728-duolingo-2025-recap-animation/video.mp4)　 ·　 2160 × 2160　 ·　 51.3 s
 
-[Design guide](../guides/shots/1728/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1728/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -291,7 +291,7 @@ Upon launching the app, the splash screen initiates an elegant intro sequence. T
 
 **Wabi Invite Code Interaction**　 ·　 [Play video](../library/by-app/Wabi/shots/1711-wabi-invite-code-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1711/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/1711/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Full flow on Refcat: Inviting a user](https://refcat.app/en/library/apps/wabi-rgafye/flows/inviting-a-user-o984wa)
 
 
 ```text
@@ -310,7 +310,7 @@ On the invite code screen, once the six-digit code is filled, a dark &#x27;Next&
 
 **Brainly Splash Animation Story**　 ·　 [Play video](../library/by-app/Brainly/shots/0180-brainly-splash-animation-story/video.mp4)　 ·　 2000 × 2000　 ·　 42.1 s
 
-[Design guide](../guides/shots/0180/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
+[Design guide](../guides/shots/0180/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md) · [Brainly flows on Refcat](https://refcat.app/en/library/apps/brainly-1tfmcz)
 
 
 ```text
@@ -329,7 +329,7 @@ This onboarding flow showcases a multi-step carousel with rich vector animations
 
 **Waterllama Add Water Input**　 ·　 [Play video](../library/by-app/Waterllama/shots/0177-waterllama-add-water-input/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0177/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/shots/0177/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md) · [Full flow on Refcat: Logging water consumption](https://refcat.app/en/library/apps/waterllama-159npz/flows/logging-water-consumption-atjbk8)
 
 
 ```text
@@ -367,7 +367,7 @@ When the user taps the &#x27;Free trial&#x27; toggle switch, the switch slides t
 
 **Brilliant Koji Mascot Bounce Premium Upsell Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/1690-brilliant-koji-mascot-bounce-premium-upsell-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.6 s
 
-[Design guide](../guides/shots/1690/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/1690/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Full flow on Refcat: Subscribing to premium](https://refcat.app/en/library/apps/brilliant-r0cr6l/flows/subscribing-to-premium-fj6kpr)
 
 
 ```text
@@ -386,7 +386,7 @@ Upon loading, action buttons slide up from the bottom. A tall gradient bar then 
 
 **How We Feel Story Burn Fire Animation**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/1665-how-we-feel-story-burn-fire-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/1665/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/shots/1665/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [Full flow on Refcat: Saving a tool (burn the negative)](https://refcat.app/en/library/apps/how-we-feel-1vb2nc/flows/saving-a-tool-burn-the-negative-o640qj)
 
 
 ```text
@@ -405,7 +405,7 @@ When the user initiates the let-go action, a fire ignites at the bottom of the n
 
 **Runbuds Splash with Onboarding Animation**　 ·　 [Play video](../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/video.mp4)　 ·　 2160 × 2160　 ·　 19.4 s
 
-[Design guide](../guides/shots/1663/DESIGN.md) · [App design](../guides/apps/runbuds-45d89db4/DESIGN.md)
+[Design guide](../guides/shots/1663/DESIGN.md) · [App design](../guides/apps/runbuds-45d89db4/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/runbuds-k9rq8n/flows/onboarding-1y7m83)
 
 
 ```text

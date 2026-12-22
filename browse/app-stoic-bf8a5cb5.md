@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/stoic-bf8a5cb5/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/stoic-1u0bez) · [Android](https://refcat.app/en/library/apps/stoic-3tjr1o)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/stoic-bf8a5cb5/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

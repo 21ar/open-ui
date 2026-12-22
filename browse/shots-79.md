@@ -44,7 +44,7 @@ This idle animation features a stylized 3D flashlight on a dark background. The 
 
 **Yazio Mascot Apple Health Permission Animation**　 ·　 [Play video](../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/2059/DESIGN.md) · [App design](../guides/apps/yazio-ff6e02ae/DESIGN.md)
+[Design guide](../guides/shots/2059/DESIGN.md) · [App design](../guides/apps/yazio-ff6e02ae/DESIGN.md) · [Yazio flows on Refcat](https://refcat.app/en/library/apps/yazio-n7ky7z)
 
 
 ```text
@@ -82,7 +82,7 @@ When the keyboard dismisses, the multiline text input container collapses and tr
 
 **ChatGPT Voice Blob Gradient Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.8 s
 
-[Design guide](../guides/shots/2039/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/2039/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [Full flow on Refcat: Asking ChatGPT (voice)](https://refcat.app/en/library/apps/chatgpt-150fkl/flows/asking-chatgpt-voice-1cinkv)
 
 
 ```text
@@ -101,7 +101,7 @@ In ChatGPT voice mode, a fluid blue gradient orb gently pulses and morphs in the
 
 **Duolingo Cards Spin Mascot Word Wizard Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.6 s
 
-[Design guide](../guides/shots/2033/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2033/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -196,7 +196,7 @@ The paywall screen features an automated, continuously scrolling ticker of color
 
 **X Themed Like Animation**　 ·　 [Play video](../library/by-app/X/shots/1981-x-themed-like-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/shots/1981/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/1981/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text
@@ -215,7 +215,7 @@ Tapping the like button triggers a custom SpaceX themed easter egg animation. Th
 
 **Google Gemini Input Gradient Pulse Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.6 s
 
-[Design guide](../guides/shots/1973/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/shots/1973/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md) · [Full flow on Refcat: Asking gemini using voice input](https://refcat.app/en/library/apps/google-gemini-1rh7aq/flows/asking-gemini-using-voice-input-a69tsk)
 
 
 ```text
@@ -234,7 +234,7 @@ When the user taps the input field, the keyboard slides up from the bottom, and 
 
 **Bevel Fab Icon Rotate Menu Pop Interaction**　 ·　 [Play video](../library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1955/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/1955/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Bevel flows on Refcat](https://refcat.app/en/library/apps/bevel-1oygxh)
 
 
 ```text
@@ -253,7 +253,7 @@ Tapping the floating action button (FAB) at the bottom right triggers a cohesive
 
 **Google Gemini Response Gradient Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/1954-google-gemini-response-gradient-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1954/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/shots/1954/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md) · [Google Gemini flows on Refcat](https://refcat.app/en/library/apps/google-gemini-1rh7aq)
 
 
 ```text
@@ -272,7 +272,7 @@ The interaction triggers an AI greeting that fades and slides up into the chat a
 
 **Cosmos Share Shots Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 21.4 s
 
-[Design guide](../guides/shots/1953/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/shots/1953/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md) · [Cosmos flows on Refcat](https://refcat.app/en/library/apps/cosmos-2mqoeg)
 
 
 ```text
@@ -329,7 +329,7 @@ The interaction begins when the user long-presses the primary &#x27;Hold &amp; s
 
 **Swiggy Scenes Circular Filter Menu Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/1939/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1939/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Scenes](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/scenes-16ww22)
 
 
 ```text
@@ -348,7 +348,7 @@ This interaction showcases a unique circular filter menu positioned at the botto
 
 **Zara Menu Swipe Interaction**　 ·　 [Play video](../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1901/DESIGN.md) · [App design](../guides/apps/zara-3e08adeb/DESIGN.md)
+[Design guide](../guides/shots/1901/DESIGN.md) · [App design](../guides/apps/zara-3e08adeb/DESIGN.md) · [Zara flows on Refcat](https://refcat.app/en/library/apps/zara-1grxld)
 
 
 ```text
@@ -466,7 +466,7 @@ An onboarding tooltip is anchored above a content card, providing instructional 
 
 **Instagram Celebrate Reel Views Confetti Pop Animation**　 ·　 [Play video](../library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.8 s
 
-[Design guide](../guides/shots/1850/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/1850/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text

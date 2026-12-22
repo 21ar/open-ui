@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Particle News Onboarding Carousel Dots Animation**　 ·　 [Play video](../library/by-app/Particle%20News/shots/1272-particle-news-onboarding-carousel-dots-animation/video.mp4)　 ·　 2000 × 2000　 ·　 20.9 s
 
-[Design guide](../guides/shots/1272/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md)
+[Design guide](../guides/shots/1272/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/particle-news-4hp3qv/flows/onboarding-9rc6wv)
 
 
 ```text
@@ -44,7 +44,7 @@ This onboarding sequence showcases a highly interactive carousel where each slid
 
 **Uglycash Get Started Gyroscope Interaction**　 ·　 [Play video](../library/by-app/Uglycash/shots/1276-uglycash-get-started-gyroscope-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/1276/DESIGN.md) · [App design](../guides/apps/uglycash-d8c4dd59/DESIGN.md)
+[Design guide](../guides/shots/1276/DESIGN.md) · [App design](../guides/apps/uglycash-d8c4dd59/DESIGN.md) · [Uglycash flows on Refcat](https://refcat.app/en/library/apps/uglycash-1o27vm)
 
 
 ```text
@@ -63,7 +63,7 @@ The onboarding screen for Uglycash uses the device&#x27;s gyroscope to create a 
 
 **Particle News Splash**　 ·　 [Play video](../library/by-app/Particle%20News/shots/1273-particle-news-splash/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/1273/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md)
+[Design guide](../guides/shots/1273/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md) · [Particle News flows on Refcat](https://refcat.app/en/library/apps/particle-news-4hp3qv)
 
 
 ```text
@@ -82,7 +82,7 @@ The app opens with a centered circular logo on a white background. The logo scal
 
 **Not Boring Camera Colorway Picker Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Camera/shots/1281-not-boring-camera-colorway-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/1281/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md)
+[Design guide](../guides/shots/1281/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md) · [Not Boring Camera flows on Refcat](https://refcat.app/en/library/apps/not-boring-camera-jfr23z)
 
 
 ```text
@@ -101,7 +101,7 @@ The onboarding sequence transitions from permissions to a theme selection screen
 
 **Not Boring Camera Get Started Background Animation**　 ·　 [Play video](../library/by-app/Not%20Boring%20Camera/shots/1282-not-boring-camera-get-started-background-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1282/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md)
+[Design guide](../guides/shots/1282/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md) · [Not Boring Camera flows on Refcat](https://refcat.app/en/library/apps/not-boring-camera-jfr23z)
 
 
 ```text
@@ -120,7 +120,7 @@ An elegant onboarding splash screen featuring a dark grid background with a shad
 
 **Meta AI Add Device Illustration Animation**　 ·　 [Play video](../library/by-app/Meta%20AI/shots/1283-meta-ai-add-device-illustration-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1283/DESIGN.md) · [App design](../guides/apps/meta-ai-a5a4e8e5/DESIGN.md)
+[Design guide](../guides/shots/1283/DESIGN.md) · [App design](../guides/apps/meta-ai-a5a4e8e5/DESIGN.md) · [Full flow on Refcat: Setting up a Meta device](https://refcat.app/en/library/apps/meta-ai-cmdbaw/flows/setting-up-a-meta-device-1rm7j4)
 
 
 ```text
@@ -139,7 +139,7 @@ This onboarding screen for adding a Meta AI device features an ambient idle anim
 
 **Not Boring Camera Dial Swipe Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Camera/shots/1287-not-boring-camera-dial-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 48.2 s
 
-[Design guide](../guides/shots/1287/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md)
+[Design guide](../guides/shots/1287/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md) · [Not Boring Camera flows on Refcat](https://refcat.app/en/library/apps/not-boring-camera-jfr23z)
 
 
 ```text

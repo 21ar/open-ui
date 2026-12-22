@@ -82,7 +82,7 @@ This interaction showcases a Net Promoter Score (NPS) feedback form housed in a 
 
 **Queue Update Button Shimmer Animation**　 ·　 [Play video](../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/1207/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/1207/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Queue · Podcasts flows on Refcat](https://refcat.app/en/library/apps/queue-1vco9d)
 
 
 ```text
@@ -120,7 +120,7 @@ Upon loading the onboarding screen, the Sudoku board&#x27;s numbers animate into
 
 **Family Accounts Mascot Animation**　 ·　 [Play video](../library/by-app/Family/shots/1222-family-accounts-mascot-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1222/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1222/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -158,7 +158,7 @@ This onboarding screen features a custom time picker for setting a daily reminde
 
 **Toss OTP Successful Animation**　 ·　 [Play video](../library/by-app/Toss/shots/1220-toss-otp-successful-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1220/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/shots/1220/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md) · [Toss flows on Refcat](https://refcat.app/en/library/apps/toss-1cn9n6)
 
 
 ```text
@@ -200,7 +200,7 @@ This onboarding flow guides users through Sudoku basics. It uses animated highli
 
 **CapWords Onboarding Capture Interaction**　 ·　 [Play video](../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.9 s
 
-[Design guide](../guides/shots/1219/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/shots/1219/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/capwords-q1qp7g/flows/onboarding-1cl0q8)
 
 
 ```text
@@ -219,7 +219,7 @@ This onboarding flow guides users through the app&#x27;s core value proposition.
 
 **CapWords Swipe Cards Gesture Tip Interaction**　 ·　 [Play video](../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.6 s
 
-[Design guide](../guides/shots/1215/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/shots/1215/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md) · [CapWords flows on Refcat](https://refcat.app/en/library/apps/capwords-q1qp7g)
 
 
 ```text
@@ -257,7 +257,7 @@ In this onboarding level selection screen, tapping any difficulty card triggers 
 
 **CapWords Intro Dots Animation**　 ·　 [Play video](../library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/1217/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/shots/1217/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md) · [CapWords flows on Refcat](https://refcat.app/en/library/apps/capwords-q1qp7g)
 
 
 ```text
@@ -276,7 +276,7 @@ Upon launching, a single green dot on a grid background ripples outward into a c
 
 **CapWords Feature Sheet Card Pop Animation**　 ·　 [Play video](../library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1223/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/shots/1223/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md) · [CapWords flows on Refcat](https://refcat.app/en/library/apps/capwords-q1qp7g)
 
 
 ```text
@@ -295,7 +295,7 @@ Upon triggering the feature sheet, a bottom sheet slides up smoothly from the bo
 
 **CapWords Splash**　 ·　 [Play video](../library/by-app/CapWords/shots/1225-capwords-splash/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1225/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/shots/1225/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md) · [CapWords flows on Refcat](https://refcat.app/en/library/apps/capwords-q1qp7g)
 
 
 ```text
@@ -314,7 +314,7 @@ The app starts with a central line-art logo on a grid. The logo scales down and 
 
 **CapWords Snap Mask Interaction**　 ·　 [Play video](../library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/1226/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/shots/1226/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md) · [Full flow on Refcat: Daily snaps](https://refcat.app/en/library/apps/capwords-q1qp7g/flows/daily-snaps-1vm3v4)
 
 
 ```text
@@ -333,7 +333,7 @@ Upon tapping the shutter button, the camera interface transitions into a selecti
 
 **Zero Fasting Setup Sequence Animation**　 ·　 [Play video](../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/1228/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
+[Design guide](../guides/shots/1228/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md) · [Full flow on Refcat: Starting a fast](https://refcat.app/en/library/apps/zero-1fm6pv/flows/starting-a-fast-autnsz)
 
 
 ```text
@@ -352,7 +352,7 @@ Upon entering the summary screen, the app sequentially reveals the user&#x27;s c
 
 **Starbucks Kenya Theme Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/1230/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/shots/1230/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md) · [Starbucks flows on Refcat](https://refcat.app/en/library/apps/starbucks-2kwzj1)
 
 
 ```text
@@ -371,7 +371,7 @@ The interaction begins with a full-screen illustration of an elephant in a jungl
 
 **Starbucks India Estates Theme Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/1241/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/shots/1241/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md) · [Starbucks flows on Refcat](https://refcat.app/en/library/apps/starbucks-2kwzj1)
 
 
 ```text
@@ -390,7 +390,7 @@ Upon launching the app, a vibrant splash screen displays Indian-themed mandalas 
 
 **Starbucks Italian Theme Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1231/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/shots/1231/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md) · [Starbucks flows on Refcat](https://refcat.app/en/library/apps/starbucks-2kwzj1)
 
 
 ```text
@@ -409,7 +409,7 @@ This app launch sequence begins with a warm, illustrated splash screen featuring
 
 **Starbucks Sumatra Theme Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1232/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/shots/1232/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md) · [Starbucks flows on Refcat](https://refcat.app/en/library/apps/starbucks-2kwzj1)
 
 
 ```text
@@ -428,7 +428,7 @@ Upon app launch, a full-screen Sumatra tiger illustration slides downward out of
 
 **Abode Shuffle Names Interaction**　 ·　 [Play video](../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/1233/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/shots/1233/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md) · [Abode flows on Refcat](https://refcat.app/en/library/apps/abode-s1vxjf)
 
 
 ```text
@@ -447,7 +447,7 @@ This interaction demonstrates a fun and engaging way to generate name suggestion
 
 **Abode Tap to Create Interaction**　 ·　 [Play video](../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.2 s
 
-[Design guide](../guides/shots/1242/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/shots/1242/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md) · [Full flow on Refcat: Creating a new Abode](https://refcat.app/en/library/apps/abode-s1vxjf/flows/creating-a-new-abode-1xhpf1)
 
 
 ```text
@@ -466,7 +466,7 @@ A multi-tap onboarding flow featuring a blue mascot. Tapping the mascot triggers
 
 **Abode Theme Picker Interaction**　 ·　 [Play video](../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.9 s
 
-[Design guide](../guides/shots/1234/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/shots/1234/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md) · [Abode flows on Refcat](https://refcat.app/en/library/apps/abode-s1vxjf)
 
 
 ```text

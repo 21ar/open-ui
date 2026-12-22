@@ -44,7 +44,7 @@ Upon tapping the central play button, the circular timer interface dynamically e
 
 **Zomato Image Preview Slider**　 ·　 [Play video](../library/by-app/Zomato/shots/0614-zomato-image-preview-slider/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0614/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/0614/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -101,7 +101,7 @@ When the user drags the red video shutter button to the right towards the lock i
 
 **MasterClass Value Prop Story Swipe**　 ·　 [Play video](../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0526/DESIGN.md) · [App design](../guides/apps/masterclass-97e43ad5/DESIGN.md)
+[Design guide](../guides/shots/0526/DESIGN.md) · [App design](../guides/apps/masterclass-97e43ad5/DESIGN.md) · [MasterClass flows on Refcat](https://refcat.app/en/library/apps/masterclass-gyxacg)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction showcases a highly polished stats view in a running app. Tappin
 
 **Duolingo 2026 Year in Review Story Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2154-duolingo-2026-year-in-review-story-animation/video.mp4)　 ·　 720 × 720　 ·　 2.5 s
 
-[Design guide](../guides/shots/2154/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/2154/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Year in review](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/year-in-review-1sklr5)
 
 
 ```text
@@ -177,7 +177,7 @@ At the top of a subscription paywall modal, a series of playful hand-drawn illus
 
 **Telegram Pull Down Story Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.9 s
 
-[Design guide](../guides/shots/0476/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0476/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Full flow on Refcat: View a story](https://refcat.app/en/library/apps/telegram-ukgqev/flows/view-a-story-pzj2pg)
 
 
 ```text
@@ -215,7 +215,7 @@ Pinching inward on an active list shrinks and morphs the entire screen into a si
 
 **Not Boring Timer Set Stopwatch**　 ·　 [Play video](../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0286/DESIGN.md) · [App design](../guides/apps/not-boring-timer-3870aee6/DESIGN.md)
+[Design guide](../guides/shots/0286/DESIGN.md) · [App design](../guides/apps/not-boring-timer-3870aee6/DESIGN.md) · [Full flow on Refcat: Starting a stopwatch](https://refcat.app/en/library/apps/not-boring-timer-sjhywb/flows/starting-a-stopwatch-c445m4)
 
 
 ```text
@@ -253,7 +253,7 @@ During an onboarding setup step requesting notification permissions, a simulated
 
 **Revolut Single Use Pulse Card Sweep Morph Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.1 s
 
-[Design guide](../guides/shots/2115/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/2115/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -272,7 +272,7 @@ This idle animation features a soft, dark blurred shape that travels diagonally 
 
 **Wabi Soothing Loading Fade Reveal Animation**　 ·　 [Play video](../library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.6 s
 
-[Design guide](../guides/shots/2079/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/shots/2079/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 
 ```text
@@ -352,7 +352,7 @@ Control, Clarity, Ownership, Confidence, Retention.
 
 **FocusFlight Duration Slider Swipe Interaction**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/1705/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/shots/1705/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md) · [FocusFlight flows on Refcat](https://refcat.app/en/library/apps/focusflight-1lz4u7)
 
 
 ```text
@@ -390,7 +390,7 @@ Tapping on notification category toggles triggers a springy micro-interaction. T
 
 **Apple TV Add to Watchlist Check Path Animation**　 ·　 [Play video](../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.1 s
 
-[Design guide](../guides/shots/1702/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md)
+[Design guide](../guides/shots/1702/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md) · [Full flow on Refcat: Adding a movie to watchlist](https://refcat.app/en/library/apps/apple-tv-1dk89k/flows/adding-a-movie-to-watchlist-a02v0y)
 
 
 ```text
@@ -428,7 +428,7 @@ When the user taps &#x27;Close Incognito tabs&#x27; on the incognito landing scr
 
 **Sesame Allow Location Permission Pulse Animation**　 ·　 [Play video](../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.3 s
 
-[Design guide](../guides/shots/1672/DESIGN.md) · [App design](../guides/apps/sesame-4a371f0d/DESIGN.md)
+[Design guide](../guides/shots/1672/DESIGN.md) · [App design](../guides/apps/sesame-4a371f0d/DESIGN.md) · [Full flow on Refcat: Permissions](https://refcat.app/en/library/apps/sesame-oqernm/flows/permissions-c5fb0l)
 
 
 ```text
@@ -466,7 +466,7 @@ In landscape mode, tapping the multiview icon slides in a right-hand sidebar con
 
 **Apple Games Header Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1596/DESIGN.md) · [App design](../guides/apps/apple-games-589966a8/DESIGN.md)
+[Design guide](../guides/shots/1596/DESIGN.md) · [App design](../guides/apps/apple-games-589966a8/DESIGN.md) · [Apple Games flows on Refcat](https://refcat.app/en/library/apps/apple-games-7ic12y)
 
 
 ```text

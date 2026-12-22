@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Duolingo Chess Hard Puzzle Cloud Burst Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/video.mp4)　 ·　 2000 × 2000　 ·　 11.2 s
 
-[Design guide](../guides/shots/1461/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1461/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Completing a lesson (chess)](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/completing-a-lesson-chess-5nmb6a)
 
 
 ```text
@@ -63,7 +63,7 @@ In an onboarding modal sheet, a widget representation smoothly morphs and resize
 
 **Shop Add to Cart Image Drop Interaction**　 ·　 [Play video](../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1456/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/shots/1456/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Full flow on Refcat: Adding to cart](https://refcat.app/en/library/apps/shop-11qegk/flows/adding-to-cart-12se2e)
 
 
 ```text
@@ -82,7 +82,7 @@ Tapping the primary CTA triggers a spinner inside the button. Once the request s
 
 **Google Photos Logo Spin to Backup Loader Animation**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1441/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/shots/1441/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md) · [Full flow on Refcat: Enabling backup](https://refcat.app/en/library/apps/google-photos-1yfrtq/flows/enabling-backup-jbug8y)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction demonstrates a sophisticated manual camera control system. Tapp
 
 **Suno Create Song Popup Background Animation**　 ·　 [Play video](../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/1405/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md)
+[Design guide](../guides/shots/1405/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md) · [Full flow on Refcat: Creating a song with text](https://refcat.app/en/library/apps/suno-1xzvgo/flows/creating-a-song-with-text-b5o0sp)
 
 
 ```text
@@ -158,7 +158,7 @@ The interaction features a persistent idle animation in the background of a &#x2
 
 **Family Wallet Card Morph to Screen Transition**　 ·　 [Play video](../library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/1382/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1382/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Wallets](https://refcat.app/en/library/apps/family-1wvope/flows/wallets-12u1ew)
 
 
 ```text
@@ -177,7 +177,7 @@ Tapping the overflow menu on a wallet card triggers a shared element morph trans
 
 **Family Backup Card Scale on Button Click Transition**　 ·　 [Play video](../library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1381/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1381/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Backing up a wallet](https://refcat.app/en/library/apps/family-1wvope/flows/backing-up-a-wallet-1bmi7v)
 
 
 ```text
@@ -196,7 +196,7 @@ On the iCloud Backup screen, tapping the &#x27;Continue&#x27; CTA button on the 
 
 **Family Backup Card Scale on Page Transition**　 ·　 [Play video](../library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1380/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1380/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Backing up a wallet](https://refcat.app/en/library/apps/family-1wvope/flows/backing-up-a-wallet-1bmi7v)
 
 
 ```text
@@ -215,7 +215,7 @@ Upon tapping the acknowledgment button on the bottom sheet modal, the sheet slid
 
 **Family Contextual Sheet Buttom Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1379-family-contextual-sheet-buttom-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1379/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1379/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -234,7 +234,7 @@ Upon tapping the bottom action button on a transfer screen, a dark contextual bo
 
 **Duolingo Daily Quest Chest Progress Fill Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/1374/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1374/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Quests](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/quests-1u1i6u)
 
 
 ```text
@@ -253,7 +253,7 @@ On Duolingo&#x27;s Daily Quests screen, a quest item tracking learning time fill
 
 **CRED Spin the Wheel Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.3 s
 
-[Design guide](../guides/shots/1372/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1372/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -272,7 +272,7 @@ From the home feed, a spin-the-wheel card transitions open into a dedicated gami
 
 **Family Buttons Icons Morph Between Sheet Screen Transition**　 ·　 [Play video](../library/by-app/Family/shots/1369-family-buttons-icons-morph-between-sheet-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/1369/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1369/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -291,7 +291,7 @@ Upon selecting &#x27;New Group&#x27;, a confirmation bottom sheet slides up with
 
 **Family Share Feedback Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1368-family-share-feedback-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/1368/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1368/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -310,7 +310,7 @@ A feedback flow presented inside an interactive bottom sheet that seamlessly res
 
 **Family Sequence of Sheets Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1367-family-sequence-of-sheets-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/1367/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1367/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -329,7 +329,7 @@ In the Family crypto wallet app, tapping through nested detail views inside a fl
 
 **Family List to Screen Morph Fluid Graph Transition**　 ·　 [Play video](../library/by-app/Family/shots/1363-family-list-to-screen-morph-fluid-graph-transition/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1363/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1363/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -348,7 +348,7 @@ Tapping a crypto asset item triggers a seamless shared element morph expansion f
 
 **Family Contextual Continuity Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1362-family-contextual-continuity-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1362/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1362/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -367,7 +367,7 @@ Tapping &#x27;Continue&#x27; on the token swap screen dismisses the numeric keyp
 
 **Family Fluid Tab Switch Text Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1361-family-fluid-tab-switch-text-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1361/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1361/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -386,7 +386,7 @@ Tapping between the Tokens and Collectibles tabs triggers a fluid state transiti
 
 **Family Button Morph to Sheet Button Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1359-family-button-morph-to-sheet-button-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1359/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1359/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -405,7 +405,7 @@ In Family&#x27;s swap confirmation screen, tapping the slippage pill triggers a 
 
 **Family Transfer Options Sheet Checkbox Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1358/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1358/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -424,7 +424,7 @@ Tapping the &#x27;Options&#x27; pill button on the transaction confirmation scre
 
 **Family Button to Sheet Blend Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1357-family-button-to-sheet-blend-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/1357/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1357/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -443,7 +443,7 @@ On a crypto token approval sheet, tapping the &#x27;Confirm&#x27; button trigger
 
 **Retro New Album Creation**　 ·　 [Play video](../library/by-app/Retro/shots/0140-retro-new-album-creation/video.mp4)　 ·　 2000 × 2000　 ·　 10.7 s
 
-[Design guide](../guides/shots/0140/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/0140/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -462,7 +462,7 @@ During the album creation process, typing in the input field dynamically renders
 
 **Family Bottom Navigation Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1356/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1356/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text

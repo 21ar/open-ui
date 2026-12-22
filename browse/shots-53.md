@@ -44,7 +44,7 @@ In the FocusPomo app, stopping an active focus session requires a deliberate hol
 
 **Lake Scribble Selection Effect**　 ·　 [Play video](../library/by-app/Lake/shots/0559-lake-scribble-selection-effect/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/0559/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/0559/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text
@@ -63,7 +63,7 @@ On the onboarding screen of the Lake coloring app, tapping a selection button tr
 
 **Lake Ink Fill Selection Effect**　 ·　 [Play video](../library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/0560/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/0560/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text
@@ -82,7 +82,7 @@ When a user selects an option on the onboarding screen, the hand-drawn icon fill
 
 **Lake Onboarding Illustration Paint Effect**　 ·　 [Play video](../library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/video.mp4)　 ·　 2000 × 2000　 ·　 12.6 s
 
-[Design guide](../guides/shots/0561/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/0561/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text
@@ -101,7 +101,7 @@ During the onboarding flow of the Lake coloring app, each step presents a beauti
 
 **Lake Journal Cover Picker**　 ·　 [Play video](../library/by-app/Lake/shots/0563-lake-journal-cover-picker/video.mp4)　 ·　 2000 × 2000　 ·　 10.7 s
 
-[Design guide](../guides/shots/0563/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/0563/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text
@@ -120,7 +120,7 @@ Users customize their journal cover by tapping a horizontal color palette. Tappi
 
 **Lake Journal Card Revel Animation**　 ·　 [Play video](../library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0564/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/0564/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text
@@ -139,7 +139,7 @@ This interaction features an automatic, looping illustration transition within a
 
 **Lake Mood Picker Interaction**　 ·　 [Play video](../library/by-app/Lake/shots/0571-lake-mood-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.2 s
 
-[Design guide](../guides/shots/0571/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/shots/0571/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md) · [Lake flows on Refcat](https://refcat.app/en/library/apps/lake-1j2gpy)
 
 
 ```text
@@ -272,7 +272,7 @@ In this onboarding flow, users swipe collage cards left or right to tune their f
 
 **Family Creating Wallet Card Animation**　 ·　 [Play video](../library/by-app/Family/shots/0573-family-creating-wallet-card-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0573/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0573/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Full flow on Refcat: Setting up a wallet](https://refcat.app/en/library/apps/family-1wvope/flows/setting-up-a-wallet-1e0lf2)
 
 
 ```text
@@ -348,7 +348,7 @@ Upon entering the premium features screen, a 3x3 grid of custom app icons animat
 
 **CRED Paid Check Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0588-cred-paid-check-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0588/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0588/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -367,7 +367,7 @@ Upon successful payment completion, the central target-like graphic transitions 
 
 **Family Key to Lock Animation**　 ·　 [Play video](../library/by-app/Family/shots/0580-family-key-to-lock-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0580/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0580/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -386,7 +386,7 @@ During an onboarding flow, tapping the continue button triggers a smooth transit
 
 **Family Bottom Modal to Card Morph**　 ·　 [Play video](../library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0583/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0583/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -405,7 +405,7 @@ Upon tapping the &#x27;Continue&#x27; button in an onboarding bottom sheet, the 
 
 **Family Shield to Card Flip Animation**　 ·　 [Play video](../library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/0584/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0584/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -424,7 +424,7 @@ Upon triggering the transition, the blue shield illustration on the onboarding b
 
 **Apple Stocks Splash**　 ·　 [Play video](../library/by-app/Stocks/shots/0589-apple-stocks-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0589/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
+[Design guide](../guides/shots/0589/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md) · [Stocks flows on Refcat](https://refcat.app/en/library/apps/stocks-1m6r4e)
 
 
 ```text
@@ -443,7 +443,7 @@ Upon completing the initial load, the Stocks app transitions from its welcome sp
 
 **CRED Scanning Loader**　 ·　 [Play video](../library/by-app/CRED/shots/0590-cred-scanning-loader/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0590/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0590/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text

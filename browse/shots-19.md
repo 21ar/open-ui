@@ -63,7 +63,7 @@ The animation begins with a series of descriptive words (&#x27;Dramatic&#x27;, &
 
 **Kraken Welcome Value Prop**　 ·　 [Play video](../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4)　 ·　 2000 × 2000　 ·　 16.0 s
 
-[Design guide](../guides/shots/0486/DESIGN.md) · [App design](../guides/apps/kraken-3515dc3d/DESIGN.md)
+[Design guide](../guides/shots/0486/DESIGN.md) · [App design](../guides/apps/kraken-3515dc3d/DESIGN.md) · [Kraken flows on Refcat](https://refcat.app/en/library/apps/kraken-7xfvti)
 
 
 ```text
@@ -82,7 +82,7 @@ The onboarding flow begins with a splash screen where the central logo scales do
 
 **Apple Watch Close Apps Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/video.mp4)　 ·　 960 × 960　 ·　 3.5 s
 
-[Design guide](../guides/shots/0450/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0450/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -101,7 +101,7 @@ In the watchOS app switcher, swiping left on an app card reveals a red delete bu
 
 **Family Splash**　 ·　 [Play video](../library/by-app/Family/shots/0440-family-splash/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0440/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/0440/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -120,7 +120,7 @@ Upon launching the app, a sparse white canvas quickly erupts as a vibrant collec
 
 **Medium Splash**　 ·　 [Play video](../library/by-app/Medium/shots/0430-medium-splash/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0430/DESIGN.md) · [App design](../guides/apps/medium-d404968e/DESIGN.md)
+[Design guide](../guides/shots/0430/DESIGN.md) · [App design](../guides/apps/medium-d404968e/DESIGN.md) · [Medium flows on Refcat](https://refcat.app/en/library/apps/medium-1w15kg)
 
 
 ```text
@@ -158,7 +158,7 @@ When a blocked app is opened, a calm interstitial screen appears. It begins with
 
 **Instagram Story Music Mode Shuffle**　 ·　 [Play video](../library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/video.mp4)　 ·　 2000 × 2000　 ·　 29.4 s
 
-[Design guide](../guides/shots/0424/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0424/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Creating a story](https://refcat.app/en/library/apps/instagram-ze848y/flows/creating-a-story-w9a68b)
 
 
 ```text
@@ -196,7 +196,7 @@ The interaction begins on a vibrant red radial gradient screen with the text &#x
 
 **Elevate Solved Tick Animation**　 ·　 [Play video](../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.2 s
 
-[Design guide](../guides/shots/0410/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/0410/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 
 ```text
@@ -219,7 +219,7 @@ Engagement, Encourages Goal Setting
 
 **Klima Splash Background Shuffle**　 ·　 [Play video](../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0405/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md)
+[Design guide](../guides/shots/0405/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md) · [Klima flows on Refcat](https://refcat.app/en/library/apps/klima-1w6cqc)
 
 
 ```text
@@ -238,7 +238,7 @@ Upon launching, the app displays a lush, looping nature video as a background wi
 
 **Riveo Pricing Sheet**　 ·　 [Play video](../library/by-app/Riveo/shots/0391-riveo-pricing-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0391/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/shots/0391/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md) · [Riveo flows on Refcat](https://refcat.app/en/library/apps/riveo-tyfkq8)
 
 
 ```text
@@ -257,7 +257,7 @@ The pricing sheet displays subscription options over a dynamic, cinematic backgr
 
 **Endel Pricing Screen Pop**　 ·　 [Play video](../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0388/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/shots/0388/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md) · [Endel flows on Refcat](https://refcat.app/en/library/apps/endel-1a91gk)
 
 
 ```text
@@ -409,7 +409,7 @@ This onboarding flow uses a story-style format with a segmented progress bar at 
 
 **Duolingo ABC Level Picker**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0329/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/shots/0329/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Duolingo ABC flows on Refcat](https://refcat.app/en/library/apps/duolingo-abc-1ht9te)
 
 
 ```text
@@ -428,7 +428,7 @@ In the Duolingo ABC level picker, users swipe horizontally to navigate between l
 
 **Duolingo ABC Onboarding**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 16.4 s
 
-[Design guide](../guides/shots/0327/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/shots/0327/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/duolingo-abc-1ht9te/flows/onboarding-63f1b3)
 
 
 ```text
@@ -447,7 +447,7 @@ The onboarding flow begins with an age input field that activates the primary ac
 
 **Amie Todo Actions**　 ·　 [Play video](../library/by-app/Amie/shots/0321-amie-todo-actions/video.mp4)　 ·　 2000 × 2000　 ·　 24.3 s
 
-[Design guide](../guides/shots/0321/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0321/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Full flow on Refcat: Todos](https://refcat.app/en/library/apps/amie-1j0kr5/flows/todos-gy4qfk)
 
 
 ```text
@@ -466,7 +466,7 @@ The interaction showcases a task creation flow in the Amie app. Tapping the &#x2
 
 **Amie Free Busy Toggle**　 ·　 [Play video](../library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0318/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0318/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Amie flows on Refcat](https://refcat.app/en/library/apps/amie-1j0kr5)
 
 
 ```text

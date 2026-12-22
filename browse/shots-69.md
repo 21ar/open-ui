@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Revolut Graph Glow Load Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/1106/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1106/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -44,7 +44,7 @@ When navigating to the Bitcoin details page in Revolut, the price chart loads wi
 
 **Revolut Graph Glow Drag Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/1108/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1108/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -63,7 +63,7 @@ This interaction showcases a premium data-exploration experience on a financial 
 
 **Revolut 3D Card Rotate Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/1102/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1102/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction showcases Revolut&#x27;s premium card tiers. Users can swipe ho
 
 **Family Intro Splash Animation**　 ·　 [Play video](../library/by-app/Family/shots/1110-family-intro-splash-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/1110/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1110/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -105,7 +105,7 @@ Visual storytelling, Memorable
 
 **GO Club Splash**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1111-go-club-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/1111/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/shots/1111/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [GO Club flows on Refcat](https://refcat.app/en/library/apps/go-club-1lh6yx)
 
 
 ```text
@@ -124,7 +124,7 @@ The splash screen begins with a minimalist white loading arc spinning on a solid
 
 **Google Arts &amp; Culture Logo Stroke Animation**　 ·　 [Play video](../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1112/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
+[Design guide](../guides/shots/1112/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md) · [Google Arts &amp; Culture flows on Refcat](https://refcat.app/en/library/apps/google-arts-culture-15p9mg)
 
 
 ```text
@@ -143,7 +143,7 @@ Upon launching the onboarding flow, the Google Arts &amp; Culture ampersand logo
 
 **Google Arts &amp; Culture Interests Drop Pop Interaction**　 ·　 [Play video](../library/by-app/Google%20Arts%20%26%20Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/1113/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
+[Design guide](../guides/shots/1113/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md) · [Full flow on Refcat: Editing interests](https://refcat.app/en/library/apps/google-arts-culture-15p9mg/flows/editing-interests-9p36fk)
 
 
 ```text
@@ -162,7 +162,7 @@ Upon entering the onboarding step, circular interest cards drop from the top of 
 
 **GO Club Steps Count Text Animation**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1114-go-club-steps-count-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1114/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/shots/1114/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [Full flow on Refcat: Steps](https://refcat.app/en/library/apps/go-club-1lh6yx/flows/steps-1pdjlk)
 
 
 ```text
@@ -181,7 +181,7 @@ In this step goal setup screen, tapping the plus or minus buttons triggers a rol
 
 **GO Club Steps Graph Switch Animation**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1115-go-club-steps-graph-switch-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1115/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/shots/1115/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [Full flow on Refcat: Steps](https://refcat.app/en/library/apps/go-club-1lh6yx/flows/steps-1pdjlk)
 
 
 ```text
@@ -219,7 +219,7 @@ This interaction demonstrates a playful and skeuomorphic transition between an i
 
 **Blinkit Mode Switch Screen Transition**　 ·　 [Play video](../library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1118/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/1118/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -238,7 +238,7 @@ This interaction showcases a thematic toggle switcher in the Blinkit app. Tappin
 
 **GO Club Graph Tap Text Animation**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1119-go-club-graph-tap-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1119/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/shots/1119/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [GO Club flows on Refcat](https://refcat.app/en/library/apps/go-club-1lh6yx)
 
 
 ```text
@@ -295,7 +295,7 @@ The interaction begins with a tap on a card pack icon, triggering a full-screen 
 
 **Numo Confetti Animation**　 ·　 [Play video](../library/by-app/Numo/shots/1124-numo-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1124/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md)
+[Design guide](../guides/shots/1124/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md) · [Full flow on Refcat: Changing confetti](https://refcat.app/en/library/apps/numo-1ixbyf/flows/changing-confetti-1538wa)
 
 
 ```text
@@ -314,7 +314,7 @@ Upon entering the streak screen, a gentle burst of blue confetti particles, comp
 
 **Vocabulary Streak Sheet Interaction**　 ·　 [Play video](../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1128/DESIGN.md) · [App design](../guides/apps/vocabulary-bdc752c9/DESIGN.md)
+[Design guide](../guides/shots/1128/DESIGN.md) · [App design](../guides/apps/vocabulary-bdc752c9/DESIGN.md) · [Vocabulary flows on Refcat](https://refcat.app/en/library/apps/vocabulary-15th1u)
 
 
 ```text
@@ -352,7 +352,7 @@ This interaction features a custom 2D pad controller designed for tuning sound w
 
 **Swiggy One Blck Invitation Reveal Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1130/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1130/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Swiggy One membership](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/swiggy-one-membership-1amksu)
 
 
 ```text
@@ -371,7 +371,7 @@ This onboarding animation features a dark, metallic envelope that automatically 
 
 **Instagram Long Press Reaction Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/1131/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/1131/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Full flow on Refcat: Sending a reaction](https://refcat.app/en/library/apps/instagram-ze848y/flows/sending-a-reaction-164w1q)
 
 
 ```text
@@ -390,7 +390,7 @@ Upon tapping the heart reaction in the long-press context menu, the menu quickly
 
 **Family Continuity Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1133-family-continuity-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1133/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1133/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -409,7 +409,7 @@ This interaction showcases a highly polished onboarding flow in the Family walle
 
 **Unfold Plan Instagram Feed Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/1136/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/shots/1136/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md) · [Full flow on Refcat: Plan](https://refcat.app/en/library/apps/unfold-xuxpx3/flows/plan-z6w02e)
 
 
 ```text
@@ -428,7 +428,7 @@ Upon entering the Instagram planning screen, a chaotic, scattered pile of rotate
 
 **Unfold Splash**　 ·　 [Play video](../library/by-app/Unfold/shots/1137-unfold-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.8 s
 
-[Design guide](../guides/shots/1137/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/shots/1137/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md) · [Unfold flows on Refcat](https://refcat.app/en/library/apps/unfold-xuxpx3)
 
 
 ```text
@@ -447,7 +447,7 @@ Upon launching the app, the splash screen displays a minimalist white background
 
 **Unfold Schedule Posts Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/1138/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/shots/1138/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md) · [Unfold flows on Refcat](https://refcat.app/en/library/apps/unfold-xuxpx3)
 
 
 ```text
@@ -466,7 +466,7 @@ An automatic intro animation for a post scheduling feature. Upon entering the sc
 
 **Unfold Write Captions Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1139/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/shots/1139/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md) · [Unfold flows on Refcat](https://refcat.app/en/library/apps/unfold-xuxpx3)
 
 
 ```text

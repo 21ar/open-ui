@@ -63,7 +63,7 @@ The visual identity translates Paul Smith&#x27;s lifelong philatelic hobby into 
 
 **Rivian by Pentagram**　 ·　 [Play video](../library/by-app/Rivian/motion/077-rivian-by-pentagram/video.mp4)　 ·　 1920 × 1920　 ·　 30.1 s
 
-[Design guide](../guides/motion/077/DESIGN.md) · [App design](../guides/apps/rivian-5087aa0e/DESIGN.md)
+[Design guide](../guides/motion/077/DESIGN.md) · [App design](../guides/apps/rivian-5087aa0e/DESIGN.md) · [Rivian flows on Refcat](https://refcat.app/en/library/apps/rivian-1fvmmn)
 
 
 ```text
@@ -82,7 +82,7 @@ Rivian&#x27;s visual identity, crafted in partnership with Pentagram, pairs rugg
 
 **Twitch by Porto Rocha**　 ·　 [Play video](../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/video.mp4)　 ·　 1920 × 1920　 ·　 12.0 s
 
-[Design guide](../guides/motion/076/DESIGN.md) · [App design](../guides/apps/twitch-e8ea5fe2/DESIGN.md)
+[Design guide](../guides/motion/076/DESIGN.md) · [App design](../guides/apps/twitch-e8ea5fe2/DESIGN.md) · [Twitch flows on Refcat](https://refcat.app/en/library/apps/twitch-exrvnq)
 
 
 ```text
@@ -101,7 +101,7 @@ Porto Rocha presents Twitch&#x27;s identity through 3D assets, energetic typogra
 
 **Shop by Porto Rocha**　 ·　 [Play video](../library/by-app/Shop/motion/075-shop-by-porto-rocha/video.mp4)　 ·　 1920 × 1920　 ·　 15.0 s
 
-[Design guide](../guides/motion/075/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/motion/075/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Shop flows on Refcat](https://refcat.app/en/library/apps/shop-11qegk)
 
 
 ```text
@@ -139,7 +139,7 @@ The visual identity transforms minimalist &#x27;I/O&#x27; line shapes through pr
 
 **Coinbase by Koto**　 ·　 [Play video](../library/by-app/Coinbase/motion/073-coinbase-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 7.0 s
 
-[Design guide](../guides/motion/073/DESIGN.md) · [App design](../guides/apps/coinbase-6aacb3cd/DESIGN.md)
+[Design guide](../guides/motion/073/DESIGN.md) · [App design](../guides/apps/coinbase-6aacb3cd/DESIGN.md) · [Coinbase flows on Refcat](https://refcat.app/en/library/apps/coinbase-fv0l90)
 
 
 ```text
@@ -215,7 +215,7 @@ Brandmelder visualizes climate communication through a high-contrast system of c
 
 **Mailchimp by COLLINS**　 ·　 [Play video](../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/video.mp4)　 ·　 1920 × 1920　 ·　 22.0 s
 
-[Design guide](../guides/motion/069/DESIGN.md) · [App design](../guides/apps/mailchimp-af789924/DESIGN.md)
+[Design guide](../guides/motion/069/DESIGN.md) · [App design](../guides/apps/mailchimp-af789924/DESIGN.md) · [Mailchimp flows on Refcat](https://refcat.app/en/library/apps/mailchimp-a4bmfn)
 
 
 ```text
@@ -234,7 +234,7 @@ The identity re-anchors Mailchimp in editorial warmth, centering on the Cooper L
 
 **Brex by Studio Freight**　 ·　 [Play video](../library/by-app/Brex/motion/068-brex-by-studio-freight/video.mp4)　 ·　 1920 × 1920　 ·　 23.5 s
 
-[Design guide](../guides/motion/068/DESIGN.md) · [App design](../guides/apps/brex-568327b9/DESIGN.md)
+[Design guide](../guides/motion/068/DESIGN.md) · [App design](../guides/apps/brex-568327b9/DESIGN.md) · [Brex flows on Refcat](https://refcat.app/en/library/apps/brex-jh3w5h)
 
 
 ```text
@@ -272,7 +272,7 @@ The identity for Conduit pairs a clean lowercase wordmark with dynamic vector ag
 
 **Granola by Ragged Edge**　 ·　 [Play video](../library/by-app/Granola/motion/066-granola-by-ragged-edge/video.mp4)　 ·　 1920 × 1920　 ·　 31.0 s
 
-[Design guide](../guides/motion/066/DESIGN.md) · [App design](../guides/apps/granola-a1e51dc8/DESIGN.md)
+[Design guide](../guides/motion/066/DESIGN.md) · [App design](../guides/apps/granola-a1e51dc8/DESIGN.md) · [Granola flows on Refcat](https://refcat.app/en/library/apps/granola-b969fl)
 
 
 ```text
@@ -291,7 +291,7 @@ Granola&#x27;s brand identity by Ragged Edge centers on an organic, hand-sketche
 
 **Perplexity Comet Browser by Studio Freight**　 ·　 [Play video](../library/by-app/Perplexity/motion/065-perplexity-comet-browser-by-studio-freight/video.mp4)　 ·　 1920 × 1920　 ·　 26.8 s
 
-[Design guide](../guides/motion/065/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/motion/065/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Perplexity flows on Refcat](https://refcat.app/en/library/apps/perplexity-uo5fap)
 
 
 ```text
@@ -310,7 +310,7 @@ The identity features a geometric spiral emblem morphing into a clean sans-serif
 
 **Eventbrite by BUCK**　 ·　 [Play video](../library/by-app/Eventbrite/motion/064-eventbrite-by-buck/video.mp4)　 ·　 1920 × 1920　 ·　 8.0 s
 
-[Design guide](../guides/motion/064/DESIGN.md) · [App design](../guides/apps/eventbrite-e9e40074/DESIGN.md)
+[Design guide](../guides/motion/064/DESIGN.md) · [App design](../guides/apps/eventbrite-e9e40074/DESIGN.md) · [Eventbrite flows on Refcat](https://refcat.app/en/library/apps/eventbrite-1d8q1n)
 
 
 ```text
@@ -329,7 +329,7 @@ Eventbrite&#x27;s visual identity relies on a morphing &#x27;e&#x27; mark paired
 
 **Headspace by Metalab**　 ·　 [Play video](../library/by-app/Headspace/motion/063-headspace-by-metalab/video.mp4)　 ·　 1920 × 1920　 ·　 12.0 s
 
-[Design guide](../guides/motion/063/DESIGN.md) · [App design](../guides/apps/headspace-96e62a2b/DESIGN.md)
+[Design guide](../guides/motion/063/DESIGN.md) · [App design](../guides/apps/headspace-96e62a2b/DESIGN.md) · [Headspace flows on Refcat](https://refcat.app/en/library/apps/headspace-1g8eq0)
 
 
 ```text
@@ -348,7 +348,7 @@ Headspace&#x27;s visual identity, designed by Metalab, comes alive through soft 
 
 **Wabi by Studio Dumbar**　 ·　 [Play video](../library/by-app/Wabi/motion/062-wabi-by-studiodumbar/video.mp4)　 ·　 1920 × 1920　 ·　 14.3 s
 
-[Design guide](../guides/motion/062/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/motion/062/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 
 ```text
@@ -367,7 +367,7 @@ Studio Dumbar&#x27;s visual identity for Wabi centers on refractive glass orbs c
 
 **Cash App**　 ·　 [Play video](../library/by-app/Cash%20App/motion/061-cash-app/video.mp4)　 ·　 1920 × 1920　 ·　 11.0 s
 
-[Design guide](../guides/motion/061/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
+[Design guide](../guides/motion/061/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md) · [Cash App flows on Refcat](https://refcat.app/en/library/apps/cash-app-10uieb)
 
 
 ```text
@@ -405,7 +405,7 @@ The motion identity for Verston centers on a sharp geometric wordmark and diagon
 
 **ElevenLabs by THRU**　 ·　 [Play video](../library/by-app/ElevenLabs/motion/059-elevenlabs-by-thru/video.mp4)　 ·　 1920 × 1920　 ·　 10.8 s
 
-[Design guide](../guides/motion/059/DESIGN.md) · [App design](../guides/apps/elevenlabs-fc64b48c/DESIGN.md)
+[Design guide](../guides/motion/059/DESIGN.md) · [App design](../guides/apps/elevenlabs-fc64b48c/DESIGN.md) · [ElevenLabs flows on Refcat](https://refcat.app/en/library/apps/elevenlabs-ee9rsh)
 
 
 ```text
@@ -443,7 +443,7 @@ Principal&#x27;s identity system for BIXI centers around a vibrant red italic wo
 
 **Stripe by Play Studio**　 ·　 [Play video](../library/by-app/Stripe/motion/057-stripe-by-play-studio/video.mp4)　 ·　 1920 × 1920　 ·　 20.0 s
 
-[Design guide](../guides/motion/057/DESIGN.md) · [App design](../guides/apps/stripe-4d08ec58/DESIGN.md)
+[Design guide](../guides/motion/057/DESIGN.md) · [App design](../guides/apps/stripe-4d08ec58/DESIGN.md) · [Stripe flows on Refcat](https://refcat.app/en/library/apps/stripe-1evwbt)
 
 
 ```text
@@ -462,7 +462,7 @@ Play Studio constructs a kinetic language around Stripe&#x27;s signature digital
 
 **Premier League by Nomad Studio**　 ·　 [Play video](../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/video.mp4)　 ·　 1920 × 1920　 ·　 18.0 s
 
-[Design guide](../guides/motion/056/DESIGN.md) · [App design](../guides/apps/premier-league-9d72afc4/DESIGN.md)
+[Design guide](../guides/motion/056/DESIGN.md) · [App design](../guides/apps/premier-league-9d72afc4/DESIGN.md) · [Premier League flows on Refcat](https://refcat.app/en/library/apps/premier-league-1ljzyv)
 
 
 ```text

@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Telegram Appearance Picker Illustration Animation**　 ·　 [Play video](../library/by-app/Telegram/shots/1184-telegram-appearance-picker-illustration-animation/video.mp4)　 ·　 2000 × 2000　 ·　 35.5 s
 
-[Design guide](../guides/shots/1184/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/1184/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Full flow on Refcat: Appearance](https://refcat.app/en/library/apps/telegram-ukgqev/flows/appearance-jbnohb)
 
 
 ```text
@@ -63,7 +63,7 @@ This interaction showcases a highly tactile calendar interface designed around c
 
 **Numo Task Complete Animation**　 ·　 [Play video](../library/by-app/Numo/shots/1123-numo-task-complete-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/1123/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md)
+[Design guide](../guides/shots/1123/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md) · [Full flow on Refcat: Completing a task](https://refcat.app/en/library/apps/numo-1ixbyf/flows/completing-a-task-1xw1se)
 
 
 ```text
@@ -82,7 +82,7 @@ When the user taps a task checkbox to complete it, a sequence of delightful feed
 
 **GO Club Pulse Loading Animation**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1116-go-club-pulse-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/1116/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/shots/1116/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [GO Club flows on Refcat](https://refcat.app/en/library/apps/go-club-1lh6yx)
 
 
 ```text
@@ -101,7 +101,7 @@ The interaction begins with an idle pulsing sparkle icon on a vibrant blue gradi
 
 **Revolut Graph Trail Load Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1105-revolut-graph-trail-load-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/1105/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/1105/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -120,7 +120,7 @@ Upon loading the Bitcoin asset page, the price graph animates into view using a 
 
 **One Year Dark Mode Toggle Interaction**　 ·　 [Play video](../library/by-app/One%20Year/shots/1096-one-year-dark-mode-toggle-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/1096/DESIGN.md) · [App design](../guides/apps/one-year-f9241a88/DESIGN.md)
+[Design guide](../guides/shots/1096/DESIGN.md) · [App design](../guides/apps/one-year-f9241a88/DESIGN.md) · [One Year flows on Refcat](https://refcat.app/en/library/apps/one-year-xlv77y)
 
 
 ```text
@@ -139,7 +139,7 @@ When the user taps the theme toggle button in the floating bottom dock, the enti
 
 **Bevel Energy Bank Indicator**　 ·　 [Play video](../library/by-app/Bevel/shots/0012-bevel-energy-bank-indicator/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0012/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/0012/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Bevel flows on Refcat](https://refcat.app/en/library/apps/bevel-1oygxh)
 
 
 ```text
@@ -158,7 +158,7 @@ The interaction begins with a minimal loading state featuring a grayed-out batte
 
 **Ultrahuman X Logo Spin Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1074-ultrahuman-x-logo-spin-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1074/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1074/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -253,7 +253,7 @@ During a blackjack onboarding sequence, a text block explaining card values smoo
 
 **Blinkit 2024 Badges Intro Sequence**　 ·　 [Play video](../library/by-app/Blinkit/shots/1018-blinkit-2024-badges-intro-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 18.0 s
 
-[Design guide](../guides/shots/1018/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/1018/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -310,7 +310,7 @@ This splash screen animation begins with a minimal, three-segmented rotating loa
 
 **Universe Splash**　 ·　 [Play video](../library/by-app/Universe/shots/0102-universe-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0102/DESIGN.md) · [App design](../guides/apps/universe-3ea47af5/DESIGN.md)
+[Design guide](../guides/shots/0102/DESIGN.md) · [App design](../guides/apps/universe-3ea47af5/DESIGN.md) · [Universe flows on Refcat](https://refcat.app/en/library/apps/universe-1h6fhn)
 
 
 ```text
@@ -329,7 +329,7 @@ Upon app launch, the splash screen displays a blueprint-like grid background wit
 
 **Gentler Streak Activity Recap Intro**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/1000-gentler-streak-activity-recap-intro/video.mp4)　 ·　 2000 × 2000　 ·　 10.4 s
 
-[Design guide](../guides/shots/1000/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/1000/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -386,7 +386,7 @@ When the Clean Up tool is activated in Apple Photos, an onboarding tooltip appea
 
 **Apple Pull Down for Spotlight Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0821-apple-pull-down-for-spotlight-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/0821/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0821/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -405,7 +405,7 @@ This interaction showcases the native iOS Spotlight search transition triggered 
 
 **CRED Pop Challenge Wrong Pop Tooltip**　 ·　 [Play video](../library/by-app/CRED/shots/0803-cred-pop-challenge-wrong-pop-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/0803/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0803/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -424,7 +424,7 @@ During the gameplay of the CRED Pop Challenge, tapping an incorrect object trigg
 
 **Apple Tap Touch and Hold Gesture**　 ·　 [Play video](../library/by-app/Apple/shots/0795-apple-tap-touch-and-hold-gesture/video.mp4)　 ·　 2000 × 2000　 ·　 15.1 s
 
-[Design guide](../guides/shots/0795/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0795/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -462,7 +462,7 @@ This instructional animation guides users through replacing an AirTag battery. I
 
 **LinkedIn Videos Swipe Tooltip**　 ·　 [Play video](../library/by-app/LinkedIn/shots/0644-linkedin-videos-swipe-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0644/DESIGN.md) · [App design](../guides/apps/linkedin-6b6390a4/DESIGN.md)
+[Design guide](../guides/shots/0644/DESIGN.md) · [App design](../guides/apps/linkedin-6b6390a4/DESIGN.md) · [LinkedIn flows on Refcat](https://refcat.app/en/library/apps/linkedin-isnkzc)
 
 
 ```text

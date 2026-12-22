@@ -139,7 +139,7 @@ The interaction begins with a playful loading screen where a flame icon slides a
 
 **Uber Dropoff Cab Animation**　 ·　 [Play video](../library/by-app/Uber/shots/1940-uber-dropoff-cab-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.0 s
 
-[Design guide](../guides/shots/1940/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/shots/1940/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Uber flows on Refcat](https://refcat.app/en/library/apps/uber-1katjn)
 
 
 ```text
@@ -158,7 +158,7 @@ On the Uber home screen, a blue persistent status card displays the ride&#x27;s 
 
 **X Stock Graph Interaction**　 ·　 [Play video](../library/by-app/X/shots/1936-x-stock-graph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.4 s
 
-[Design guide](../guides/shots/1936/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/shots/1936/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 
 ```text
@@ -177,7 +177,7 @@ The stock detail interface allows users to scrub horizontally across a line char
 
 **Swiggy Q AI Chat Logo Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1932-swiggy-q-ai-chat-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/1932/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1932/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction showcases a floating bottom filter tab that adapts dynamically 
 
 **CRED Money Internal Navigation Bottom Bar Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1908-cred-money-internal-navigation-bottom-bar-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.1 s
 
-[Design guide](../guides/shots/1908/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1908/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -234,7 +234,7 @@ The bottom navigation bar features a toggle button on the right. Tapping this bu
 
 **Telegram Real Time Translation Feature Sheet Animation**　 ·　 [Play video](../library/by-app/Telegram/shots/1873-telegram-real-time-translation-feature-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.5 s
 
-[Design guide](../guides/shots/1873/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/1873/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Telegram flows on Refcat](https://refcat.app/en/library/apps/telegram-ukgqev)
 
 
 ```text
@@ -253,7 +253,7 @@ This feature-discovery sheet uses a simulated mobile interface to demonstrate re
 
 **Shop Back Navigation Pop Interaction**　 ·　 [Play video](../library/by-app/Shop/shots/1869-shop-back-navigation-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.8 s
 
-[Design guide](../guides/shots/1869/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/shots/1869/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md) · [Shop flows on Refcat](https://refcat.app/en/library/apps/shop-11qegk)
 
 
 ```text
@@ -348,7 +348,7 @@ This interaction showcases an onboarding walkthrough sequence highlighting botto
 
 **Swiggy How India Swiggy&#x27;d 2025 Intro Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1776-swiggy-how-india-swiggy-d-2025-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.6 s
 
-[Design guide](../guides/shots/1776/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1776/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -367,7 +367,7 @@ The sequence opens with a red splash screen where an outline of India is filled 
 
 **Swiggy How India Swiggy&#x27;d 2025 Correct Answer Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1774-swiggy-how-india-swiggy-d-2025-correct-answer-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.2 s
 
-[Design guide](../guides/shots/1774/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1774/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -386,7 +386,7 @@ When the user selects the correct answer in the quiz, the interface transitions 
 
 **Swiggy How India Swiggy&#x27;d 2025 Level 2 Celebration Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1773-swiggy-how-india-swiggy-d-2025-level-2-celebration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.8 s
 
-[Design guide](../guides/shots/1773/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1773/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -405,7 +405,7 @@ On the level completion screen, a central card displays the main 3D trophy on a 
 
 **Canopi New Collection Add Items**　 ·　 [Play video](../library/by-app/Canopi/shots/0201-canopi-new-collection-add-items/video.mp4)　 ·　 2000 × 2000　 ·　 12.8 s
 
-[Design guide](../guides/shots/0201/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
+[Design guide](../guides/shots/0201/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md) · [Full flow on Refcat: Creating a collection](https://refcat.app/en/library/apps/canopi-achal9/flows/creating-a-collection-1s43fc)
 
 
 ```text
@@ -424,7 +424,7 @@ This interaction showcases a highly fluid and tactile card-based creation flow. 
 
 **Canopi Create Collection Sheet**　 ·　 [Play video](../library/by-app/Canopi/shots/0192-canopi-create-collection-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/0192/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
+[Design guide](../guides/shots/0192/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md) · [Full flow on Refcat: Creating a collection](https://refcat.app/en/library/apps/canopi-achal9/flows/creating-a-collection-1s43fc)
 
 
 ```text
@@ -443,7 +443,7 @@ Upon tapping the orange &#x27;+ New Collection&#x27; button, a dark bottom sheet
 
 **LinkedIn Year in Review Connections Profile Search Premium Follow Badge Animation**　 ·　 [Play video](../library/by-app/LinkedIn/shots/1767-linkedin-year-in-review-connections-profile-search-premium-follow-badge-animation/video.mp4)　 ·　 2160 × 2160　 ·　 43.0 s
 
-[Design guide](../guides/shots/1767/DESIGN.md) · [App design](../guides/apps/linkedin-6b6390a4/DESIGN.md)
+[Design guide](../guides/shots/1767/DESIGN.md) · [App design](../guides/apps/linkedin-6b6390a4/DESIGN.md) · [LinkedIn flows on Refcat](https://refcat.app/en/library/apps/linkedin-isnkzc)
 
 
 ```text
@@ -462,7 +462,7 @@ This interaction showcases LinkedIn&#x27;s Year in Review story sequence. Each c
 
 **Bevel Activity Icons Morph to List Interaction**　 ·　 [Play video](../library/by-app/Bevel/shots/1719-bevel-activity-icons-morph-to-list-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.9 s
 
-[Design guide](../guides/shots/1719/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/1719/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Full flow on Refcat: Logging an activity](https://refcat.app/en/library/apps/bevel-1oygxh/flows/logging-an-activity-1o4g59)
 
 
 ```text

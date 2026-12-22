@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Duolingo Score Increased Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.7 s
 
-[Design guide](../guides/shots/1984/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1984/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Score information](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/score-information-1ngxys)
 
 
 ```text
@@ -44,7 +44,7 @@ This celebratory animation triggers upon completing a lesson. The Duolingo masco
 
 **GetYourGuide Logo Splash Animation**　 ·　 [Play video](../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1976/DESIGN.md) · [App design](../guides/apps/getyourguide-5cf0596b/DESIGN.md)
+[Design guide](../guides/shots/1976/DESIGN.md) · [App design](../guides/apps/getyourguide-5cf0596b/DESIGN.md) · [GetYourGuide flows on Refcat](https://refcat.app/en/library/apps/getyourguide-1vp1uh)
 
 
 ```text
@@ -63,7 +63,7 @@ Upon launch, the white logo morphs into brand text, condenses into a dot, and ra
 
 **Duolingo Mega Chest Unlock Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.4 s
 
-[Design guide](../guides/shots/1969/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1969/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -139,7 +139,7 @@ This empty state animation for a network error features a stylized purple car dr
 
 **Oura Splash Morph to Intro Animation**　 ·　 [Play video](../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1921/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
+[Design guide](../guides/shots/1921/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md) · [Oura flows on Refcat](https://refcat.app/en/library/apps/oura-bwkkzg)
 
 
 ```text
@@ -204,7 +204,7 @@ Trust, Progress, Clarity, Reassurance, Delight.
 
 **Duolingo 150 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1823-duolingo-150-day-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.9 s
 
-[Design guide](../guides/shots/1823/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1823/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -223,7 +223,7 @@ The interaction begins with a shaking egg that cracks open to reveal Duo the owl
 
 **Swiggy Blck Order Placed to Welcome Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.4 s
 
-[Design guide](../guides/shots/1794/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/1794/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Full flow on Refcat: Placing an order](https://refcat.app/en/library/apps/swiggy-10p9d7/flows/placing-an-order-10d2jd)
 
 
 ```text
@@ -242,7 +242,7 @@ The transition begins with a white order confirmation screen featuring a central
 
 **Duolingo Shock Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/1793/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1793/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
@@ -261,7 +261,7 @@ Upon successfully solving a puzzle, Duo the owl mascot dynamically pops up from 
 
 **Blinkit Light Dark Mode Toggle Pulse Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.4 s
 
-[Design guide](../guides/shots/1769/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/1769/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Full flow on Refcat: Switching to dark mode](https://refcat.app/en/library/apps/blinkit-19j742/flows/switching-to-dark-mode-1co8is)
 
 
 ```text
@@ -318,7 +318,7 @@ Upon typing the final letter to complete the word puzzle, a burst of confetti sh
 
 **Duolingo Play a Person Match Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1749-duolingo-play-a-person-match-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.8 s
 
-[Design guide](../guides/shots/1749/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1749/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Playing chess with a person](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/playing-chess-with-a-person-4hajjw)
 
 
 ```text
@@ -356,7 +356,7 @@ The interaction begins with a loading state featuring a rotating ring of circles
 
 **Brilliant Swipe Levels Interaction**　 ·　 [Play video](../library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.3 s
 
-[Design guide](../guides/shots/1694/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/1694/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Brilliant flows on Refcat](https://refcat.app/en/library/apps/brilliant-1apmv7)
 
 
 ```text
@@ -375,7 +375,7 @@ This interaction showcases a seamless horizontal swipe gesture to navigate betwe
 
 **Duolingo 127 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1687-duolingo-127-day-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.6 s
 
-[Design guide](../guides/shots/1687/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1687/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -394,7 +394,7 @@ The animation begins with an inactive grey flame and &#x27;126&#x27; streak coun
 
 **Alma Intro Image Auto Carousel Animation**　 ·　 [Play video](../library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.9 s
 
-[Design guide](../guides/shots/1664/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/shots/1664/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Alma flows on Refcat](https://refcat.app/en/library/apps/alma-ypvvo)
 
 
 ```text
@@ -413,7 +413,7 @@ An onboarding screen features a 3x3 grid of colorful food illustrations. The gri
 
 **CRED Custom Amount Slider Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.8 s
 
-[Design guide](../guides/shots/1659/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1659/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -432,7 +432,7 @@ This interaction features a custom amount slider designed as a horizontal ruler.
 
 **Atoms Onboarding Animation**　 ·　 [Play video](../library/by-app/Atoms/shots/1648-atoms-onboarding-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.7 s
 
-[Design guide](../guides/shots/1648/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md)
+[Design guide](../guides/shots/1648/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/atoms-7386d8/flows/onboarding-1axcyy)
 
 
 ```text
@@ -470,7 +470,7 @@ This interaction showcases the fluid entry and management of workout sets. When 
 
 **Duolingo Streak Freeze Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.4 s
 
-[Design guide](../guides/shots/1622/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1622/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text

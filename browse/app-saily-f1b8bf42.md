@@ -6,6 +6,8 @@
 
 [Read DESIGN.md](../guides/apps/saily-f1b8bf42/DESIGN.md)
 
+Full flows on Refcat: [iOS](https://refcat.app/en/library/apps/saily-s4uq2f)
+
 
 ```text
 Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Use guides/apps/saily-f1b8bf42/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.

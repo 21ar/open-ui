@@ -44,7 +44,7 @@ This onboarding flow uses a horizontal card carousel where upcoming steps peek f
 
 **Apple Weather Watch Scroll**　 ·　 [Play video](../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4)　 ·　 946 × 960　 ·　 24.7 s
 
-[Design guide](../guides/shots/0436/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md)
+[Design guide](../guides/shots/0436/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md) · [Weather flows on Refcat](https://refcat.app/en/library/apps/weather-1sggd3)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction showcases the fluid transitions within the Apple Watch Compass 
 
 **Telegram Pull Up to Jump Channel Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0438/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0438/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Telegram flows on Refcat](https://refcat.app/en/library/apps/telegram-ukgqev)
 
 
 ```text
@@ -101,7 +101,7 @@ When a user reaches the bottom of a Telegram channel and continues to drag upwar
 
 **SoundCloud Drag Waveform Seekbar**　 ·　 [Play video](../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4)　 ·　 2000 × 2000　 ·　 11.2 s
 
-[Design guide](../guides/shots/0448/DESIGN.md) · [App design](../guides/apps/soundcloud-8720319e/DESIGN.md)
+[Design guide](../guides/shots/0448/DESIGN.md) · [App design](../guides/apps/soundcloud-8720319e/DESIGN.md) · [SoundCloud flows on Refcat](https://refcat.app/en/library/apps/soundcloud-fnk3l4)
 
 
 ```text
@@ -120,7 +120,7 @@ When dragging the waveform seekbar, the player interface dynamically transitions
 
 **YouTube Music Tab Switch Background**　 ·　 [Play video](../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/video.mp4)　 ·　 2000 × 2000　 ·　 12.4 s
 
-[Design guide](../guides/shots/0439/DESIGN.md) · [App design](../guides/apps/youtube-music-59d0dc19/DESIGN.md)
+[Design guide](../guides/shots/0439/DESIGN.md) · [App design](../guides/apps/youtube-music-59d0dc19/DESIGN.md) · [YouTube Music flows on Refcat](https://refcat.app/en/library/apps/youtube-music-1b61bt)
 
 
 ```text
@@ -200,7 +200,7 @@ This interaction showcases a horizontal carousel used to browse ambient soundsca
 
 **Medium Clap Count Pop**　 ·　 [Play video](../library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0443/DESIGN.md) · [App design](../guides/apps/medium-d404968e/DESIGN.md)
+[Design guide](../guides/shots/0443/DESIGN.md) · [App design](../guides/apps/medium-d404968e/DESIGN.md) · [Full flow on Refcat: Sending claps](https://refcat.app/en/library/apps/medium-1w15kg/flows/sending-claps-1nyqji)
 
 
 ```text
@@ -257,7 +257,7 @@ Upon tapping the delete button inside the transaction detail bottom sheet, the s
 
 **Canopi Add Stickers to Date**　 ·　 [Play video](../library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/video.mp4)　 ·　 2000 × 2000　 ·　 17.1 s
 
-[Design guide](../guides/shots/0445/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
+[Design guide](../guides/shots/0445/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md) · [Full flow on Refcat: Adding stickers](https://refcat.app/en/library/apps/canopi-achal9/flows/adding-stickers-2kxg0y)
 
 
 ```text
@@ -295,7 +295,7 @@ This watch interaction showcases a vertical paging scroll between colorful healt
 
 **Apple Watch Apps Switch Scroll**　 ·　 [Play video](../library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/video.mp4)　 ·　 960 × 960　 ·　 6.7 s
 
-[Design guide](../guides/shots/0451/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0451/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -333,7 +333,7 @@ This animation guides breathing through a central geometric flower that expands 
 
 **Sunlit Watch Gyroscope**　 ·　 [Play video](../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/video.mp4)　 ·　 960 × 960　 ·　 13.8 s
 
-[Design guide](../guides/shots/0454/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
+[Design guide](../guides/shots/0454/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md) · [Full flow on Refcat: Watch faces](https://refcat.app/en/library/apps/sunlitt-15fj43/flows/watch-faces-tgcesq)
 
 
 ```text
@@ -352,7 +352,7 @@ The interaction showcases a sun-tracking watch face where tilting the device dyn
 
 **Mimo Onboarding Step Progress Animation**　 ·　 [Play video](../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/0455/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md)
+[Design guide](../guides/shots/0455/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/mimo-fb5s3/flows/onboarding-rl094a)
 
 
 ```text
@@ -375,7 +375,7 @@ Engagement, Improved Learning Outcomes
 
 **Apple Maps Route Direction Top Sheet Interaction**　 ·　 [Play video](../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 18.6 s
 
-[Design guide](../guides/shots/0474/DESIGN.md) · [App design](../guides/apps/apple-maps-204a9876/DESIGN.md)
+[Design guide](../guides/shots/0474/DESIGN.md) · [App design](../guides/apps/apple-maps-204a9876/DESIGN.md) · [Full flow on Refcat: Directions(drive)](https://refcat.app/en/library/apps/apple-maps-8b9bw7/flows/directions-drive-sxm442)
 
 
 ```text
@@ -413,7 +413,7 @@ The interaction begins with a vibrant yellow and pink gradient splash screen dis
 
 **Breathwrk Hold to Inhale Exhale Interaction**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0457-breathwrk-hold-to-inhale-exhale-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 27.5 s
 
-[Design guide](../guides/shots/0457/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/shots/0457/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md) · [Breathwrk flows on Refcat](https://refcat.app/en/library/apps/breathwrk-g7n1x)
 
 
 ```text
@@ -451,7 +451,7 @@ This interaction showcases a podcast player interface where scrubbing anywhere o
 
 **Mimo Experience Slider**　 ·　 [Play video](../library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0458/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md)
+[Design guide](../guides/shots/0458/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md) · [Mimo flows on Refcat](https://refcat.app/en/library/apps/mimo-fb5s3)
 
 
 ```text
@@ -470,7 +470,7 @@ This onboarding screen features a three-step experience slider. As the user drag
 
 **Spotify for Podcasters Splash**　 ·　 [Play video](../library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/0459/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/shots/0459/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md) · [Spotify flows on Refcat](https://refcat.app/en/library/apps/spotify-ab0nul)
 
 
 ```text

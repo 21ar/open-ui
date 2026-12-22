@@ -44,7 +44,7 @@ Upon launching the app, the splash screen transitions from a dimmed state to a v
 
 **Telegram Copy Link Toast**　 ·　 [Play video](../library/by-app/Telegram/shots/0295-telegram-copy-link-toast/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0295/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/shots/0295/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Telegram flows on Refcat](https://refcat.app/en/library/apps/telegram-ukgqev)
 
 
 ```text
@@ -200,7 +200,7 @@ In this onboarding flow, users connect their discovered bank accounts using a &#
 
 **Asana Onboarding**　 ·　 [Play video](../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 13.4 s
 
-[Design guide](../guides/shots/0308/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
+[Design guide](../guides/shots/0308/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/asana-xepoue/flows/onboarding-if18t4)
 
 
 ```text
@@ -219,7 +219,7 @@ The onboarding flow guides users through Asana&#x27;s value propositions using a
 
 **Asana Task Done Unicorn**　 ·　 [Play video](../library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0309/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
+[Design guide](../guides/shots/0309/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md) · [Full flow on Refcat: Marking task as done](https://refcat.app/en/library/apps/asana-xepoue/flows/marking-task-as-done-58ghgq)
 
 
 ```text
@@ -238,7 +238,7 @@ Upon tapping the checkbox to complete a milestone task, a colorful unicorn masco
 
 **SeatGeek Ticket and Section Picker**　 ·　 [Play video](../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4)　 ·　 2000 × 2000　 ·　 12.2 s
 
-[Design guide](../guides/shots/0310/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md)
+[Design guide](../guides/shots/0310/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md) · [Full flow on Refcat: Purchasing a ticket](https://refcat.app/en/library/apps/seatgeek-6dpntm/flows/purchasing-a-ticket-jlszgf)
 
 
 ```text
@@ -257,7 +257,7 @@ The interaction begins with a smooth transition from an event listing to a skele
 
 **SeatGeek Splash**　 ·　 [Play video](../library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0311/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md)
+[Design guide](../guides/shots/0311/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md) · [SeatGeek flows on Refcat](https://refcat.app/en/library/apps/seatgeek-6dpntm)
 
 
 ```text
@@ -295,7 +295,7 @@ The interaction demonstrates zooming in and out of a community map. When zooming
 
 **Slack Intro Onboarding**　 ·　 [Play video](../library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 19.1 s
 
-[Design guide](../guides/shots/0313/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/shots/0313/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/slack-1fdrcj/flows/onboarding-kkpd5j)
 
 
 ```text
@@ -314,7 +314,7 @@ This onboarding sequence introduces the app&#x27;s core value proposition throug
 
 **Slack Intro Splash**　 ·　 [Play video](../library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0314/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/shots/0314/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md) · [Slack flows on Refcat](https://refcat.app/en/library/apps/slack-1fdrcj)
 
 
 ```text
@@ -333,7 +333,7 @@ Upon transitioning from the initial splash state, the central Slack logo and a s
 
 **Asana Get Started Checkpoints**　 ·　 [Play video](../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4)　 ·　 2000 × 2000　 ·　 16.6 s
 
-[Design guide](../guides/shots/0315/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
+[Design guide](../guides/shots/0315/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md) · [Asana flows on Refcat](https://refcat.app/en/library/apps/asana-xepoue)
 
 
 ```text
@@ -352,7 +352,7 @@ Upon completing the final onboarding task, a celebratory unicorn mascot flies ac
 
 **Apple Messages Audio Interaction**　 ·　 [Play video](../library/by-app/Messages/shots/0317-apple-messages-audio-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 19.2 s
 
-[Design guide](../guides/shots/0317/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/shots/0317/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md) · [Full flow on Refcat: Sending an audio message](https://refcat.app/en/library/apps/messages-1lyce1/flows/sending-an-audio-message-173vcz)
 
 
 ```text
@@ -371,7 +371,7 @@ The interaction begins with a tap on the plus button, which smoothly slides up a
 
 **Amie List Accordion and Menu Sheet**　 ·　 [Play video](../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0323/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0323/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Full flow on Refcat: Creating a list](https://refcat.app/en/library/apps/amie-1j0kr5/flows/creating-a-list-1nphw1)
 
 
 ```text
@@ -390,7 +390,7 @@ The interaction begins with a tap on the list header dropdown, which smoothly ex
 
 **Amie New List Color Picker**　 ·　 [Play video](../library/by-app/Amie/shots/0324-amie-new-list-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0324/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0324/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Full flow on Refcat: Creating a list](https://refcat.app/en/library/apps/amie-1j0kr5/flows/creating-a-list-1nphw1)
 
 
 ```text
@@ -409,7 +409,7 @@ When creating a new list in Amie, tapping a color from the horizontal picker tri
 
 **Amie Search Sheet**　 ·　 [Play video](../library/by-app/Amie/shots/0325-amie-search-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0325/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0325/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Full flow on Refcat: Searching Amie](https://refcat.app/en/library/apps/amie-1j0kr5/flows/searching-amie-1sashh)
 
 
 ```text
@@ -428,7 +428,7 @@ When the search icon in the bottom navigation bar is tapped, a search sheet swif
 
 **Amie Calendar View Picker Sheet**　 ·　 [Play video](../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0326/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/shots/0326/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md) · [Full flow on Refcat: Calendar](https://refcat.app/en/library/apps/amie-1j0kr5/flows/calendar-1kt44p)
 
 
 ```text
@@ -447,7 +447,7 @@ The interaction begins with a bottom sheet being pulled up to reveal additional 
 
 **Behance Profile Featured Projects**　 ·　 [Play video](../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4)　 ·　 2000 × 2000　 ·　 14.6 s
 
-[Design guide](../guides/shots/0328/DESIGN.md) · [App design](../guides/apps/behance-5659a8dc/DESIGN.md)
+[Design guide](../guides/shots/0328/DESIGN.md) · [App design](../guides/apps/behance-5659a8dc/DESIGN.md) · [Full flow on Refcat: Profile](https://refcat.app/en/library/apps/behance-1rjf8r/flows/profile-17pxg8)
 
 
 ```text
@@ -466,7 +466,7 @@ Upon scrolling down, the Behance profile banner collapses into a compact &#x27;F
 
 **Duolingo ABC Reaction**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0332/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/shots/0332/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Duolingo ABC flows on Refcat](https://refcat.app/en/library/apps/duolingo-abc-1ht9te)
 
 
 ```text

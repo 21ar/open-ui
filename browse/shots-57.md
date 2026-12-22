@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Duolingo 3 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0704-duolingo-3-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0704/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0704/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/streak-wl8gnw)
 
 
 ```text
@@ -48,7 +48,7 @@ Motivation, Retention, Sense of progress, Memorable
 
 **Duolingo Practice Complete Strong**　 ·　 [Play video](../library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0692/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/0692/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Practice](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/practice-zd8lag)
 
 
 ```text
@@ -67,7 +67,7 @@ Upon completing a practice session, the screen transition triggers a sequential 
 
 **Clubhouse Make Friends Card Swipe Interaction**　 ·　 [Play video](../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0693/DESIGN.md) · [App design](../guides/apps/clubhouse-8e9158ac/DESIGN.md)
+[Design guide](../guides/shots/0693/DESIGN.md) · [App design](../guides/apps/clubhouse-8e9158ac/DESIGN.md) · [Full flow on Refcat: Make friends](https://refcat.app/en/library/apps/clubhouse-ro3t4j/flows/make-friends-fkt0fe)
 
 
 ```text
@@ -90,7 +90,7 @@ Habit Forming
 
 **Clubhouse Tab Icon Animation**　 ·　 [Play video](../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/0694/DESIGN.md) · [App design](../guides/apps/clubhouse-8e9158ac/DESIGN.md)
+[Design guide](../guides/shots/0694/DESIGN.md) · [App design](../guides/apps/clubhouse-8e9158ac/DESIGN.md) · [Clubhouse flows on Refcat](https://refcat.app/en/library/apps/clubhouse-ro3t4j)
 
 
 ```text
@@ -147,7 +147,7 @@ This onboarding flow guides users through LottieFiles&#x27; value propositions. 
 
 **Apple iPhone MagSafe Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0698/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0698/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -166,7 +166,7 @@ When a MagSafe charger is connected, the lock screen dims to reveal a faint circ
 
 **Instagram Browser Swipe Up Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0697/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/shots/0697/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md) · [Instagram flows on Refcat](https://refcat.app/en/library/apps/instagram-ze848y)
 
 
 ```text
@@ -242,7 +242,7 @@ This interaction features a semicircular rotary dial used for photo adjustments.
 
 **Retro Text Flip Animation in Page Transition**　 ·　 [Play video](../library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0710/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/0710/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -261,7 +261,7 @@ During an onboarding flow, selecting an option triggers a page transition where 
 
 **Revolut Coin Lightspeed Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0712/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/shots/0712/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 
 ```text
@@ -299,7 +299,7 @@ An empty state screen in the Apple Fitness app displays a personalized setup mes
 
 **Zomato Tab Icon Animation**　 ·　 [Play video](../library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0715/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/shots/0715/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md) · [Zomato flows on Refcat](https://refcat.app/en/library/apps/zomato-1idksl)
 
 
 ```text
@@ -318,7 +318,7 @@ When switching between tabs in the bottom navigation bar, each icon performs a u
 
 **Queue Podcast Detail Sheet**　 ·　 [Play video](../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0717/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/0717/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Podcast details](https://refcat.app/en/library/apps/queue-1vco9d/flows/podcast-details-1b44pi)
 
 
 ```text
@@ -337,7 +337,7 @@ This transition showcases the content loading state of a podcast detail bottom s
 
 **Queue Chapter Switch Interaction**　 ·　 [Play video](../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 17.4 s
 
-[Design guide](../guides/shots/0718/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/0718/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Selecting a chapter](https://refcat.app/en/library/apps/queue-1vco9d/flows/selecting-a-chapter-ilpebv)
 
 
 ```text
@@ -356,7 +356,7 @@ This interaction showcases a refined podcast player interface. Users can skip ch
 
 **Queue Emoji Pop Animation**　 ·　 [Play video](../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0719/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/0719/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Queue · Podcasts flows on Refcat](https://refcat.app/en/library/apps/queue-1vco9d)
 
 
 ```text
@@ -375,7 +375,7 @@ In the Queue podcast player, when playback reaches a timestamped comment or reac
 
 **World App Register Number Flip Animation**　 ·　 [Play video](../library/by-app/World%20App/shots/0720-world-app-register-number-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0720/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
+[Design guide](../guides/shots/0720/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md) · [Full flow on Refcat: Connecting phone number](https://refcat.app/en/library/apps/world-app-1oa9iw/flows/connecting-phone-number-g02uwu)
 
 
 ```text
@@ -394,7 +394,7 @@ The World App balance card displays a real-time updating token balance. As the v
 
 **Gentler Streak Sleep Goal Slider and Button Color Change Interaction**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.1 s
 
-[Design guide](../guides/shots/0721/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0721/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Gentler Streak flows on Refcat](https://refcat.app/en/library/apps/gentler-streak-16ugx4)
 
 
 ```text
@@ -413,7 +413,7 @@ This interaction showcases a highly responsive sleep goal slider in a bottom she
 
 **CRED Sending SMS Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0729-cred-sending-sms-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/0729/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0729/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -432,7 +432,7 @@ This screen visualizes the background process of sending a verification SMS duri
 
 **Queue Podcast Detail Sheet Scroll**　 ·　 [Play video](../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0725/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/0725/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Podcast details](https://refcat.app/en/library/apps/queue-1vco9d/flows/podcast-details-1b44pi)
 
 
 ```text
@@ -451,7 +451,7 @@ This interaction demonstrates a bottom sheet in-app browser displaying a podcast
 
 **Queue Bottom Mini Player Morph**　 ·　 [Play video](../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0726/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/0726/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Switching to mini player](https://refcat.app/en/library/apps/queue-1vco9d/flows/switching-to-mini-player-1pdbxc)
 
 
 ```text
@@ -470,7 +470,7 @@ When the green queue button on the floating bottom mini-player is tapped, it per
 
 **Queue Podcast Timeline Scroll**　 ·　 [Play video](../library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/video.mp4)　 ·　 2000 × 2000　 ·　 28.4 s
 
-[Design guide](../guides/shots/0727/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/shots/0727/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Podcast details](https://refcat.app/en/library/apps/queue-1vco9d/flows/podcast-details-1b44pi)
 
 
 ```text

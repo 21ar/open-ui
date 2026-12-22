@@ -44,7 +44,7 @@ Upon launching the app, a dark screen is illuminated by a neon blue glowing line
 
 **Gentler Streak Activity Recap Heart Beat**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0997-gentler-streak-activity-recap-heart-beat/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0997/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/0997/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -63,7 +63,7 @@ This interaction showcases a year-in-review recap story. It begins with a blue w
 
 **Brilliant Streak Charge Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0988/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/shots/0988/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Full flow on Refcat: Setting a streak goal](https://refcat.app/en/library/apps/brilliant-1apmv7/flows/setting-a-streak-goal-1q7rhs)
 
 
 ```text
@@ -105,7 +105,7 @@ On this onboarding screen, the character card for &#x27;ne&#x27; (ね) features 
 
 **Apple Change Wallpaper Tip Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/0966/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0966/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -200,7 +200,7 @@ Upon entering the screen, an automated sequence visualizes how a smart alarm wor
 
 **Swiggy How India Swiggy&#x27;d Correct Answer Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0937-swiggy-how-india-swiggy-d-correct-answer-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0937/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/shots/0937/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 
 ```text
@@ -219,7 +219,7 @@ Upon tapping the correct answer button, the selected option seamlessly morphs an
 
 **Riveo Video Effects Slider Interaction**　 ·　 [Play video](../library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.6 s
 
-[Design guide](../guides/shots/0913/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/shots/0913/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md) · [Riveo flows on Refcat](https://refcat.app/en/library/apps/riveo-tyfkq8)
 
 
 ```text
@@ -238,7 +238,7 @@ This interaction demonstrates a highly tactile adjustment interface designed for
 
 **Riveo Audio Generation Sheet Interaction**　 ·　 [Play video](../library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.6 s
 
-[Design guide](../guides/shots/0912/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/shots/0912/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md) · [Full flow on Refcat: Converting text to audio](https://refcat.app/en/library/apps/riveo-tyfkq8/flows/converting-text-to-audio-m2b1z4)
 
 
 ```text
@@ -276,7 +276,7 @@ A continuous, ambient background animation featuring soft rain drops that create
 
 **ChatGPT Export Button Fill Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0908/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/shots/0908/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md) · [ChatGPT flows on Refcat](https://refcat.app/en/library/apps/chatgpt-150fkl)
 
 
 ```text
@@ -295,7 +295,7 @@ Upon tapping the &#x27;Share&#x27; button, the button transitions into an active
 
 **Apple Playground Generation Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0891-apple-playground-generation-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0891/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/shots/0891/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -314,7 +314,7 @@ The interaction begins with three themed bubbles orbiting a central glowing, liq
 
 **CRED Wallet Card to Notes Spin Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0890/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0890/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -390,7 +390,7 @@ This breathing animation uses a dot mandala spiral that slowly expands and contr
 
 **Blinkit Gift Box Pop Confetti Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0862/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/shots/0862/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md) · [Blinkit flows on Refcat](https://refcat.app/en/library/apps/blinkit-19j742)
 
 
 ```text
@@ -409,7 +409,7 @@ This intro animation begins with a partially open 3D gift box. Upon loading, the
 
 **Pinterest Add Widget Tooltip Animation in Sheet**　 ·　 [Play video](../library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 20.5 s
 
-[Design guide](../guides/shots/0837/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/shots/0837/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md) · [Full flow on Refcat: Widgets](https://refcat.app/en/library/apps/pinterest-1eakxo/flows/widgets-155vvi)
 
 
 ```text

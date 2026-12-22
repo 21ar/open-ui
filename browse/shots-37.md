@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Family Easter Egg Amount Exceeds Maximum Balance Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1389-family-easter-egg-amount-exceeds-maximum-balance-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1389/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1389/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -63,7 +63,7 @@ Upon completing a game of Tic-Tac-Toe, the grid fades out as a dark modal card s
 
 **Meta AI Get Started Logo Animation**　 ·　 [Play video](../library/by-app/Meta%20AI/shots/1284-meta-ai-get-started-logo-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1284/DESIGN.md) · [App design](../guides/apps/meta-ai-a5a4e8e5/DESIGN.md)
+[Design guide](../guides/shots/1284/DESIGN.md) · [App design](../guides/apps/meta-ai-a5a4e8e5/DESIGN.md) · [Meta AI flows on Refcat](https://refcat.app/en/library/apps/meta-ai-cmdbaw)
 
 
 ```text
@@ -101,7 +101,7 @@ This loading screen features a custom idle animation designed to reduce perceive
 
 **Superlist Onboarding Cards Spin Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1195-superlist-onboarding-cards-spin-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/1195/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/shots/1195/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/superlist-a5dbe2/flows/onboarding-1mv535)
 
 
 ```text
@@ -177,7 +177,7 @@ This splash screen animation features a smooth morphing transition of the WintWe
 
 **Unfold Customize Bio Sites Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1150-unfold-customize-bio-sites-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/1150/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/shots/1150/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md) · [Full flow on Refcat: Bio site](https://refcat.app/en/library/apps/unfold-xuxpx3/flows/bio-site-1bqai8)
 
 
 ```text
@@ -196,7 +196,7 @@ This intro sequence begins with a central card previewing a bio site that automa
 
 **Unfold Bio Sites Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1134-unfold-bio-sites-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1134/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/shots/1134/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md) · [Full flow on Refcat: Bio site](https://refcat.app/en/library/apps/unfold-xuxpx3/flows/bio-site-1bqai8)
 
 
 ```text
@@ -215,7 +215,7 @@ This onboarding intro sequence begins with a mock text input field typing out a 
 
 **Apple Invites Intro Carousel Animation**　 ·　 [Play video](../library/by-app/Apple%20Invites/shots/1093-apple-invites-intro-carousel-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.2 s
 
-[Design guide](../guides/shots/1093/DESIGN.md) · [App design](../guides/apps/apple-invites-a077ffe7/DESIGN.md)
+[Design guide](../guides/shots/1093/DESIGN.md) · [App design](../guides/apps/apple-invites-a077ffe7/DESIGN.md) · [Apple Invites flows on Refcat](https://refcat.app/en/library/apps/apple-invites-e6xccv)
 
 
 ```text
@@ -238,7 +238,7 @@ Brand Recognition, Memorable
 
 **Ultrahuman Present Unlock Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1083-ultrahuman-present-unlock-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1083/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/shots/1083/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md) · [Ultrahuman flows on Refcat](https://refcat.app/en/library/apps/ultrahuman-y91lo)
 
 
 ```text
@@ -257,7 +257,7 @@ Upon unlocking a reward, a dark card containing a 3D animated reindeer scales up
 
 **Gentler Streak Activity Recap Distance**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/1001-gentler-streak-activity-recap-distance/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1001/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/shots/1001/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md) · [Full flow on Refcat: Activity recap detail](https://refcat.app/en/library/apps/gentler-streak-16ugx4/flows/activity-recap-detail-1dybbd)
 
 
 ```text
@@ -280,7 +280,7 @@ Brand Recognition, Attention, Memorable
 
 **Airbnb Travel Map Introduction Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/2181-airbnb-travel-map-introduction-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/shots/2181/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/2181/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -337,7 +337,7 @@ Within a &#x27;Quick Reaction&#x27; setup bottom sheet, double-tapping the desig
 
 **Family Dynamic Tray Expand Contract Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1373-family-dynamic-tray-expand-contract-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/1373/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/shots/1373/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 
 ```text
@@ -356,7 +356,7 @@ This interaction showcases a highly fluid and nested modal/bottom-sheet system. 
 
 **Airbnb Slider**　 ·　 [Play video](../library/by-app/Airbnb/shots/0001-airbnb-slider/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/0001/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0001/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -394,7 +394,7 @@ Upon submitting a text prompt, the keyboard retracts and the interface blurs bef
 
 **Apple Weather Moon Slider**　 ·　 [Play video](../library/by-app/Weather/shots/0004-apple-weather-moon-slider/video.mp4)　 ·　 2000 × 2000　 ·　 15.0 s
 
-[Design guide](../guides/shots/0004/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md)
+[Design guide](../guides/shots/0004/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md) · [Full flow on Refcat: Moon phase](https://refcat.app/en/library/apps/weather-1sggd3/flows/moon-phase-11s7t7)
 
 
 ```text
@@ -432,7 +432,7 @@ This interaction showcases Apple&#x27;s reflective state-of-mind logging in the 
 
 **Canopi Date Picker**　 ·　 [Play video](../library/by-app/Canopi/shots/0007-canopi-date-picker/video.mp4)　 ·　 2000 × 2000　 ·　 29.6 s
 
-[Design guide](../guides/shots/0007/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
+[Design guide](../guides/shots/0007/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md) · [Full flow on Refcat: Date](https://refcat.app/en/library/apps/canopi-achal9/flows/date-12zvgg)
 
 
 ```text
@@ -451,7 +451,7 @@ The interaction demonstrates a comprehensive date and time picker interface. Tap
 
 **Cosmos Intro**　 ·　 [Play video](../library/by-app/Cosmos/shots/0011-cosmos-intro/video.mp4)　 ·　 2000 × 2000　 ·　 22.8 s
 
-[Design guide](../guides/shots/0011/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/shots/0011/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md) · [Cosmos flows on Refcat](https://refcat.app/en/library/apps/cosmos-2mqoeg)
 
 
 ```text
@@ -470,7 +470,7 @@ This auto-playing onboarding sequence introduces the app using kinetic typograph
 
 **Bevel Log Caffeine Slider**　 ·　 [Play video](../library/by-app/Bevel/shots/0014-bevel-log-caffeine-slider/video.mp4)　 ·　 2000 × 2000　 ·　 12.1 s
 
-[Design guide](../guides/shots/0014/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/shots/0014/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Full flow on Refcat: Log custom caffeine intake](https://refcat.app/en/library/apps/bevel-1oygxh/flows/log-custom-caffeine-intake-1kerc6)
 
 
 ```text

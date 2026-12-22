@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Not Boring Vibes Menu Fab**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/0163/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/shots/0163/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md) · [Not Boring Vibes flows on Refcat](https://refcat.app/en/library/apps/not-boring-vibes-ud32jv)
 
 
 ```text
@@ -44,7 +44,7 @@ Upon tapping the floating action button in the bottom right corner, the button d
 
 **Not Boring Vibes Boost Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0164/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/shots/0164/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md) · [Not Boring Vibes flows on Refcat](https://refcat.app/en/library/apps/not-boring-vibes-ud32jv)
 
 
 ```text
@@ -63,7 +63,7 @@ In the Not Boring Vibes app, holding down the &#x27;PRESS&#x27; button triggers 
 
 **Not Boring Vibes Presence Meter Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0165/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/shots/0165/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md) · [Full flow on Refcat: Adjusting presence](https://refcat.app/en/library/apps/not-boring-vibes-ud32jv/flows/adjusting-presence-6txxtf)
 
 
 ```text
@@ -82,7 +82,7 @@ This interaction demonstrates a seamless transition between different environmen
 
 **How We Feel Exercise Start Screen**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0166-how-we-feel-exercise-start-screen/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0166/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/shots/0166/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [Full flow on Refcat: Starting a breathing exercise](https://refcat.app/en/library/apps/how-we-feel-1vb2nc/flows/starting-a-breathing-exercise-d8s6qj)
 
 
 ```text
@@ -101,7 +101,7 @@ Upon loading the exercise screen, a small central pink icon gently bursts and ex
 
 **How We Feel Check-in Card Flip**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0167-how-we-feel-check-in-card-flip/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0167/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/shots/0167/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [Full flow on Refcat: Check in](https://refcat.app/en/library/apps/how-we-feel-1vb2nc/flows/check-in-1pbuxa)
 
 
 ```text
@@ -139,7 +139,7 @@ The splash screen begins with a black canvas featuring two subtle stars. Colorfu
 
 **Waterllama Pick Animals**　 ·　 [Play video](../library/by-app/Waterllama/shots/0170-waterllama-pick-animals/video.mp4)　 ·　 2000 × 2000　 ·　 17.6 s
 
-[Design guide](../guides/shots/0170/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/shots/0170/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md) · [Waterllama flows on Refcat](https://refcat.app/en/library/apps/waterllama-159npz)
 
 
 ```text
@@ -158,7 +158,7 @@ The onboarding flow begins with a splash screen logo that transitions into a pla
 
 **Waterllama Setup Goal**　 ·　 [Play video](../library/by-app/Waterllama/shots/0173-waterllama-setup-goal/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0173/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/shots/0173/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md) · [Full flow on Refcat: Setting a common daily goal](https://refcat.app/en/library/apps/waterllama-159npz/flows/setting-a-common-daily-goal-qny60e)
 
 
 ```text
@@ -177,7 +177,7 @@ During the setup process, changing the hydration goal triggers a delightful tran
 
 **Waterllama Recommended Goal**　 ·　 [Play video](../library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/0174/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/shots/0174/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md) · [Full flow on Refcat: Setting a common daily goal](https://refcat.app/en/library/apps/waterllama-159npz/flows/setting-a-common-daily-goal-qny60e)
 
 
 ```text
@@ -196,7 +196,7 @@ Upon tapping the recommended goal card, a vibrant teal liquid wave rises from th
 
 **Waterllama Goal Finished Celebration**　 ·　 [Play video](../library/by-app/Waterllama/shots/0175-waterllama-goal-finished-celebration/video.mp4)　 ·　 2000 × 2000　 ·　 16.0 s
 
-[Design guide](../guides/shots/0175/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/shots/0175/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md) · [Full flow on Refcat: Setting a common daily goal](https://refcat.app/en/library/apps/waterllama-159npz/flows/setting-a-common-daily-goal-qny60e)
 
 
 ```text
@@ -215,7 +215,7 @@ Upon reaching the daily hydration goal, the app triggers a vibrant celebration. 
 
 **Waterllama Goal Streak**　 ·　 [Play video](../library/by-app/Waterllama/shots/0176-waterllama-goal-streak/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0176/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/shots/0176/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md) · [Full flow on Refcat: Setting a common daily goal](https://refcat.app/en/library/apps/waterllama-159npz/flows/setting-a-common-daily-goal-qny60e)
 
 
 ```text
@@ -234,7 +234,7 @@ When the user taps the circular &#x27;1 Day Streak&#x27; badge at the top of the
 
 **Zero Weight Slider**　 ·　 [Play video](../library/by-app/Zero/shots/0179-zero-weight-slider/video.mp4)　 ·　 2000 × 2000　 ·　 10.3 s
 
-[Design guide](../guides/shots/0179/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
+[Design guide](../guides/shots/0179/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md) · [Full flow on Refcat: Adding weight](https://refcat.app/en/library/apps/zero-je5tj3/flows/adding-weight-aarexg)
 
 
 ```text
@@ -253,7 +253,7 @@ The interaction begins with a transition from an informational screen to a weigh
 
 **CRED Claim Reward Chest Open**　 ·　 [Play video](../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/video.mp4)　 ·　 2000 × 2000　 ·　 11.7 s
 
-[Design guide](../guides/shots/0181/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0181/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -272,7 +272,7 @@ The interaction begins with a 3D reward chest on a dark interface. Upon tapping 
 
 **Brainly Splash Expert Solution Story**　 ·　 [Play video](../library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/0182/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
+[Design guide](../guides/shots/0182/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md) · [Brainly flows on Refcat](https://refcat.app/en/library/apps/brainly-1tfmcz)
 
 
 ```text
@@ -291,7 +291,7 @@ On the onboarding screen of the Brainly app, the central illustration continuous
 
 **Brainly Splash Live Expert Story**　 ·　 [Play video](../library/by-app/Brainly/shots/0183-brainly-splash-live-expert-story/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0183/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
+[Design guide](../guides/shots/0183/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md) · [Brainly flows on Refcat](https://refcat.app/en/library/apps/brainly-1tfmcz)
 
 
 ```text
@@ -310,7 +310,7 @@ This onboarding sequence showcases an auto-playing story format. It starts with 
 
 **CRED Claim Reward Slide Down**　 ·　 [Play video](../library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/video.mp4)　 ·　 2000 × 2000　 ·　 8.2 s
 
-[Design guide](../guides/shots/0184/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/0184/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -329,7 +329,7 @@ The user initiates a reward claim by dragging a circular branded button downward
 
 **Brainly Splash Scan to Solve Story**　 ·　 [Play video](../library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/0185/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
+[Design guide](../guides/shots/0185/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md) · [Full flow on Refcat: Scanning text question](https://refcat.app/en/library/apps/brainly-1tfmcz/flows/scanning-text-question-1k78xh)
 
 
 ```text
@@ -348,7 +348,7 @@ This onboarding animation uses a stylized smartphone illustration to demonstrate
 
 **Brainly Splash Community Help Story**　 ·　 [Play video](../library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0186/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
+[Design guide](../guides/shots/0186/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md) · [Brainly flows on Refcat](https://refcat.app/en/library/apps/brainly-1tfmcz)
 
 
 ```text
@@ -443,7 +443,7 @@ This onboarding screen features a horizontal swipe gesture to select a running l
 
 **Not Boring Vibes Stops at Timer Slider**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/0191/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/shots/0191/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md) · [Full flow on Refcat: Setting a timer](https://refcat.app/en/library/apps/not-boring-vibes-ud32jv/flows/setting-a-timer-1di142)
 
 
 ```text
@@ -462,7 +462,7 @@ This interaction showcases a highly styled vertical wheel picker for setting a s
 
 **Not Boring Vibes Energy Swipe**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0193/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/shots/0193/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md) · [Full flow on Refcat: Adjusting energy](https://refcat.app/en/library/apps/not-boring-vibes-ud32jv/flows/adjusting-energy-18j9ok)
 
 
 ```text

@@ -46,7 +46,7 @@ Large travel cards with drawn scenery are stacked in a vertical wheel, each name
 
 **Category Chips Icon Animation Interaction**　 ·　 [Play video](../library/by-app/AllTrails/snippets/048-category-chips-icon-animation-interaction/video.mp4)　 ·　 1180 × 224　 ·　 6.3 s
 
-[Design guide](../guides/snippets/048/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
+[Design guide](../guides/snippets/048/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md) · [AllTrails flows on Refcat](https://refcat.app/en/library/apps/alltrails-veknma)
 
 [View Swift source](../library/by-app/AllTrails/snippets/048-category-chips-icon-animation-interaction/source.swift)
 
@@ -88,7 +88,7 @@ Three tabs, Monthly, Yearly and Lifetime, sit above a large price with a short n
 
 **Reward Voucher Fly To Counter Interaction**　 ·　 [Play video](../library/by-app/CRED/snippets/046-reward-voucher-fly-to-counter-interaction/video.mp4)　 ·　 734 × 1316　 ·　 7.8 s
 
-[Design guide](../guides/snippets/046/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/snippets/046/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 [View Swift source](../library/by-app/CRED/snippets/046-reward-voucher-fly-to-counter-interaction/source.swift)
 
@@ -130,7 +130,7 @@ A rounded blue hexagon sits on a faint field of dots, with a small Beta tag unde
 
 **Loader To Check Badge Animation**　 ·　 [Play video](../library/by-app/Swiggy/snippets/044-loader-to-check-badge-animation/video.mp4)　 ·　 804 × 900　 ·　 9.2 s
 
-[Design guide](../guides/snippets/044/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/snippets/044/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md) · [Swiggy flows on Refcat](https://refcat.app/en/library/apps/swiggy-10p9d7)
 
 [View Swift source](../library/by-app/Swiggy/snippets/044-loader-to-check-badge-animation/source.swift)
 
@@ -193,7 +193,7 @@ Five colored oval pills sit in a horizontal row against a dark background. Tappi
 
 **Glass Orb Create Button Gradient Animation**　 ·　 [Play video](../library/by-app/Wabi/snippets/041-glass-orb-create-button-gradient-animation/video.mp4)　 ·　 392 × 516　 ·　 8.3 s
 
-[Design guide](../guides/snippets/041/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/snippets/041/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 [View Swift source](../library/by-app/Wabi/snippets/041-glass-orb-create-button-gradient-animation/source.swift)
 
@@ -214,7 +214,7 @@ A pale card holds a round glass sphere with a dark plus in the middle and a labe
 
 **Plus Button Menu Pop Interaction**　 ·　 [Play video](../library/by-app/Bevel/snippets/040-plus-button-menu-pop-interaction/video.mp4)　 ·　 1180 × 1332　 ·　 6.5 s
 
-[Design guide](../guides/snippets/040/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/snippets/040/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md) · [Bevel flows on Refcat](https://refcat.app/en/library/apps/bevel-1oygxh)
 
 [View Swift source](../library/by-app/Bevel/snippets/040-plus-button-menu-pop-interaction/source.swift)
 
@@ -256,7 +256,7 @@ A dark rounded card holds four rows, each with a small gray icon, a name and a r
 
 **Voice Card Carousel Border Pulse Interaction**　 ·　 [Play video](../library/by-app/Claude/snippets/038-voice-card-carousel-border-pulse-interaction/video.mp4)　 ·　 1180 × 618　 ·　 11.5 s
 
-[Design guide](../guides/snippets/038/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md)
+[Design guide](../guides/snippets/038/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md) · [Full flow on Refcat: Choosing an AI voice](https://refcat.app/en/library/apps/claude-135czv/flows/choosing-an-ai-voice-1f94xu)
 
 [View Swift source](../library/by-app/Claude/snippets/038-voice-card-carousel-border-pulse-interaction/source.swift)
 
@@ -277,7 +277,7 @@ Square cards with rounded corners sit in a row, the middle one full size and the
 
 **Search Suggestion Scroll Into Field Interaction**　 ·　 [Play video](../library/by-app/Arc%20Search/snippets/037-search-suggestion-scroll-into-field-interaction/video.mp4)　 ·　 1180 × 590　 ·　 4.3 s
 
-[Design guide](../guides/snippets/037/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/snippets/037/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 [View Swift source](../library/by-app/Arc%20Search/snippets/037-search-suggestion-scroll-into-field-interaction/source.swift)
 
@@ -298,7 +298,7 @@ A search field reads Bangalore above a list of suggestions, each with a small sp
 
 **Card 3D Turn Color Picker Interaction**　 ·　 [Play video](../library/by-app/Revolut/snippets/036-card-3d-turn-color-picker-interaction/video.mp4)　 ·　 1180 × 2284　 ·　 8.5 s
 
-[Design guide](../guides/snippets/036/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/snippets/036/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 [View Swift source](../library/by-app/Revolut/snippets/036-card-3d-turn-color-picker-interaction/source.swift)
 
@@ -319,7 +319,7 @@ A single payment card stands upright with the thin edges of its neighbours at th
 
 **Icon Tabs Label Morph Swipe Interaction**　 ·　 [Play video](../library/by-app/X/snippets/035-icon-tabs-label-morph-swipe-interaction/video.mp4)　 ·　 1180 × 182　 ·　 7.2 s
 
-[Design guide](../guides/snippets/035/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/snippets/035/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md) · [X flows on Refcat](https://refcat.app/en/library/apps/x-136jg9)
 
 [View Swift source](../library/by-app/X/snippets/035-icon-tabs-label-morph-swipe-interaction/source.swift)
 
@@ -361,7 +361,7 @@ A dark card asks you to rate your experience above five grey stars. Dragging acr
 
 **Hold to Commit Fill Glow Interaction**　 ·　 [Play video](../library/by-app/Alma/snippets/033-hold-to-commit-fill-glow-interaction/video.mp4)　 ·　 1180 × 958　 ·　 6.8 s
 
-[Design guide](../guides/snippets/033/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/snippets/033/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Alma flows on Refcat](https://refcat.app/en/library/apps/alma-ypvvo)
 
 [View Swift source](../library/by-app/Alma/snippets/033-hold-to-commit-fill-glow-interaction/source.swift)
 
@@ -382,7 +382,7 @@ A green pill reads Hold to commit, under a white card showing a week of check ma
 
 **Graph Scrub Highlight Glow Interaction**　 ·　 [Play video](../library/by-app/Revolut/snippets/031-graph-scrub-highlight-glow-interaction/video.mp4)　 ·　 1180 × 1174　 ·　 10.4 s
 
-[Design guide](../guides/snippets/031/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/snippets/031/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 [View Swift source](../library/by-app/Revolut/snippets/031-graph-scrub-highlight-glow-interaction/source.swift)
 
@@ -424,7 +424,7 @@ A row of small topic chips sits above a pair of cards. Tapping a chip grows that
 
 **Cancel Button Expand to Confirm Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/snippets/029-cancel-button-expand-to-confirm-interaction/video.mp4)　 ·　 1110 × 268　 ·　 3.3 s
 
-[Design guide](../guides/snippets/029/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/snippets/029/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md) · [[untitled] flows on Refcat](https://refcat.app/en/library/apps/untitled-d3fqkj)
 
 [View Swift source](../library/by-app/%5Buntitled%5D/snippets/029-cancel-button-expand-to-confirm-interaction/source.swift)
 
@@ -445,7 +445,7 @@ Three buttons sit in a row on a soft gray screen: a red Cancel, a white Save pil
 
 **Comma Jump Number Input Interaction**　 ·　 [Play video](../library/by-app/Family/snippets/028-comma-jump-number-input-interaction/video.mp4)　 ·　 1180 × 634　 ·　 10.7 s
 
-[Design guide](../guides/snippets/028/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/snippets/028/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md) · [Family flows on Refcat](https://refcat.app/en/library/apps/family-1wvope)
 
 [View Swift source](../library/by-app/Family/snippets/028-comma-jump-number-input-interaction/source.swift)
 
@@ -466,7 +466,7 @@ A large dollar amount starts at zero, with a small converted amount below it. Ea
 
 **Tactile Button Interaction**　 ·　 [Play video](../library/by-app/Duolingo/snippets/027-tactile-button-interaction/video.mp4)　 ·　 1180 × 478　 ·　 3.6 s
 
-[Design guide](../guides/snippets/027/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/snippets/027/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 [View Swift source](../library/by-app/Duolingo/snippets/027-tactile-button-interaction/source.swift)
 
@@ -487,7 +487,7 @@ A wide blue KEEP LEARNING button sits above a red QUIT label on a white screen. 
 
 **Button Border Stroke Pulse Animation**　 ·　 [Play video](../library/by-app/Revolut/snippets/026-button-border-stroke-pulse-animation/video.mp4)　 ·　 1180 × 294　 ·　 4.0 s
 
-[Design guide](../guides/snippets/026/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/snippets/026/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 [View Swift source](../library/by-app/Revolut/snippets/026-button-border-stroke-pulse-animation/source.swift)
 
@@ -508,7 +508,7 @@ A dark capsule button reads Start with payment on a dark screen. The screen dims
 
 **Plus to Tick Button Animation**　 ·　 [Play video](../library/by-app/Apple%20TV/snippets/025-plus-to-tick-button-animation/video.mp4)　 ·　 1102 × 208　 ·　 3.5 s
 
-[Design guide](../guides/snippets/025/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md)
+[Design guide](../guides/snippets/025/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md) · [Apple TV flows on Refcat](https://refcat.app/en/library/apps/apple-tv-1dk89k)
 
 [View Swift source](../library/by-app/Apple%20TV/snippets/025-plus-to-tick-button-animation/source.swift)
 

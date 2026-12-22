@@ -82,7 +82,7 @@ Upon launching the app, several neon green geometric shapes spin at varying spee
 
 **Bears Gratitude Tap Left Right Tips**　 ·　 [Play video](../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0134/DESIGN.md) · [App design](../guides/apps/bears-gratitude-99806864/DESIGN.md)
+[Design guide](../guides/shots/0134/DESIGN.md) · [App design](../guides/apps/bears-gratitude-99806864/DESIGN.md) · [Bears Gratitude flows on Refcat](https://refcat.app/en/library/apps/bears-gratitude-451phm)
 
 
 ```text
@@ -101,7 +101,7 @@ In this journaling app, tapping the left or right side of the screen navigates b
 
 **Patreon Splash**　 ·　 [Play video](../library/by-app/Patreon/shots/0135-patreon-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0135/DESIGN.md) · [App design](../guides/apps/patreon-67fef93d/DESIGN.md)
+[Design guide](../guides/shots/0135/DESIGN.md) · [App design](../guides/apps/patreon-67fef93d/DESIGN.md) · [Patreon flows on Refcat](https://refcat.app/en/library/apps/patreon-k1deu4)
 
 
 ```text
@@ -139,7 +139,7 @@ This splash screen features a continuous, smooth crossfade transition that alter
 
 **Ahead Splash and Promise**　 ·　 [Play video](../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4)　 ·　 2000 × 2000　 ·　 15.1 s
 
-[Design guide](../guides/shots/0137/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
+[Design guide](../guides/shots/0137/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md) · [Ahead flows on Refcat](https://refcat.app/en/library/apps/ahead-93zuzm)
 
 
 ```text
@@ -158,7 +158,7 @@ The interaction begins with a calming splash screen where a cute purple ghost ma
 
 **Trading View Stock Graph**　 ·　 [Play video](../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4)　 ·　 2000 × 2000　 ·　 11.8 s
 
-[Design guide](../guides/shots/0138/DESIGN.md) · [App design](../guides/apps/trading-view-39fca635/DESIGN.md)
+[Design guide](../guides/shots/0138/DESIGN.md) · [App design](../guides/apps/trading-view-39fca635/DESIGN.md) · [Full flow on Refcat: Stocks detail](https://refcat.app/en/library/apps/tradingview-1dmzq9/flows/stocks-detail-gz8qjq)
 
 
 ```text
@@ -177,7 +177,7 @@ The interaction begins with a skeleton loading state that fades out to reveal a 
 
 **Ahead Onboarding Slider**　 ·　 [Play video](../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0142/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
+[Design guide](../guides/shots/0142/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/ahead-93zuzm/flows/onboarding-18h5ck)
 
 
 ```text
@@ -196,7 +196,7 @@ The onboarding flow begins with illustrative transition screens. Selecting a cho
 
 **Retro Manual Page Flip Interaction**　 ·　 [Play video](../library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0143/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/shots/0143/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md) · [Retro flows on Refcat](https://refcat.app/en/library/apps/retro-ijxkx9)
 
 
 ```text
@@ -215,7 +215,7 @@ This interaction showcases a tactile 3D page-flip effect. As the user drags or s
 
 **Dice Splash**　 ·　 [Play video](../library/by-app/Dice/shots/0144-dice-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/0144/DESIGN.md) · [App design](../guides/apps/dice-7927f138/DESIGN.md)
+[Design guide](../guides/shots/0144/DESIGN.md) · [App design](../guides/apps/dice-7927f138/DESIGN.md) · [Dice flows on Refcat](https://refcat.app/en/library/apps/dice-1926zc)
 
 
 ```text
@@ -234,7 +234,7 @@ An elegant, minimalist splash screen for the Dice app featuring a black diamond-
 
 **How We Feel Tools Card**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0146/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/shots/0146/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [Full flow on Refcat: Tools](https://refcat.app/en/library/apps/how-we-feel-1vb2nc/flows/tools-u5irdk)
 
 
 ```text
@@ -291,7 +291,7 @@ The interaction begins with a tap on a pulsing free gift icon, triggering a 3D p
 
 **How We Feel Splash**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0151/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/shots/0151/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [How We Feel flows on Refcat](https://refcat.app/en/library/apps/how-we-feel-1vb2nc)
 
 
 ```text
@@ -314,7 +314,7 @@ Brand Recognition, Attention, Memorable
 
 **How We Feel Emotion Picker**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/video.mp4)　 ·　 2000 × 2000　 ·　 13.3 s
 
-[Design guide](../guides/shots/0152/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/shots/0152/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md) · [How We Feel flows on Refcat](https://refcat.app/en/library/apps/how-we-feel-1vb2nc)
 
 
 ```text
@@ -333,7 +333,7 @@ The How We Feel emotion picker uses fluid, physics-based motion to guide users t
 
 **Clay Splash**　 ·　 [Play video](../library/by-app/Clay/shots/0154-clay-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0154/DESIGN.md) · [App design](../guides/apps/clay-e00d5664/DESIGN.md)
+[Design guide](../guides/shots/0154/DESIGN.md) · [App design](../guides/apps/clay-e00d5664/DESIGN.md) · [Clay flows on Refcat](https://refcat.app/en/library/apps/clay-qahd5)
 
 
 ```text
@@ -352,7 +352,7 @@ This splash screen transition begins with a minimalist logo centered on a dark b
 
 **Alfread Articles Per Week Slider**　 ·　 [Play video](../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0155/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md)
+[Design guide](../guides/shots/0155/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md) · [Alfread flows on Refcat](https://refcat.app/en/library/apps/alfread-1vrmee)
 
 
 ```text
@@ -371,7 +371,7 @@ This interaction showcases a horizontal number picker used during onboarding to 
 
 **Alfread Left Right Cards Swipe Tooltip**　 ·　 [Play video](../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 11.1 s
 
-[Design guide](../guides/shots/0156/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md)
+[Design guide](../guides/shots/0156/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md) · [Alfread flows on Refcat](https://refcat.app/en/library/apps/alfread-1vrmee)
 
 
 ```text
@@ -390,7 +390,7 @@ An onboarding sequence guiding users through core gestures using animated cards.
 
 **Alfread Streak Sheet**　 ·　 [Play video](../library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0158/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md)
+[Design guide](../guides/shots/0158/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md) · [Full flow on Refcat: Streak](https://refcat.app/en/library/apps/alfread-1vrmee/flows/streak-awp44p)
 
 
 ```text
@@ -409,7 +409,7 @@ Upon completing a reading task, a celebratory bottom sheet slides up from the bo
 
 **Not Boring Vibes Permissions**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0159/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/shots/0159/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md) · [Not Boring Vibes flows on Refcat](https://refcat.app/en/library/apps/not-boring-vibes-ud32jv)
 
 
 ```text
@@ -428,7 +428,7 @@ The onboarding flow guides users through enabling motion permissions and setting
 
 **Not Boring Vibes Time Picker**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/video.mp4)　 ·　 2000 × 2000　 ·　 15.6 s
 
-[Design guide](../guides/shots/0160/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/shots/0160/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md) · [Not Boring Vibes flows on Refcat](https://refcat.app/en/library/apps/not-boring-vibes-ud32jv)
 
 
 ```text
@@ -447,7 +447,7 @@ This interaction showcases a custom time picker used during onboarding. Users dr
 
 **Not Boring Habits Onboarding**　 ·　 [Play video](../library/by-app/Not%20Boring%20Habits/shots/0161-not-boring-habits-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 33.0 s
 
-[Design guide](../guides/shots/0161/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
+[Design guide](../guides/shots/0161/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/not-boring-habits-13veor/flows/onboarding-1799pu)
 
 
 ```text
@@ -466,7 +466,7 @@ This onboarding sequence guides users through the core philosophy of the habit-t
 
 **Not Boring Vibes Onboarding**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 23.1 s
 
-[Design guide](../guides/shots/0162/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/shots/0162/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/not-boring-vibes-ud32jv/flows/onboarding-6fw5nr)
 
 
 ```text

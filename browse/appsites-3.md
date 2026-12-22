@@ -44,7 +44,7 @@ On the Lando Norris official site, tapping the bottom-right &#x27;TAP TO LOCK&#x
 
 **Visitors 3D Globe Interaction**　 ·　 [Play video](../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/appsites/046/DESIGN.md) · [App design](../guides/apps/visitors-f8f3b6f9/DESIGN.md)
+[Design guide](../guides/appsites/046/DESIGN.md) · [App design](../guides/apps/visitors-f8f3b6f9/DESIGN.md) · [Visitors flows on Refcat](https://refcat.app/en/library/apps/visitors-bzl819)
 
 
 ```text
@@ -82,7 +82,7 @@ On the realfood.gov mobile site, scrolling down dynamically assembles an inverte
 
 **Aave Tab Scale Interaction**　 ·　 [Play video](../library/by-app/Aave/appsites/051-aave-tab-scale-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.7 s
 
-[Design guide](../guides/appsites/051/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
+[Design guide](../guides/appsites/051/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md) · [Aave flows on Refcat](https://refcat.app/en/library/apps/aave-1qok33)
 
 
 ```text
@@ -120,7 +120,7 @@ In the center of a monochrome web hero section, a 3D WebGL emblem rotates contin
 
 **Apple iMac Morph Zoom Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.8 s
 
-[Design guide](../guides/appsites/049/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/appsites/049/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -139,7 +139,7 @@ On loading the landing page, a standalone 3D pink iMac display smoothly rotates 
 
 **Linear Logo Blur Scale Glow Animation**　 ·　 [Play video](../library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.0 s
 
-[Design guide](../guides/appsites/047/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
+[Design guide](../guides/appsites/047/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md) · [Linear flows on Refcat](https://refcat.app/en/library/apps/linear-18wsw3)
 
 
 ```text
@@ -158,7 +158,7 @@ On Linear&#x27;s release landing page, the large dark 3D Linear logo embedded in
 
 **Apple Safari 3D Perspective Logo Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.0 s
 
-[Design guide](../guides/appsites/095/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/appsites/095/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -177,7 +177,7 @@ On Apple&#x27;s Safari website hero section, the headline text automatically cyc
 
 **Apple HomeView Scroll Interaction**　 ·　 [Play video](../library/by-app/Apple/appsites/094-apple-homeview-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.0 s
 
-[Design guide](../guides/appsites/094/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/appsites/094/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text
@@ -253,7 +253,7 @@ On page load, an interactive boarding pass floats diagonally above a skeuomorphi
 
 **Apple Mac Mini Hero Intro Logo Text Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/appsites/090/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/appsites/090/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Full flow on Refcat: Mac mini](https://refcat.app/en/library/apps/apple-cs8lll/flows/mac-mini-a42ky2)
 
 
 ```text
@@ -310,7 +310,7 @@ On Mia&#x27;s portfolio website, clicking her central headshot photo triggers a 
 
 **X Money Card Envelop Reveal Animation**　 ·　 [Play video](../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/appsites/087/DESIGN.md) · [App design](../guides/apps/x-money-2595a7e3/DESIGN.md)
+[Design guide](../guides/appsites/087/DESIGN.md) · [App design](../guides/apps/x-money-2595a7e3/DESIGN.md) · [X Money flows on Refcat](https://refcat.app/en/library/apps/x-money-bsu5wb)
 
 
 ```text
@@ -329,7 +329,7 @@ On the X Money web page, an unboxing animation unfolds in a 3D context. A closed
 
 **Vercel Sticker Darg and Drop Interaction**　 ·　 [Play video](../library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.3 s
 
-[Design guide](../guides/appsites/086/DESIGN.md) · [App design](../guides/apps/vercel-4a7b27e9/DESIGN.md)
+[Design guide](../guides/appsites/086/DESIGN.md) · [App design](../guides/apps/vercel-4a7b27e9/DESIGN.md) · [Vercel flows on Refcat](https://refcat.app/en/library/apps/vercel-112no2)
 
 
 ```text
@@ -348,7 +348,7 @@ In Vercel&#x27;s Open Source Software hero section, users can drag framework log
 
 **Wabi Hero Intro Asset Swap Animation**　 ·　 [Play video](../library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/appsites/085/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/appsites/085/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md) · [Wabi flows on Refcat](https://refcat.app/en/library/apps/wabi-rgafye)
 
 
 ```text
@@ -367,7 +367,7 @@ In the hero section of the Wabi website, a timed dynamic sequence automatically 
 
 **Zero Interactive Story Scroll Tap Interaction**　 ·　 [Play video](../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 105.1 s
 
-[Design guide](../guides/appsites/084/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
+[Design guide](../guides/appsites/084/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md) · [Zero flows on Refcat](https://refcat.app/en/library/apps/zero-1fm6pv)
 
 
 ```text
@@ -443,7 +443,7 @@ In the footer section of the Dia browser website, a stark monochromatic typograp
 
 **Melius Hero 3D Assets Explode Animation**　 ·　 [Play video](../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.1 s
 
-[Design guide](../guides/appsites/080/DESIGN.md) · [App design](../guides/apps/melius-6927bfae/DESIGN.md)
+[Design guide](../guides/appsites/080/DESIGN.md) · [App design](../guides/apps/melius-6927bfae/DESIGN.md) · [Melius flows on Refcat](https://refcat.app/en/library/apps/melius-1k1821)
 
 
 ```text
@@ -462,7 +462,7 @@ On page load, Melius introduces its creative platform through an explosive 3D he
 
 **Shader Paper Shred Scroll Parallax Interaction**　 ·　 [Play video](../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 23.0 s
 
-[Design guide](../guides/appsites/079/DESIGN.md) · [App design](../guides/apps/shader-b6ddacb5/DESIGN.md)
+[Design guide](../guides/appsites/079/DESIGN.md) · [App design](../guides/apps/shader-b6ddacb5/DESIGN.md) · [Shader flows on Refcat](https://refcat.app/en/library/apps/shader-1h9z9a)
 
 
 ```text

@@ -18,7 +18,7 @@ Select an image for the video or a title for its prompt.
 
 **Dropbox Dash Carousel Swipe Morph Interaction**　 ·　 [Play video](../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/appsites/054/DESIGN.md) · [App design](../guides/apps/dropbox-dash-738165f7/DESIGN.md)
+[Design guide](../guides/appsites/054/DESIGN.md) · [App design](../guides/apps/dropbox-dash-738165f7/DESIGN.md) · [Dropbox Dash flows on Refcat](https://refcat.app/en/library/apps/dropbox-dash-1oq5er)
 
 
 ```text
@@ -56,7 +56,7 @@ On the Stripe Sessions website mobile viewport, browsing the featured speaker se
 
 **Apple HomeView Zoom Scroll Interaction**　 ·　 [Play video](../library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/appsites/096/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/appsites/096/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md) · [Apple flows on Refcat](https://refcat.app/en/library/apps/apple-cs8lll)
 
 
 ```text

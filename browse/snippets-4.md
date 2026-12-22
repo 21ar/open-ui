@@ -46,7 +46,7 @@ Three white notification cards stack in the middle of a clean white page, each w
 
 **Paired Time Cards Ruler Drag Interaction**　 ·　 [Play video](../library/by-app/Timepage/snippets/096-paired-time-cards-ruler-drag-interaction/video.mp4)　 ·　 1180 × 624　 ·　 5.1 s
 
-[Design guide](../guides/snippets/096/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/snippets/096/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md) · [Timepage flows on Refcat](https://refcat.app/en/library/apps/timepage-1l6p9o)
 
 [View Swift source](../library/by-app/Timepage/snippets/096-paired-time-cards-ruler-drag-interaction/source.swift)
 
@@ -67,7 +67,7 @@ Two rounded purple cards show the start and end of a one hour event, joined by a
 
 **Input Bar Gradient Light Pulse Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/snippets/095-input-bar-gradient-light-pulse-animation/video.mp4)　 ·　 1180 × 840　 ·　 15.2 s
 
-[Design guide](../guides/snippets/095/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/snippets/095/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md) · [Full flow on Refcat: Asking gemini using voice input](https://refcat.app/en/library/apps/google-gemini-1rh7aq/flows/asking-gemini-using-voice-input-a69tsk)
 
 [View Swift source](../library/by-app/Google%20Gemini/snippets/095-input-bar-gradient-light-pulse-animation/source.swift)
 
@@ -88,7 +88,7 @@ A dark rounded input bar sits low on a black page, with a plus, an Ask anything 
 
 **Search Bar Private Mode Eyes Toggle Interaction**　 ·　 [Play video](../library/by-app/Arc%20Search/snippets/094-search-bar-private-mode-eyes-toggle-interaction/video.mp4)　 ·　 1180 × 842　 ·　 7.2 s
 
-[Design guide](../guides/snippets/094/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/snippets/094/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Full flow on Refcat: Switching to incognito mode](https://refcat.app/en/library/apps/arc-search-1enriz/flows/switching-to-incognito-mode-cx1m5d)
 
 [View Swift source](../library/by-app/Arc%20Search/snippets/094-search-bar-private-mode-eyes-toggle-interaction/source.swift)
 
@@ -113,7 +113,7 @@ Improved User Trust, Reduction in Anxiety
 
 **Swipe Decision Card Stack Check Interaction**　 ·　 [Play video](../library/by-app/CRED/snippets/093-swipe-decision-card-stack-check-interaction/video.mp4)　 ·　 1180 × 924　 ·　 5.7 s
 
-[Design guide](../guides/snippets/093/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/snippets/093/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 [View Swift source](../library/by-app/CRED/snippets/093-swipe-decision-card-stack-check-interaction/source.swift)
 
@@ -155,7 +155,7 @@ A long ruler of thin rounded ticks runs across a white page, one tick for every 
 
 **Virtual Card Shadow Sweep Animation**　 ·　 [Play video](../library/by-app/Revolut/snippets/091-virtual-card-shadow-sweep-animation/video.mp4)　 ·　 1180 × 1206　 ·　 12.8 s
 
-[Design guide](../guides/snippets/091/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/snippets/091/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md) · [Revolut flows on Refcat](https://refcat.app/en/library/apps/revolut-1nidw2)
 
 [View Swift source](../library/by-app/Revolut/snippets/091-virtual-card-shadow-sweep-animation/source.swift)
 
@@ -176,7 +176,7 @@ A plain white card stands upright in the middle of a near white page, edged with
 
 **Terms List Sequential Check Interaction**　 ·　 [Play video](../library/by-app/Toss/snippets/090-terms-list-sequential-check-interaction/video.mp4)　 ·　 1082 × 1374　 ·　 4.8 s
 
-[Design guide](../guides/snippets/090/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/snippets/090/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md) · [Toss flows on Refcat](https://refcat.app/en/library/apps/toss-1cn9n6)
 
 [View Swift source](../library/by-app/Toss/snippets/090-terms-list-sequential-check-interaction/source.swift)
 
@@ -260,7 +260,7 @@ A light glass toolbar floats on a white page, with a small Today capsule on the 
 
 **Feature Carousel Page Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple%20Games/snippets/086-feature-carousel-page-swipe-interaction/video.mp4)　 ·　 1180 × 2284　 ·　 7.1 s
 
-[Design guide](../guides/snippets/086/DESIGN.md) · [App design](../guides/apps/apple-games-589966a8/DESIGN.md)
+[Design guide](../guides/snippets/086/DESIGN.md) · [App design](../guides/apps/apple-games-589966a8/DESIGN.md) · [Apple Games flows on Refcat](https://refcat.app/en/library/apps/apple-games-7ic12y)
 
 [View Swift source](../library/by-app/Apple%20Games/snippets/086-feature-carousel-page-swipe-interaction/source.swift)
 
@@ -281,7 +281,7 @@ A tall feature fills the screen with a coloured backdrop, a large illustration, 
 
 **Level Artwork Swipe Carousel Interaction**　 ·　 [Play video](../library/by-app/Brilliant/snippets/085-level-artwork-swipe-carousel-interaction/video.mp4)　 ·　 1180 × 1222　 ·　 6.7 s
 
-[Design guide](../guides/snippets/085/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/snippets/085/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md) · [Brilliant flows on Refcat](https://refcat.app/en/library/apps/brilliant-1apmv7)
 
 [View Swift source](../library/by-app/Brilliant/snippets/085-level-artwork-swipe-carousel-interaction/source.swift)
 
@@ -302,7 +302,7 @@ A balance scale illustration appears under the heading Solving Equations and Lev
 
 **Acknowledgement Checklist Confirm Interaction**　 ·　 [Play video](../library/by-app/Fuse/snippets/084-acknowledgement-checklist-confirm-interaction/video.mp4)　 ·　 1048 × 984　 ·　 8.4 s
 
-[Design guide](../guides/snippets/084/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md)
+[Design guide](../guides/snippets/084/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md) · [Fuse flows on Refcat](https://refcat.app/en/library/apps/fuse-tidgjn)
 
 [View Swift source](../library/by-app/Fuse/snippets/084-acknowledgement-checklist-confirm-interaction/source.swift)
 
@@ -323,7 +323,7 @@ A pale rounded card holds five short statements in grey, each with an empty squa
 
 **Voice Composer Orbiting Stroke Interaction**　 ·　 [Play video](../library/by-app/Perplexity/snippets/083-voice-composer-orbiting-stroke-interaction/video.mp4)　 ·　 1180 × 398　 ·　 10.0 s
 
-[Design guide](../guides/snippets/083/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/snippets/083/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Full flow on Refcat: Asking Perplexity (voice assistant)](https://refcat.app/en/library/apps/perplexity-uo5fap/flows/asking-perplexity-voice-assistant-4xroy4)
 
 [View Swift source](../library/by-app/Perplexity/snippets/083-voice-composer-orbiting-stroke-interaction/source.swift)
 
@@ -344,7 +344,7 @@ A rounded chat box sits on an off white page with a few round tool buttons along
 
 **Period Switch Bar Chart Regrow Interaction**　 ·　 [Play video](../library/by-app/GO%20Club/snippets/082-period-switch-bar-chart-regrow-interaction/video.mp4)　 ·　 1180 × 1432　 ·　 6.2 s
 
-[Design guide](../guides/snippets/082/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/snippets/082/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md) · [GO Club flows on Refcat](https://refcat.app/en/library/apps/go-club-1lh6yx)
 
 [View Swift source](../library/by-app/GO%20Club/snippets/082-period-switch-bar-chart-regrow-interaction/source.swift)
 
@@ -365,7 +365,7 @@ The video starts with a daily step chart showing tall vertical bars and a D sele
 
 **Ride Option Card Expand Interaction**　 ·　 [Play video](../library/by-app/Uber/snippets/081-ride-option-card-expand-interaction/video.mp4)　 ·　 1180 × 1584　 ·　 6.2 s
 
-[Design guide](../guides/snippets/081/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/snippets/081/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md) · [Full flow on Refcat: Booking a ride](https://refcat.app/en/library/apps/uber-1katjn/flows/booking-a-ride-1owluw)
 
 [View Swift source](../library/by-app/Uber/snippets/081-ride-option-card-expand-interaction/source.swift)
 
@@ -386,7 +386,7 @@ The video opens with an auto ride option selected in an outlined card. Tapping t
 
 **Setup Card Ring Check Collapse Interaction**　 ·　 [Play video](../library/by-app/Google/snippets/080-setup-card-ring-check-collapse-interaction/video.mp4)　 ·　 1086 × 868　 ·　 8.0 s
 
-[Design guide](../guides/snippets/080/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/snippets/080/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md) · [Google flows on Refcat](https://refcat.app/en/library/apps/google-s6vfpw)
 
 [View Swift source](../library/by-app/Google/snippets/080-setup-card-ring-check-collapse-interaction/source.swift)
 
@@ -407,7 +407,7 @@ A light grey card asking to turn on notifications sits between two finished rows
 
 **Export Gradient Border Progress Animation**　 ·　 [Play video](../library/by-app/Edits/snippets/079-export-gradient-border-progress-animation/video.mp4)　 ·　 1154 × 2040　 ·　 20.4 s
 
-[Design guide](../guides/snippets/079/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/snippets/079/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md) · [Full flow on Refcat: Exporting a video](https://refcat.app/en/library/apps/edits-1t1q53/flows/exporting-a-video-1jwn6l)
 
 [View Swift source](../library/by-app/Edits/snippets/079-export-gradient-border-progress-animation/source.swift)
 
@@ -428,7 +428,7 @@ A user taps export to start the process. A percentage counter updates from two t
 
 **Copy Link Toast Bounce Interaction**　 ·　 [Play video](../library/by-app/Duolingo/snippets/078-copy-link-toast-bounce-interaction/video.mp4)　 ·　 1180 × 1214　 ·　 8.6 s
 
-[Design guide](../guides/snippets/078/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/snippets/078/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Full flow on Refcat: Copying a profile link](https://refcat.app/en/library/apps/duolingo-m22vzv/flows/copying-a-profile-link-v3ok4a)
 
 [View Swift source](../library/by-app/Duolingo/snippets/078-copy-link-toast-bounce-interaction/source.swift)
 
@@ -474,7 +474,7 @@ Trust, Progress, Clarity, Reassurance, Delight.
 
 **Chapter Title Dissolve Progress Bar Interaction**　 ·　 [Play video](../library/by-app/Queue/snippets/076-chapter-title-dissolve-progress-bar-interaction/video.mp4)　 ·　 1120 × 280　 ·　 8.1 s
 
-[Design guide](../guides/snippets/076/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/snippets/076/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md) · [Full flow on Refcat: Selecting a chapter](https://refcat.app/en/library/apps/queue-1vco9d/flows/selecting-a-chapter-ilpebv)
 
 [View Swift source](../library/by-app/Queue/snippets/076-chapter-title-dissolve-progress-bar-interaction/source.swift)
 
@@ -495,7 +495,7 @@ A chapter title with a tiny triangle sits above a thin progress bar split into t
 
 **Reaction Bar Expand Emoji Grid Interaction**　 ·　 [Play video](../library/by-app/Telegram/snippets/075-reaction-bar-expand-emoji-grid-interaction/video.mp4)　 ·　 1180 × 1024　 ·　 6.9 s
 
-[Design guide](../guides/snippets/075/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/snippets/075/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md) · [Telegram flows on Refcat](https://refcat.app/en/library/apps/telegram-ukgqev)
 
 [View Swift source](../library/by-app/Telegram/snippets/075-reaction-bar-expand-emoji-grid-interaction/source.swift)
 

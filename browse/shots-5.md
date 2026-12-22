@@ -25,7 +25,7 @@ Select an image for the video or a title for its prompt.
 
 **Perplexity Loader Animation Morph**　 ·　 [Play video](../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0708/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/shots/0708/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md) · [Perplexity flows on Refcat](https://refcat.app/en/library/apps/perplexity-uo5fap)
 
 
 ```text
@@ -48,7 +48,7 @@ Focus, Trust, Perception of Intelligence
 
 **Airbnb Price Toggle Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0706/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/0706/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -67,7 +67,7 @@ This interaction showcases Airbnb&#x27;s custom toggle switch design. When tappe
 
 **Speechify Onboarding**　 ·　 [Play video](../library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/0505/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md)
+[Design guide](../guides/shots/0505/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/speechify-pmvly6/flows/onboarding-2hor1e)
 
 
 ```text
@@ -86,7 +86,7 @@ The onboarding experience uses delightful, high-energy animations to communicate
 
 **MacroFactor Value Prop Story Interaction**　 ·　 [Play video](../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 46.0 s
 
-[Design guide](../guides/shots/0480/DESIGN.md) · [App design](../guides/apps/macrofactor-1a41d039/DESIGN.md)
+[Design guide](../guides/shots/0480/DESIGN.md) · [App design](../guides/apps/macrofactor-1a41d039/DESIGN.md) · [MacroFactor flows on Refcat](https://refcat.app/en/library/apps/macrofactor-bu8tzm)
 
 
 ```text
@@ -105,7 +105,7 @@ This onboarding flow introduces the app&#x27;s value proposition using a story-l
 
 **Mimo End of Chapter Reward Unlock Streak**　 ·　 [Play video](../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4)　 ·　 2000 × 2000　 ·　 17.0 s
 
-[Design guide](../guides/shots/0456/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md)
+[Design guide](../guides/shots/0456/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md) · [Mimo flows on Refcat](https://refcat.app/en/library/apps/mimo-fb5s3)
 
 
 ```text
@@ -143,7 +143,7 @@ This loading animation features the NowPlaying app logo rotating continuously in
 
 **Kayak Price Check Intro**　 ·　 [Play video](../library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/0054/DESIGN.md) · [App design](../guides/apps/kayak-62df9fe4/DESIGN.md)
+[Design guide](../guides/shots/0054/DESIGN.md) · [App design](../guides/apps/kayak-62df9fe4/DESIGN.md) · [Kayak flows on Refcat](https://refcat.app/en/library/apps/kayak-1rr58f)
 
 
 ```text
@@ -185,7 +185,7 @@ Learning and Recall
 
 **Arc Search Long Press Assistant**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0009/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/shots/0009/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md) · [Arc Search flows on Refcat](https://refcat.app/en/library/apps/arc-search-1enriz)
 
 
 ```text
@@ -261,7 +261,7 @@ In a dark-themed fitness app, users adjust target distance by dragging a circula
 
 **Microsoft Teams Catch up Feature Intro Sheet Animation**　 ·　 [Play video](../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.0 s
 
-[Design guide](../guides/shots/2051/DESIGN.md) · [App design](../guides/apps/microsoft-teams-2be02b41/DESIGN.md)
+[Design guide](../guides/shots/2051/DESIGN.md) · [App design](../guides/apps/microsoft-teams-2be02b41/DESIGN.md) · [Microsoft Teams flows on Refcat](https://refcat.app/en/library/apps/microsoft-teams-17a2mg)
 
 
 ```text
@@ -299,7 +299,7 @@ In this camera filter interface, users switch between presets by tapping icons i
 
 **Adidas Intro Story Video Interaction**　 ·　 [Play video](../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 22.0 s
 
-[Design guide](../guides/shots/1900/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md)
+[Design guide](../guides/shots/1900/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md) · [Adidas flows on Refcat](https://refcat.app/en/library/apps/adidas-u0ndr9)
 
 
 ```text
@@ -318,7 +318,7 @@ An onboarding intro sequence styled like social media stories. A segmented progr
 
 **Adidas Onboarding Story Stepper Interaction**　 ·　 [Play video](../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 24.9 s
 
-[Design guide](../guides/shots/1897/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md)
+[Design guide](../guides/shots/1897/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md) · [Full flow on Refcat: Onboarding](https://refcat.app/en/library/apps/adidas-u0ndr9/flows/onboarding-gyuppb)
 
 
 ```text
@@ -337,7 +337,7 @@ The onboarding flow uses a segmented progress bar at the top, reminiscent of soc
 
 **Elevate Wrong Answer Words Collapse Interaction**　 ·　 [Play video](../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/1889/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/shots/1889/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md) · [Elevate flows on Refcat](https://refcat.app/en/library/apps/elevate-1s02t5)
 
 
 ```text
@@ -356,7 +356,7 @@ This interaction showcases a gamified feedback loop in a language learning conte
 
 **CRED Offer Cashback Animation Story Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 42.0 s
 
-[Design guide](../guides/shots/1888/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/shots/1888/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md) · [CRED flows on Refcat](https://refcat.app/en/library/apps/cred-14f7c5)
 
 
 ```text
@@ -375,7 +375,7 @@ An interactive explanatory story feature introducing CRED groupbuy. The sequence
 
 **Alma Hold to Commit Button Fill Interaction**　 ·　 [Play video](../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.1 s
 
-[Design guide](../guides/shots/1867/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/shots/1867/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md) · [Alma flows on Refcat](https://refcat.app/en/library/apps/alma-ypvvo)
 
 
 ```text
@@ -394,7 +394,7 @@ On a goal confirmation screen, the user presses and holds the &#x27;Hold to comm
 
 **Airbnb Review Button Morph to Razorpay on Scroll Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.0 s
 
-[Design guide](../guides/shots/1856/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/shots/1856/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md) · [Airbnb flows on Refcat](https://refcat.app/en/library/apps/airbnb-9etocx)
 
 
 ```text
@@ -432,7 +432,7 @@ Within a full-screen dark brown card view titled &#x27;Munger&#x27;s Mental Mode
 
 **Duolingo Mascot Mustache Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.2 s
 
-[Design guide](../guides/shots/1798/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/shots/1798/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md) · [Duolingo flows on Refcat](https://refcat.app/en/library/apps/duolingo-m22vzv)
 
 
 ```text
