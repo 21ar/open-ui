@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "openui": {
+      "type": "local",
+      "command": ["openui", "mcp", "serve"],
+      "enabled": true
+    }
+  }
+}
