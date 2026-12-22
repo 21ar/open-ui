@@ -22,4 +22,4 @@ The optional `tools/sample.py` script reads local images with Pillow and caches 
 
 The owner preview reads `design/catalog.js` from its local checkout. Changes made on another computer appear there after syncing the checkout. GitHub's own galleries and counts rebuild through GitHub Actions.
 
-The [public gallery](https://open-ui.ar9999.chatgpt.site/) serves its catalog through ChatGPT Sites and requests media from the public repository. Republish the catalog after adding entries. The README banner and screenshot open the live gallery.
+The [public gallery](https://openui.ar9999.chatgpt.site/) serves its catalog through ChatGPT Sites and requests media from the public repository. Republish the catalog after adding entries. The README banner and screenshot open the live gallery.

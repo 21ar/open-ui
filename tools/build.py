@@ -116,7 +116,7 @@ for x in sorted(letters):
 Path('APPS.md').write_text(directory)
 featured=['ChatGPT','Instagram','YouTube','Spotify','Netflix','TikTok','WhatsApp','Uber','Airbnb','Duolingo','Pinterest','Slack','X']
 top=[n for n in featured if n in names]+sorted(set(names)-set(featured),key=str.casefold)
-preview='https://open-ui.ar9999.chatgpt.site/'
+preview='https://openui.ar9999.chatgpt.site/'
 md=f"""[![Open UI · 500+ apps](design/cover.svg)]({preview})
 
 **Explore 2,500+ UI interactions from 500+ apps.** Watch how real interfaces respond to a tap, swipe, or drag. Each recording comes with a `DESIGN.md` guide for designers and AI agents.
