@@ -1,0 +1,38 @@
+[
+  {
+    "section": "apps",
+    "id": "txftOvu9",
+    "cms_id": "appbevel",
+    "title": "Bevel",
+    "app": "Bevel",
+    "app_id": "bevel1",
+    "Category": "Health",
+    "Interaction": [],
+    "Psychology": null,
+    "Impacts": null,
+    "app_inferred": false,
+    "motion_tags": [],
+    "fields": {"id": "txftOvu9", "App Name": "Bevel", "Intro": "Health coaching app with personality picker onboarding."},
+    "media": [{"url": "https://example.invalid/bevel.png", "file": "by-app/Bevel/apps/txftOvu9-bevel/image-0.png", "bytes": 5, "quality": "PNG 100x100"}],
+    "interaction_groups": {},
+    "source_path": "/apps/bevel"
+  },
+  {
+    "section": "apps",
+    "id": "tx1Z6s42",
+    "cms_id": "appchatgpt",
+    "title": "ChatGPT",
+    "app": "ChatGPT",
+    "app_id": "chatgpt1",
+    "Category": "Productivity",
+    "Interaction": [],
+    "Psychology": null,
+    "Impacts": null,
+    "app_inferred": false,
+    "motion_tags": [],
+    "fields": {"id": "tx1Z6s42", "App Name": "ChatGPT", "Intro": "Conversational AI assistant."},
+    "media": [],
+    "interaction_groups": {},
+    "source_path": "/apps/chatgpt"
+  }
+]

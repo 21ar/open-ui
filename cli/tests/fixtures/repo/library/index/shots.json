@@ -1,0 +1,38 @@
+[
+  {
+    "section": "shots",
+    "id": "2202",
+    "cms_id": "shot2202",
+    "title": "Personality picker",
+    "app": "Bevel",
+    "app_id": "bevel1",
+    "Category": "Health",
+    "Interaction": ["Swipe"],
+    "Psychology": null,
+    "Impacts": null,
+    "app_inferred": false,
+    "motion_tags": ["carousel", "swipe", "picker"],
+    "fields": {"id": "2202", "Title": "Personality picker", "Description": "Swipe through personality options; avatar and description change with each swipe in the carousel."},
+    "media": [{"url": "https://example.invalid/image-0.png", "file": "by-app/Bevel/shots/2202-bevel-personality-picker/image-0.png", "bytes": 42, "quality": "PNG 100x100"}],
+    "interaction_groups": {},
+    "source_path": "/shots/2202"
+  },
+  {
+    "section": "shots",
+    "id": "0001",
+    "cms_id": "shot0001",
+    "title": "Composer entry",
+    "app": "ChatGPT",
+    "app_id": "chatgpt1",
+    "Category": "Productivity",
+    "Interaction": ["Tap"],
+    "Psychology": null,
+    "Impacts": null,
+    "app_inferred": false,
+    "motion_tags": ["input", "keyboard"],
+    "fields": {"id": "0001", "Title": "Composer entry", "Description": "Tap the composer to raise the keyboard."},
+    "media": [{"url": "https://example.invalid/image-1.png", "file": "by-app/ChatGPT/shots/0001-chatgpt-composer/image-0.png", "bytes": 10, "quality": "PNG 100x100"}],
+    "interaction_groups": {},
+    "source_path": "/shots/0001"
+  }
+]
