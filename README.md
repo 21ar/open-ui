@@ -4,6 +4,8 @@
 
 **[Open the gallery](https://openui.ar9999.chatgpt.site/)**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
 
+⭐ If Open UI helps you build, give the repo a star.
+
 ### Try it with your AI agent
 
 

@@ -123,6 +123,8 @@ md=f"""[![Open UI · 500+ apps](design/cover.svg)]({preview})
 
 **[Open the gallery]({preview})**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
 
+⭐ If Open UI helps you build, give the repo a star.
+
 ### Try it with your AI agent
 
 """
