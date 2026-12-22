@@ -7,7 +7,7 @@ name = "open-ui-cli"
 version = "0.1.0"
 description = "CLI and MCP server for discovering Open UI interaction references"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Open UI contributors" }]
 keywords = ["open-ui", "mcp", "design", "cli"]

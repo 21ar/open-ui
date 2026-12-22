@@ -2,7 +2,7 @@
 
 Discover, search and retrieve [Open UI](https://github.com/21ar/open-ui)
 interaction references and `DESIGN.md` guides from a terminal, or from any
-MCP-compatible AI coding harness. Standard-library-only Python 3.9+ — no
+MCP-compatible AI coding harness. Standard-library-only Python 3.10+ — no
 dependencies, no daemon, no repository clone required.
 
 ## Install
