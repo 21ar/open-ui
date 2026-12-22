@@ -117,9 +117,31 @@ Path('APPS.md').write_text(directory)
 featured=['ChatGPT','Instagram','YouTube','Spotify','Netflix','TikTok','WhatsApp','Uber','Airbnb','Duolingo','Pinterest','Slack','X']
 top=[n for n in featured if n in names]+sorted(set(names)-set(featured),key=str.casefold)
 preview='https://open-ui.ar9999.chatgpt.site/'
-md=f'[![Open UI · 500+ apps](design/cover.svg)]({preview})\n\n'+nav()+'### Copy into your AI agent\n'
-md+=prompt("Use 21ar/open-ui on GitHub as the design reference for my current UI task. Read AI.md, then use guides/index.json to find the closest app and two relevant interactions. Read their DESIGN.md files and inspect the linked videos or frames. Identify what triggers each transition, what stays anchored, and how it settles. Build an original implementation in my project with its existing components, tokens and conventions. Include keyboard support, reduced motion and interruption handling. Test the result at phone and desktop widths. Report the changes, tests and reference IDs.")
-md+=f'[AI field guide](AI.md)　 ·　 [Design index](guides/index.json)　 ·　 [Inventory](library/index/inventory.csv)　 ·　 [Open live gallery ↗]({preview})\n\n[![Open UI gallery](design/gallery.png)]({preview})\n\n'
+md=f"""[![Open UI · 500+ apps](design/cover.svg)]({preview})
+
+**Explore 2,500+ UI interactions from 500+ apps.** Watch how real interfaces respond to a tap, swipe, or drag. Each recording comes with a `DESIGN.md` guide for designers and AI agents.
+
+**[Open the gallery]({preview})**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
+
+### Try it with your AI agent
+
+"""
+md+=prompt("""Use 21ar/open-ui on GitHub to design and build the interaction I'm working on.
+Read AI.md and use guides/index.json to find two relevant examples.
+Study their recordings and DESIGN.md files. Identify the trigger, what stays
+anchored, and how the transition settles. Adapt those patterns to my existing
+components and design tokens. Test touch, keyboard, and reduced motion.
+Show me what changed and link the examples you used.""")
+md+=f"""[![Browse Open UI recordings by app, interaction, or category](design/gallery.png)]({preview})
+
+### From recording to implementation
+
+See how [Bevel’s personality picker](guides/shots/2202/DESIGN.md) changes the avatar and its description with each swipe. Compare it with [other carousels](browse/tag-{slug('Carousel')}.md), then explore [Swift snippets](browse/snippets.md) or inspect a [storyboard](browse/storyboards.md) frame by frame.
+
+[All design guides](guides/index.json)　 ·　 [Full inventory](library/index/inventory.csv)
+
+"""
+md+=nav()
 md+='## Explore by app\n\n'
 def iconrow(items,width):
     return ' '.join(f'<a title="{html.escape(n)}" href="browse/{appfile(n)}">{logo(n,"",width)}</a>' for n in items)

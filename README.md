@@ -1,16 +1,30 @@
 [![Open UI · 500+ apps](design/cover.svg)](https://open-ui.ar9999.chatgpt.site/)
 
-[Shots](browse/shots.md)　 ·　 [Apps](APPS.md)　 ·　 [App Sites](browse/appsites.md)　 ·　 [Motion](browse/motion.md)　 ·　 [Snippets](browse/snippets.md)　 ·　 [Storyboards](browse/storyboards.md)　 ·　 [Tags](browse/tags.md)
+**Explore 2,500+ UI interactions from 500+ apps.** Watch how real interfaces respond to a tap, swipe, or drag. Each recording comes with a `DESIGN.md` guide for designers and AI agents.
 
-### Copy into your AI agent
+**[Open the gallery](https://open-ui.ar9999.chatgpt.site/)**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
+
+### Try it with your AI agent
+
 
 ```text
-Use 21ar/open-ui on GitHub as the design reference for my current UI task. Read AI.md, then use guides/index.json to find the closest app and two relevant interactions. Read their DESIGN.md files and inspect the linked videos or frames. Identify what triggers each transition, what stays anchored, and how it settles. Build an original implementation in my project with its existing components, tokens and conventions. Include keyboard support, reduced motion and interruption handling. Test the result at phone and desktop widths. Report the changes, tests and reference IDs.
+Use 21ar/open-ui on GitHub to design and build the interaction I'm working on.
+Read AI.md and use guides/index.json to find two relevant examples.
+Study their recordings and DESIGN.md files. Identify the trigger, what stays
+anchored, and how the transition settles. Adapt those patterns to my existing
+components and design tokens. Test touch, keyboard, and reduced motion.
+Show me what changed and link the examples you used.
 ```
 
-[AI field guide](AI.md)　 ·　 [Design index](guides/index.json)　 ·　 [Inventory](library/index/inventory.csv)　 ·　 [Open live gallery ↗](https://open-ui.ar9999.chatgpt.site/)
+[![Browse Open UI recordings by app, interaction, or category](design/gallery.png)](https://open-ui.ar9999.chatgpt.site/)
 
-[![Open UI gallery](design/gallery.png)](https://open-ui.ar9999.chatgpt.site/)
+### From recording to implementation
+
+See how [Bevel’s personality picker](guides/shots/2202/DESIGN.md) changes the avatar and its description with each swipe. Compare it with [other carousels](browse/tag-carousel-f1f842e1.md), then explore [Swift snippets](browse/snippets.md) or inspect a [storyboard](browse/storyboards.md) frame by frame.
+
+[All design guides](guides/index.json)　 ·　 [Full inventory](library/index/inventory.csv)
+
+[Shots](browse/shots.md)　 ·　 [Apps](APPS.md)　 ·　 [App Sites](browse/appsites.md)　 ·　 [Motion](browse/motion.md)　 ·　 [Snippets](browse/snippets.md)　 ·　 [Storyboards](browse/storyboards.md)　 ·　 [Tags](browse/tags.md)
 
 ## Explore by app
 
