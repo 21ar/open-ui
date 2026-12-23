@@ -9,7 +9,7 @@ Use this collection to decide how an interface should respond to input. Start wi
 3. Open the entry guide for the recording, sampled states and implementation checks. Inspect the actual frames. For a storyboard, compare frames in numerical order. For a snippet, read the Swift source and translate the behavior to the project's framework.
 4. Consult the matching JSON array in [library/index](library/index). Preserve leading zeros in IDs. The same recording can support a shot, snippet or storyboard. Use the section and ID together. Media paths inside those JSON files are relative to `library/`.
 
-### Example lookup
+### Example lookups
 
 Run this from the repository root with Python 3. It reads only local metadata.
 
